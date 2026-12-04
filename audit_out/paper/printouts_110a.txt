@@ -1,0 +1,47 @@
+===== CELL 110a OUTPUT =====
+PART 0. CSV files with program-related columns:
+   incentive_schedules_all.csv: ['incentive_type']
+   series_gate3.csv: ['programs', 'first_program', 'pct_opened_before_first_program']
+   study2b_analysis_table.csv: ['incentivized']
+
+PART 1. incentive_programs_all.csv: 426796 rows; event tickers 97173; start 2025-09-18 04:00:00+00:00 to 2026-11-30 15:00:00+00:00; end 2025-09-25 03:59:00+00:00 to 2026-12-07 15:00:00+00:00
+   incentive_type: {'liquidity': 404434, 'volume': 22362}
+   state: {'closed': 416966, 'active': 8186, 'upcoming': 1644}
+   mention: {False: 414536, True: 12260}
+   event-level coverage by split:
+     confirmation  events 326: (a) any program row 45.7%; (b) active between open and close 33.7%
+     development   events 845: (a) any program row 6.4%; (b) active between open and close 6.2%
+
+PART 2. Order-size slope z (cents per SD) by program status; CI clustered by event.
+
+  Confirmation sample, taker-YES with an earlier order (expect 1,501 contracts): 1501 contracts, 161 events
+   definition a: covered share of contracts 48%
+   covered, band FE                           n=725, events=71: z -1.80 [-5.68, +2.09]
+   covered, within event                      n=725, events=71: z -0.61 [-4.70, +3.49]
+   uncovered, band FE                         n=776, events=90: z -3.11 [-6.67, +0.45]
+   uncovered, within event                    n=776, events=90: z -4.07 [-7.74, -0.40]
+   interaction z x covered, band FE           n=1501, events=161: z -3.13 [-6.63, +0.38]; cv +6.25 [+0.03, +12.48]; zxc +1.13 [-4.03, +6.28]
+   interaction z x covered, within event      n=1501, events=161: z -4.01 [-7.68, -0.33]; zxc +3.19 [-2.31, +8.69]
+   definition b: covered share of contracts 36%
+   covered, band FE                           n=534, events=50: z -2.80 [-6.71, +1.11]
+   covered, within event                      n=534, events=50: z +0.40 [-4.98, +5.79]
+   uncovered, band FE                         n=967, events=111: z -1.89 [-5.13, +1.36]
+   uncovered, within event                    n=967, events=111: z -3.95 [-7.16, -0.73]
+   interaction z x covered, band FE           n=1501, events=161: z -1.83 [-5.03, +1.37]; cv +4.75 [-1.38, +10.87]; zxc -1.26 [-6.20, +3.68]
+   interaction z x covered, within event      n=1501, events=161: z -3.92 [-7.15, -0.69]; zxc +4.17 [-2.00, +10.35]
+
+  Held-out development sample (4,481 contracts): 4481 contracts, 470 events
+   definition a: covered share of contracts 9%
+   covered, band FE                           n=408, events=28: z +0.73 [-4.92, +6.37]
+   covered, within event                      n=408, events=28: z -1.41 [-8.92, +6.10]
+   uncovered, band FE                         n=4073, events=442: z -2.65 [-4.30, -1.00]
+   uncovered, within event                    n=4073, events=442: z -1.96 [-3.67, -0.25]
+   interaction z x covered, band FE           n=4481, events=470: z -2.66 [-4.31, -1.01]; cv -5.64 [-11.27, -0.01]; zxc +3.72 [-1.87, +9.30]
+   interaction z x covered, within event      n=4481, events=470: z -1.95 [-3.66, -0.24]; zxc +1.44 [-5.65, +8.53]
+   definition b: covered share of contracts 9%
+   covered, band FE                           n=390, events=26: z +0.47 [-5.81, +6.75]
+   covered, within event                      n=390, events=26: z -1.21 [-9.23, +6.80]
+   uncovered, band FE                         n=4091, events=444: z -2.58 [-4.23, -0.94]
+   uncovered, within event                    n=4091, events=444: z -1.95 [-3.65, -0.25]
+   interaction z x covered, band FE           n=4481, events=470: z -2.59 [-4.23, -0.95]; cv -5.62 [-11.59, +0.36]; zxc +3.29 [-2.75, +9.33]
+   interaction z x covered, within event      n=4481, events=470: z -1.93 [-3.63, -0.23]; zxc +1.40 [-6.06, +8.86]

@@ -1,0 +1,7 @@
+last order,tercile,n,events,premium (cents),95% CI
+taker-YES,smallest (<= cut-off 1),504,122,10.86,"[+6.61, +15.12]"
+taker-YES,middle,509,133,7.74,"[+3.46, +12.02]"
+taker-YES,largest (>= cut-off 2),488,130,4.08,"[-0.82, +8.99]"
+taker-NO,smallest (<= cut-off 1),185,88,9.8,"[+3.06, +16.54]"
+taker-NO,middle,180,89,-4.24,"[-11.29, +2.82]"
+taker-NO,largest (>= cut-off 2),201,76,2.17,"[-4.34, +8.67]"

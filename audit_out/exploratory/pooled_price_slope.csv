@@ -1,0 +1,5 @@
+model,quantity,estimate,95% CI,n,events
+"pooled, both samples",value at p=0.50 (cents),0.37,"[-1.66, +2.39]",2632,570
+"pooled, both samples",change per +0.10 in price (cents),-1.2,"[-1.85, -0.55]",2632,570
+with sample dummy and interaction,"slope Study 1, per +0.10 (cents)",-1.26,"[-2.59, +0.06]",2632,570
+with sample dummy and interaction,"slope difference 2B minus 1, per +0.10 (cents)",0.09,"[-1.42, +1.61]",2632,570

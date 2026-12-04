@@ -1,0 +1,54 @@
+# Replication package: salience, mispricing and tradability in Kalshi's mention markets
+
+Author: Franklin Cabrera Ordonez, University of Pennsylvania   |   Package built: 20261123_131947 UTC   |   Licence: CC BY 4.0 for text, tables, figures and summary results; MIT for code (see LICENSE.txt)
+Status: package for the manuscript "Salience, Mispricing, and Tradability in Kalshi's Mention Markets: Pre-Specified Tests". Three pre-specified tests were run once each (Study 1, Study 2B, Study 1b); everything else is labeled exploratory.
+
+## What is here
+| Folder or file | Content |
+| --- | --- |
+| `audit_out/` | Summary and result files (`confirmatory_results.json`, `study2b_results.json`, `study1b_results.json`), the exploratory tables (`exploratory/`), the numbers ledger and figures (`paper/`). Raw trade cache, zip backups, files over 200 MB and row-level Kalshi tables (see Data not included) are not included. |
+| `code/` | The analysis code found in the project folder: notebooks (outputs removed) and the standalone files for the registered tests (`study2b_analysis.py`, `study1b_analysis.py`) and the exploratory cells. |
+| `RUN_ORDER.csv` | Every cell found in the code (189 headers), in order, with its source file and kind (8 registered, run-once cells). |
+| `audit_out/paper/printouts_*.txt` | The printed output of the exploratory cells that did not save their results as tables: `printouts_75a_94a.txt`, `printouts_96a_99a.txt`, `printouts_101b_101c.txt`, `printouts_105a.txt`, `printouts_106a.txt`, `printouts_108a_109a.txt`, `printouts_110a.txt`, `printouts_112a.txt`, `printouts_116a_117a.txt`, `printouts_121b_122a.txt`, `printouts_123a.txt`, `printouts_125a_125b.txt`, `printouts_126a.txt`, `printouts_131b.txt`, `printouts_132a.txt`, `printouts_133a_133b.txt` and `printouts_134a_134b.txt`. They are the record for the later exploratory numbers in the paper (Sections 3.3, 4.4, 5.3 and 6). |
+| `audit_out/paper/numbers_ledger_ext.csv` | The output of Cell 100a: every number in the manuscript text (reference list excluded) and whether it was found in the saved result files and printouts. Numbers not found are derived (sums, doubled one-sided p-values) or external (the CFTC release number and headline, the plan's projected sample, file counts). |
+| `audit_out/paper/RECOLLECTION.md` | How to re-collect the row-level data that the package leaves out: the notebook cells that call the API, the settings, the frozen sample's hashes and counts. |
+| `audit_out/paper/round3_analysis_spec.md` | Specification and predictions for the later exploratory analyses (Cells 108a to 134b), written before each run, with the scoring added afterwards. |
+| `audit_out/paper/prospective_plan.md` and `audit_out/paper/prospective_plan_v5.md` | The pre-analysis plan for a prospective test of order size and tradability (also deposited separately on Zenodo: version 1, doi:10.5281/zenodo.24443393, its amendment, version 2, doi:10.5281/zenodo.24448264, the corrected amendment, version 3, doi:10.5281/zenodo.24448367, version 4 (eligibility rule), doi:10.5281/zenodo.24450089, and version 5 (pre-specified readings of the results), doi:10.5281/zenodo.24452633; the quote logger it requires is deposited at doi:10.5281/zenodo.24451715 (version 3.2; version 3.1 is doi:10.5281/zenodo.24446207)). |
+| `audit_out/wiki_cache/` | Wikimedia data behind the salience index, not Kalshi data: the resolution of each contract word to a Wikipedia article (`title_status.json`) and the daily page views (`wiki_views.npz`, a NumPy archive that loads without pickle: array `titles`, array `views` with one row per title (1,355 titles) and one column per day from 2024-10-01 to 2026-11-18 (779 days), and array `lengths`). Earlier versions of this package held the same views as a pickle (`views.pkl`); it was replaced because a pickle can run code when loaded and depends on the NumPy version. |
+| `audit_out/wiki_mapping_check.csv`, `audit_out/wiki_mapping_check_rated.csv` | The 60-word word-to-article mapping check: the registered file (ratings column empty) and the rated copy completed on 2026-11-21, after the confirmatory run (Appendix A.2, item 9). |
+| `manuscript/` | Not part of this package: the final PDF states this package's identifier and hash, so it is posted separately (SSRN), with the DOI of this package. |
+| `REGISTERED_IDENTIFIERS.txt` | Registration and deposit identifiers, seeds, registered file hashes and backup hashes. |
+| `MANIFEST.csv` | Path, size and SHA-256 of every file in this package. |
+| `ENVIRONMENT.txt` | Python and package versions used to build the package. |
+
+## How to check the package without rerunning anything
+1. **File integrity.** Recompute the SHA-256 of any file and compare it with `MANIFEST.csv` (PowerShell: `Get-FileHash <file> -Algorithm SHA256`).
+2. **Registered inputs.** The four registered input files are not included (see Data not included); once re-collected, they should match the hashes in `REGISTERED_IDENTIFIERS.txt`.
+3. **Registered results.** Cell 60a recomputes the Study 1 H2 test and the Study 2B P1B test from the saved analysis tables and must print REPRODUCTION OK. If row-level tables were left out (see Data not included), re-collect them first and check their hashes.
+4. **Every number in the paper.** Cell 70a rebuilds `paper/paper_numbers.csv` (each number with its source file, field and the first 12 characters of the file's hash) and `paper/paper_checks.csv` (integrity, registered-value and consistency checks).
+
+## How the analysis was run
+Cells are numbered; `RUN_ORDER.csv` lists them. If the same cell number appears in more than one file, the file name shows the version (a later notebook supersedes an earlier one). The three registered tests are one-shot cells: each checks a confirmation phrase, the registered file hashes, a plan DOI and a code-deposit flag, writes a result file, and then refuses to run again while that file exists. To rerun the pipeline from scratch, use a fresh folder; do not delete result files inside this one.
+Data come from Kalshi's public API (markets, settlement results, trades, candles) and from Wikimedia page views (the attention measure). Both can change over time. The analysis tables the results were computed from are not included (see Data not included) and are identified by SHA-256 in `OMITTED_FILES.csv`. The raw trade cache (about 0.8 GB) is not included; the download cells rebuild it.
+
+## What the results are
+The registered results, with their exact numbers and sources, are in `audit_out/paper/paper_numbers.csv`. The exploratory analyses (robustness, price shape, spread, order flow, heterogeneity by series and period) are descriptive and were run on samples that had been examined before; they are not confirmatory.
+
+## Corrections and disclosures
+- The Study 1b plan stated that no analysis relating development outcomes to order size or order flow had been run before it was filed. That was incorrect; a correction notice is posted as version 3 of the plan's record (DOI 10.5281/zenodo.24426046) and described in the paper's Appendix A.
+- The Study 1 plan said the code would be committed to the OSF project before the run; it was deposited on Zenodo instead, 5.5 minutes before the run.
+- Study 2 (a live quote logger) was closed after collecting no target contracts; no Study 2 analysis exists.
+- Study 1's OSF registration is embargoed until 2028-01-31; a view-only link is in `REGISTERED_IDENTIFIERS.txt`.
+- `study2b_analysis.py` appears twice. In `audit_out/` it is the template with the four guard settings blank; in `code/` the same file has those four settings filled in (confirmation phrase, plan DOI, code-deposited flag and the registered hash of the development price file). The two copies differ only in those four lines. `kalshi_quote_logger.py` also appears in both places and differs only in line endings. `audit_out/study1b_analysis.py` is the registered Study 1b file and matches the hash in `REGISTERED_IDENTIFIERS.txt`.
+- Every numbered cell is in the notebook `code/kalshi_event_window_audit.ipynb` (outputs removed). The printed output of cells 75a to 134b that did not save tables is in `audit_out/paper/printouts_75a_94a.txt`, `printouts_96a_99a.txt`, `printouts_101b_101c.txt`, `printouts_105a.txt`, `printouts_106a.txt`, `printouts_108a_109a.txt`, `printouts_110a.txt`, `printouts_112a.txt`, `printouts_116a_117a.txt`, `printouts_121b_122a.txt`, `printouts_123a.txt`, `printouts_125a_125b.txt`, `printouts_126a.txt`, `printouts_131b.txt`, `printouts_132a.txt`, `printouts_133a_133b.txt` and `printouts_134a_134b.txt`. The analyses of Cells 108a to 134b are exploratory; their specification and my predictions were written before each run (`audit_out/paper/round3_analysis_spec.md`).
+- The 60-word hand check of the word-to-article mapping was not completed before the confirmatory run (the ratings column of the registered file is empty). It was completed on 2026-11-21 in `wiki_mapping_check_rated.csv`; a second person who had not seen the ratings checked all 60 orally and agreed with each, and there is no written record of that check (Appendix A.2, item 9).
+
+## AI assistance
+I used Claude (Anthropic), an AI model, as an assistant throughout this project. It helped draft the pre-analysis plans and the manuscript, write and test the analysis code on simulated data, and check results for errors. I chose the research questions, ran every cell and every registered test on the real data in the order recorded in the result files, and I am responsible for the analysis and the text.
+
+## Data not included
+This package leaves out every file that holds one row per Kalshi contract, trade or market (analysis tables, price files, flow features and the incentive-programs file), and the raw trade cache, because Kalshi's Developer Agreement restricts storing and sharing API data without written authorization. 36 files were left out; `OMITTED_FILES.csv` lists each with its size and SHA-256. Summary tables, result files, the numbers ledger and figures are included.
+- **Verification by hash.** `REGISTERED_IDENTIFIERS.txt` and `OMITTED_FILES.csv` give the SHA-256 of the frozen samples, the price files and the other omitted tables. Anyone who re-collects the data from Kalshi's public API with the download cells can compare their files with those hashes. A re-collection may not match byte for byte if Kalshi's API output has changed, so a mismatch is not by itself evidence of an error.
+- **What cannot be rerun from this package alone.** Cells that read the omitted tables, for example Cell 60a (which recomputes the registered H2 and P1B tests), need the re-collected data.
+- **The ledger.** `audit_out/paper/paper_numbers.csv` names source files, some of which are among the omitted ones.
+- **Later versions.** Data sharing for replication may be added in a later version if Kalshi authorizes it.

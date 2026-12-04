@@ -1,0 +1,4 @@
+version,events,coef (cents per SD),SE,95% CI
+unweighted,155,3.14,1.88,"[-0.57, +6.86]"
+weighted by contracts,155,2.06,1.81,"[-1.52, +5.64]"
+top minus bottom tercile (unweighted),104,4.46,3.87,"[-3.13, +12.05]"

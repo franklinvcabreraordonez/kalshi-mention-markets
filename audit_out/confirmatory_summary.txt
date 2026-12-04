@@ -1,0 +1,26 @@
+Confirmatory run completed 2026-11-19 19:34:27.815170+00:00 | OSF code committed before the run: False
+Sample: 7402 confirmation contracts -> priced 5049 -> inside 0.10-0.90 2795 -> analyzed 2205 in 11 series; 160 events used
+H1: delta = +0.46 cents per SD | SE 0.97 | t = 0.47 | 95% CI [-1.45, +2.36] | one-sided p = 0.6817
+H2: n = 617 | gross +3.66 cents, fee 1.32, net +2.33 cents | 95% CI [-1.74, +6.40] | one-sided p = 0.1290
+
+Robustness table:
+                                          analysis    n  clusters  estimate_cents   ci_lo  ci_hi  p_one_sided                             note
+                       (a) equal weight per series 2193       160           1.388  -2.935  5.712        0.661                              NaN
+                     (b) leave out KXBERNIEMENTION 2175       158           0.484  -1.436  2.405        0.684                              NaN
+                    (b) leave out KXFOXNEWSMENTION 2185       159           0.384  -1.522  2.290        0.655                              NaN
+                    (b) leave out KXHEARINGMENTION 2033       144          -0.003  -2.047  2.041        0.497                              NaN
+                    (b) leave out KXMAMDANIMENTION 1989       132           0.971  -1.038  2.980        0.828                              NaN
+                        (b) leave out KXMLBMENTION 2176       155           0.441  -1.473  2.355        0.681                              NaN
+                   (b) leave out KXPOLITICSMENTION 2129       151           0.539  -1.379  2.458        0.710                              NaN
+                   (b) leave out KXSECPRESSMENTION 2139       157           0.570  -1.359  2.500        0.720                              NaN
+                      (b) leave out KXTRUMPMENTION 1358       115          -0.680  -3.101  1.741        0.298                              NaN
+                     (b) leave out KXTRUMPMENTIONB 1837       140           0.361  -1.733  2.455        0.631                              NaN
+                      (b) leave out KXVANCEMENTION 1832       137           1.157  -0.842  3.156        0.868                              NaN
+                         (b) leave out KXWCMENTION 2077       152           0.495  -1.486  2.476        0.690                              NaN
+           (c) test time 1 h before the last close   26         3           6.959 -28.443 42.361          NaN fewer than 20 events: no p-value
+           (c) test time 3 h before the last close 1464       105          -0.147  -2.631  2.337        0.463                              NaN
+           (c) test time 6 h before the last close  703        52           1.720  -1.254  4.693        0.877                              NaN
+                             (c) sports broadcasts  133        13          -0.144  -7.329  7.042          NaN fewer than 20 events: no p-value
+                    (c) political and media events 2060       147           0.479  -1.509  2.468        0.691                              NaN
+         (e) spike indicator (raw salience >= 0.5) 2193       160           3.403  -5.471 12.276        0.770                              NaN
+(d) conditional logit, log-odds per SD of salience 2060       143           0.036  -0.082  0.154          NaN        log-odds units, not cents

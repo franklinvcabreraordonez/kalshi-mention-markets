@@ -1,0 +1,5 @@
+===== CELL 106a OUTPUT =====
+analyzed contracts: 2205; in word groups rated n: 94 contracts in 91 events; by group: {'afford': 89, 'sanctuary': 4, 'cartel': 1}
+
+STEP 1, registered H1 (all analyzed):          +0.46 (SE 0.97) [-1.45, +2.36]  2193 contracts, 160 events
+STEP 2, six rated-n word groups dropped:       +0.72 (SE 0.97) [-1.21, +2.64]  2099 contracts, 160 events

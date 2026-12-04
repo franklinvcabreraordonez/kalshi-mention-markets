@@ -1,0 +1,11 @@
+outcome,feature,n,events,coef (cents per SD),SE,95% CI,p_raw,coef,p_Holm
+"A: premium p - y (Study 1, all analyzed)",ln_mean_size,2067,165.0,-2.82,1.01,"[-4.81, -0.82]",0.0059,,0.0355
+"A: premium p - y (Study 1, all analyzed)",small_share,2067,165.0,1.48,1.04,"[-0.57, +3.53]",0.1568,,0.4705
+"A: premium p - y (Study 1, all analyzed)",big_vol_share,2067,165.0,-2.48,1.1,"[-4.65, -0.31]",0.0255,,0.1022
+"A: premium p - y (Study 1, all analyzed)",block_share,2067,,,,,,,
+"A: premium p - y (Study 1, all analyzed)",yes_imb,2067,165.0,-0.35,1.07,"[-2.47, +1.77]",0.7453,,0.7453
+B: sell-YES net return (H2 + P1B pooled),ln_mean_size,2447,534.0,-2.8,0.96,"[-4.69, -0.90]",0.0039,,0.027
+B: sell-YES net return (H2 + P1B pooled),small_share,2447,534.0,1.07,0.9,"[-0.70, +2.83]",0.2357,,0.4714
+B: sell-YES net return (H2 + P1B pooled),big_vol_share,2447,534.0,-2.77,0.92,"[-4.58, -0.97]",0.0027,,0.0215
+B: sell-YES net return (H2 + P1B pooled),block_share,2447,,,,,,,
+B: sell-YES net return (H2 + P1B pooled),yes_imb,2447,534.0,2.17,0.87,"[+0.46, +3.87]",0.0128,,0.0638

@@ -1,0 +1,21 @@
+quantity,weights,n,events,mean (cents),SE,95% CI,p (mean>0)
+"H2 net return, taker-NO (Study 1)",contract (registered),617,146,2.33,2.06,"[-1.74, +6.40]",0.1314
+"H2 net return, taker-NO (Study 1)",event-equal,617,146,2.43,2.23,"[-1.99, +6.85]",0.1406
+"H2 net return, taker-NO (Study 1)",series-equal,617,146,-1.76,5.31,"[-12.27, +8.74]",0.5576
+"H2 net return, taker-NO (Study 1)","series-equal, event-equal within series",617,146,-3.24,5.32,"[-13.76, +7.28]",0.6449
+P1B net return (Study 2B),contract (registered),2015,424,-0.57,1.19,"[-2.90, +1.76]",0.6883
+P1B net return (Study 2B),event-equal,2015,424,-1.47,1.38,"[-4.17, +1.23]",0.864
+P1B net return (Study 2B),series-equal,2015,424,0.77,1.26,"[-1.71, +3.25]",0.2807
+P1B net return (Study 2B),"series-equal, event-equal within series",2015,424,-1.2,1.53,"[-4.20, +1.80]",0.7926
+"Premium p - y, all analyzed contracts (Study 1)",contract (registered),2205,172,6.64,1.39,"[+3.90, +9.38]",0.0001
+"Premium p - y, all analyzed contracts (Study 1)",event-equal,2205,172,6.8,1.46,"[+3.91, +9.68]",0.0001
+"Premium p - y, all analyzed contracts (Study 1)",series-equal,2205,172,4.58,4.27,"[-3.84, +13.00]",0.1902
+"Premium p - y, all analyzed contracts (Study 1)","series-equal, event-equal within series",2205,172,4.4,4.16,"[-3.82, +12.61]",0.2001
+"Premium p - y, last order taker-YES (Study 1)",contract (registered),1588,165,7.8,1.52,"[+4.80, +10.79]",0.0001
+"Premium p - y, last order taker-YES (Study 1)",event-equal,1588,165,7.43,1.61,"[+4.24, +10.61]",0.0001
+"Premium p - y, last order taker-YES (Study 1)",series-equal,1588,165,8.23,2.98,"[+2.35, +14.12]",0.0084
+"Premium p - y, last order taker-YES (Study 1)","series-equal, event-equal within series",1588,165,8.02,2.79,"[+2.51, +13.52]",0.0054
+"Premium p - y, last order taker-NO (Study 1)",contract (registered),617,146,3.66,2.06,"[-0.42, +7.73]",0.0426
+"Premium p - y, last order taker-NO (Study 1)",event-equal,617,146,3.76,2.23,"[-0.66, +8.17]",0.0496
+"Premium p - y, last order taker-NO (Study 1)",series-equal,617,146,-0.42,5.32,"[-10.94, +10.09]",0.5166
+"Premium p - y, last order taker-NO (Study 1)","series-equal, event-equal within series",617,146,-1.91,5.33,"[-12.43, +8.62]",0.5791

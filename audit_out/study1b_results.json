@@ -1,0 +1,81 @@
+{
+ "plan_doi": "10.5281/zenodo.24410354",
+ "code_deposited": true,
+ "registered_hashes_verified": true,
+ "hashes": {
+  "sample_freeze_events.csv": "78ecfc8cdaf6ca808ba3104d44136bee45b1c7d0a9eb1f14e58e70a3ca0afa6c",
+  "sample_freeze_contracts.csv": "c254a78b9ef45479e8c849fbf05b8dd9f81c6776fc73580010e2a792d8367531",
+  "development_prices.csv": "05dc4744c641f40e17b7e7aaa2c2d6bfac12cbaf4256fa27bfa4933e5a06b563",
+  "exploratory/dev_flow_features.csv": "efd0c204fdb5697a0461afeed250f899113aaa58f4ef7d544dec0a0ef635c510"
+ },
+ "run_at_utc": "2026-11-21 03:16:05.739787+00:00",
+ "python": "3.13.9",
+ "pandas": "2.2.3",
+ "numpy": "2.3.5",
+ "constants": {
+  "mu": 3.344,
+  "sd": 0.9539,
+  "cut1": 20.95,
+  "cut2": 42.46,
+  "seed_h1": 20261215,
+  "seed_h2": 20261216,
+  "bootstrap_draws": 9999
+ },
+ "counts": {
+  "planned_heldout": 4481,
+  "without_result": 0,
+  "analyzed": 4481,
+  "events": 470,
+  "series": 13
+ },
+ "H1b": {
+  "n": 4481,
+  "clusters": 470,
+  "coef": -2.4796700684558908,
+  "se": 0.7886342812598082,
+  "t": -3.1442585332389155,
+  "ci_lo": -4.029364024478487,
+  "ci_hi": -0.9299761124332946,
+  "p_one_sided": 0.0009,
+  "bootstrap_draws": 9999,
+  "seed": 20261215,
+  "per_doubling_cents": -1.8018411957952483
+ },
+ "H1b_supported": true,
+ "H2b": {
+  "n": 2960,
+  "clusters": 451,
+  "coef": 6.44988204117028,
+  "se": 1.9997223924099172,
+  "t": 3.2253887167795128,
+  "ci_lo": 2.5199282799207645,
+  "ci_hi": 10.379835802419796,
+  "p_one_sided": 0.0006,
+  "bootstrap_draws": 9999,
+  "seed": 20261216
+ },
+ "H2b_supported": true,
+ "tercile_means_cents": {
+  "largest": {
+   "n": 1888,
+   "events": 367,
+   "mean": 4.898803789121962,
+   "ci_lo": 2.4208220502604223,
+   "ci_hi": 7.3767855279835
+  },
+  "middle": {
+   "n": 1521,
+   "events": 369,
+   "mean": 6.716671722324222,
+   "ci_lo": 3.9394492190008936,
+   "ci_hi": 9.49389422564755
+  },
+  "smallest": {
+   "n": 1072,
+   "events": 327,
+   "mean": 11.348685830292245,
+   "ci_lo": 8.130167427995207,
+   "ci_hi": 14.567204232589283
+  }
+ }
+}

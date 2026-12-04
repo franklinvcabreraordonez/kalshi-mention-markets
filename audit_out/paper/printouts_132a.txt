@@ -1,0 +1,30 @@
+===== CELL 132a OUTPUT =====
+Note added when saving: the registered H1 estimate is reproduced exactly by the linear price spline with raw s_perp (step 1). The cell's re-run of the EXISTING sensitivity gives 93 contracts and +0.68 [-1.24, +2.60] (2,100 contracts), against the paper's 94 contracts and +0.72 [-1.21, +2.64] (2,099 contracts), which was produced by an earlier cell. The cell uses the stored salience values and applies the two-contract event rule before dropping words; the earlier sensitivity most likely re-computed salience after dropping and re-applied the event rule, which would explain a difference of one contract and 0.04 cents. The paper keeps the earlier saved numbers. The new result is only the contract counts of the second rater's extra words: zero.
+
+Analyzed in-band contracts: 2205; H1 sample (events with at least 2 contracts): 2193 contracts in 160 events   (registered: 2,193 in 160)
+
+STEP 1: which specification reproduces the registered +0.46 [-1.45, +2.36]?
+   linear spline            per SD      delta +0.45 [-1.43, +2.32]  n=2193 events=160
+   linear spline            raw s_perp  delta +0.46 [-1.45, +2.36]  n=2193 events=160
+   cubic truncated spline   per SD      delta +0.46 [-1.42, +2.33]  n=2193 events=160
+   cubic truncated spline   raw s_perp  delta +0.46 [-1.44, +2.37]  n=2193 events=160
+   price only               per SD      delta +0.40 [-1.47, +2.27]  n=2193 events=160
+   price only               raw s_perp  delta +0.41 [-1.50, +2.31]  n=2193 events=160
+
+Best match: linear spline, raw s_perp (summed absolute error 0.008); reproduces the registered estimate: YES
+
+STEP 2: first-rater list 6 words; second-rater list 9 words; extra words rejected only by the second rater (3): ['Newscum', 'Stress Test / Stress Testing', 'Unsustainable']
+   analyzed H1 contracts per word:
+     Afford / Affordable / Affordability            89  (first and second)
+     Cartel / Drug                                   0  (first and second)
+     Congress / Congressional                        0  (first and second)
+     Green / Greener                                 0  (first and second)
+     Newscum                                         0  (second only)
+     Rodgers                                         0  (first and second)
+     Sanctuary                                       4  (first and second)
+     Stress Test / Stress Testing                    0  (second only)
+     Unsustainable                                   0  (second only)
+   none (registered H1)                                       dropped   0 contracts; delta +0.46 [-1.45, +2.36]; 2193 contracts in 160 events
+   six groups rated incorrect by the first set                dropped  93 contracts; delta +0.68 [-1.24, +2.60]; 2100 contracts in 160 events
+   the nine words rated incorrect by the second rater         dropped  93 contracts; delta +0.68 [-1.24, +2.60]; 2100 contracts in 160 events
+   union of both lists                                        dropped  93 contracts; delta +0.68 [-1.24, +2.60]; 2100 contracts in 160 events

@@ -1,0 +1,13 @@
+version,dependent,term,n,events,coef,SE,95% CI
+pooled,price p,salience (cents per SD),2205,172,-0.52,0.39,"[-1.29, +0.25]"
+pooled,price p,baseline b (cents per +1.00),2205,172,62.42,3.61,"[+55.30, +69.54]"
+pooled,outcome y,salience (cents per SD),2205,172,-0.35,1.01,"[-2.34, +1.65]"
+pooled,outcome y,baseline b (cents per +1.00),2205,172,70.06,7.42,"[+55.42, +84.70]"
+pooled,y - p (H1 quantity),salience (cents per SD),2205,172,0.18,0.95,"[-1.69, +2.04]"
+pooled,y - p (H1 quantity),baseline b (cents per +1.00),2205,172,7.64,6.64,"[-5.47, +20.74]"
+within-event,price p,salience (cents per SD),2193,160,-0.35,0.39,"[-1.12, +0.42]"
+within-event,price p,baseline b (cents per +1.00),2193,160,66.42,3.26,"[+59.98, +72.85]"
+within-event,outcome y,salience (cents per SD),2193,160,0.1,1.05,"[-1.97, +2.16]"
+within-event,outcome y,baseline b (cents per +1.00),2193,160,80.41,7.41,"[+65.77, +95.05]"
+within-event,y - p (H1 quantity),salience (cents per SD),2193,160,0.44,0.96,"[-1.45, +2.34]"
+within-event,y - p (H1 quantity),baseline b (cents per +1.00),2193,160,13.99,6.92,"[+0.32, +27.67]"

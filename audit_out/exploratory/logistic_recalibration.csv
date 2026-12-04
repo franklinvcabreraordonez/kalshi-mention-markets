@@ -1,0 +1,8 @@
+sample,n,events,a (shift at 50c),SE a,b (slope),SE b,"joint test a=0,b=1: p",implied YES prob at price 30c (cents),at 50c,at 70c
+"Study 1, all analyzed",2205,172,-0.35,0.074,1.017,0.053,0.0,22.9,41.3,62.5
+"Study 1, last order taker-YES",1588,165,-0.412,0.08,0.932,0.052,0.0,23.1,39.8,59.3
+"Study 1, last order taker-NO",617,146,-0.219,0.117,1.199,0.114,0.0356,22.5,44.6,68.9
+"Study 2B, taker-NO",2015,424,-0.06,0.067,1.186,0.064,0.0135,25.6,48.5,72.0
+"Study 1, test time 1 h",27,4,,,,,,,,
+"Study 1, test time 3 h",1468,109,-0.321,0.09,0.995,0.062,0.0016,23.8,42.0,62.7
+"Study 1, test time 6 h",710,59,-0.415,0.135,1.1,0.104,0.0023,20.6,39.8,62.6

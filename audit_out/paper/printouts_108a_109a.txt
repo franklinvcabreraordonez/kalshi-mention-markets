@@ -1,0 +1,63 @@
+===== CELL 108a OUTPUT (the long Part 0 list of contracts priced at 0.99 is omitted: that band definition was wrong and is superseded by Cell 109a Part 1) =====
+CSV files with time-like columns (open, close, expiration, schedule, start, settle):
+   event_summary.csv: ['close_min_vs_release']
+   exploratory\ex_ante_open_anchor.csv: ['hrs_to_close']
+   incentive_programs_all.csv: ['start_date', 'start']
+   mention_contracts_26JUN_26JUL.csv: ['close_time', 'settlement_ts']
+   open_mention_events.csv: ['close', 'opened', 'days_to_close']
+   sample_freeze_events.csv: ['open_min_utc', 'last_close_utc']
+   series_gate3.csv: ['first_open', 'pct_opened_before_first_program']
+
+PART 1-2. Rebuilding earlier-order features from raw trades for 4481 held-out taker-YES contracts ...
+VALIDATION: rebuilt last price matches the stored price for 99.9% of 4481 contracts (need about 98% or more)
+in band with an earlier order: 4481 contracts, 470 events; with at least one adjacent opposite-side pair: 2293 (51%); empty buckets (small, middle, large): 448, 190, 1276
+
+ANALYSIS #1. Premium (cents) on signed flow (per SD of the imbalance in each size bucket) and on the order-size measure z; price-band FE; CI clustered by event.
+  size only (band FE)                            n=4481, events=470: z -2.44 [-4.00, -0.88]
+  flow only (band FE): imbalance S, M, L         n=4481, events=470: imb_S -0.31 [-1.68, +1.07]; imb_M +0.95 [-0.56, +2.46]; imb_L +1.11 [-0.54, +2.77]
+  size + flow (band FE)                          n=4481, events=470: z -2.94 [-5.26, -0.61]; imb_S -0.38 [-1.76, +1.01]; imb_M +0.87 [-0.63, +2.38]; imb_L +0.97 [-0.68, +2.62]; miss_S +2.19 [-2.67, +7.05]; miss_M +1.14 [-5.77, +8.05]; miss_L -2.04 [-6.72, +2.63]
+  size + flow + log volume (band FE)             n=4481, events=470: z -2.41 [-5.23, +0.41]; imb_S -0.34 [-1.73, +1.05]; imb_M +0.89 [-0.62, +2.40]; imb_L +0.97 [-0.67, +2.62]; lv_z -1.07 [-4.57, +2.42]; miss_S +1.30 [-4.22, +6.82]; miss_M +0.32 [-6.86, +7.51]; miss_L -2.81 [-7.92, +2.29]
+  attenuation of the z slope when flow is added: -21%
+  size only, within event                        n=4481, events=470: z -1.81 [-3.48, -0.14]
+  size + flow, within event                      n=4481, events=470: z -1.63 [-3.86, +0.61]; imb_S -0.79 [-2.23, +0.66]; imb_M +0.37 [-1.24, +1.98]; imb_L +0.57 [-1.09, +2.23]; miss_S +0.52 [-4.95, +5.98]; miss_M +5.20 [-1.68, +12.09]; miss_L -0.45 [-5.02, +4.12]
+  size + flow, Trump series                      n=1822, events=130: z -5.80 [-10.10, -1.51]; imb_S -0.95 [-3.37, +1.47]; imb_M +3.40 [+0.85, +5.95]; imb_L +0.08 [-2.47, +2.63]; miss_S -0.30 [-10.29, +9.70]; miss_M -3.56 [-18.40, +11.27]; miss_L +0.32 [-7.50, +8.13]
+  size + flow, other series                      n=2659, events=340: z -1.23 [-3.85, +1.39]; imb_S -0.39 [-2.09, +1.31]; imb_M -0.37 [-2.22, +1.48]; imb_L +1.23 [-0.98, +3.44]; miss_S +2.32 [-3.22, +7.85]; miss_M +2.51 [-5.14, +10.16]; miss_L -2.82 [-8.61, +2.96]
+  alternative buckets (registered terciles)      n=4481, events=470: z -2.93 [-5.17, -0.68]; imb_t1 +0.48 [-0.96, +1.92]; imb_t2 +1.04 [-0.58, +2.66]; imb_t3 +0.68 [-0.90, +2.27]; miss_t1 +5.64 [-2.53, +13.81]; miss_t2 +2.49 [-1.51, +6.48]; miss_t3 -3.09 [-8.40, +2.22]
+
+ANALYSIS #3. Order-size slope with the adjacent-trade effective spread as a control (sample: contracts with at least one pair).
+  size only, pair sample                         n=2293, events=348: z -3.54 [-7.15, +0.07]
+  size + adjacent-trade spread                   n=2293, events=348: z -2.40 [-6.13, +1.33]; adj_z +2.99 [+0.98, +5.01]
+  size + spread + drift                          n=2293, events=348: z -2.62 [-6.37, +1.13]; adj_z +3.07 [+1.08, +5.05]; dr +2.19 [-0.05, +4.43]
+  attenuation of the z slope with the adjacent-trade spread: 32%   (the gap proxy gave 24%)
+  size only, pair sample, within event           n=2293, events=348: z +1.29 [-2.66, +5.24]
+  size + spread, within event                    n=2293, events=348: z +1.33 [-2.65, +5.30]; adj_z +0.58 [-2.35, +3.52]
+
+===== CELL 109a OUTPUT =====
+PART 1. development_prices.csv: priced 12521; p below 0.01: 0; p above 0.99: 1; p equal to 0.99: 1998; priced and inside [0.01, 0.99]: 12520
+  priced contracts outside [0.01, 0.99]:
+  4892  KXMLBMENTION-26JUN23LADMIN-PITC  KXMLBMENTION   no  0.99
+
+PART 2. Held-out taker-YES contracts, in band, with an earlier order: 4481; with an adjacent opposite-side pair: 2293 (51%)
+  descriptives (pair | no pair):
+   pair     n=2293, events=348, share Trump series 51%, median earlier orders 51, median earlier volume 2390, mean premium +6.44
+   no pair  n=2188, events=389, share Trump series 29%, median earlier orders 7, median earlier volume 201, mean premium +7.71
+
+  pair sample, band FE                         n=2293, events=348: z -3.54 [-7.15, +0.07]
+  pair sample, within event                    n=2293, events=348: z +1.29 [-2.66, +5.24]
+  no-pair sample, band FE                      n=2188, events=389: z -2.11 [-3.76, -0.46]
+  no-pair sample, within event                 n=2188, events=389: z -2.59 [-4.52, -0.67]
+  all, band FE                                 n=4481, events=470: z -2.44 [-4.00, -0.88]
+  all, within event                            n=4481, events=470: z -1.81 [-3.48, -0.14]
+  interaction band FE                          n=4481, events=470: z -2.07 [-3.72, -0.41]; haspair +0.56 [-2.75, +3.87]; zxp -1.60 [-5.41, +2.20]
+  interaction within event                     n=4481, events=470: z -2.51 [-4.31, -0.71]; haspair -0.20 [-3.67, +3.27]; zxp +3.21 [-0.47, +6.89]
+   low: earlier orders 1 to 10
+     low activity, band FE                     n=1543, events=329: z -1.63 [-3.36, +0.09]
+     low activity, within event                n=1543, events=329: z -2.74 [-4.69, -0.80]
+   middle: earlier orders 11 to 37
+     middle activity, band FE                  n=1472, events=303: z -3.77 [-7.47, -0.08]
+     middle activity, within event             n=1472, events=303: z -1.00 [-5.35, +3.35]
+   high: earlier orders 38 to 5027
+     high activity, band FE                    n=1466, events=229: z -2.56 [-8.08, +2.97]
+     high activity, within event               n=1466, events=229: z +3.67 [-1.85, +9.19]
+  Trump series                                 n=1822, events=130: z -3.52 [-6.62, -0.42]
+  other series                                 n=2659, events=340: z -0.98 [-2.95, +0.99]

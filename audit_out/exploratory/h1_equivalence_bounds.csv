@@ -1,0 +1,4 @@
+H1 delta (cents per SD),SE,95% CI,bound,equivalence p
+0.46,0.97,"[-1.45, +2.36]",+-1 cents per SD,0.287
+0.46,0.97,"[-1.45, +2.36]",+-2 cents per SD,0.056
+0.46,0.97,"[-1.45, +2.36]",+-3 cents per SD,0.005

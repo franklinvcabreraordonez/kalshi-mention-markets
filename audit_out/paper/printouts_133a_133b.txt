@@ -1,0 +1,47 @@
+===== CELL 133b OUTPUT (trace the gap between Table 8 and Table A16) =====
+Note added when saving: variant A (registered constants) reproduces Table 8 exactly. The pooled model in this cell includes a side dummy, as Table 8 does; Cell 123a, which produced the pooled rows of Table A16, did not. That is the whole difference (pooled all-contracts -2.51 and -2.17 without the side dummy; -2.46 and -2.12 with it).
+
+held-out taker-YES: n=4481, mean log size 3.4985, sd 0.9177;  taker-NO: n=1881, mean 3.5236, sd 0.9442;  registered constants 3.3440 and 0.9539
+
+Targets in Table 8: taker-YES -2.44, taker-NO -2.42, pooled between -2.46 [-3.80, -1.13], pooled within -2.12 [-3.45, -0.79]
+
+A: registered constants (as Table A16)
+   taker-YES between -2.44 [-4.00, -0.88]   taker-NO between -2.42 [-4.65, -0.19]
+   pooled between   -2.46 [-3.80, -1.13]   pooled within -2.12 [-3.45, -0.79]
+
+B: each side standardized by its own mean and sd
+   taker-YES between -2.34 [-3.85, -0.84]   taker-NO between -2.39 [-4.60, -0.19]
+   pooled between   -2.39 [-3.69, -1.10]   pooled within -2.06 [-3.35, -0.77]
+
+C: both sides standardized by the pooled mean and sd
+   taker-YES between -2.36 [-3.88, -0.85]   taker-NO between -2.35 [-4.51, -0.18]
+   pooled between   -2.39 [-3.69, -1.10]   pooled within -2.06 [-3.35, -0.77]
+
+===== CELL 133a OUTPUT (selection check and minimum detectable effect) =====
+PART 1. Discovery (taker-NO) versus held-out (taker-YES) order-size slope, band FE between events and event FE within event
+  Trump series:
+     held-out taker-YES   between -5.67 [-8.51, -2.83] (se 1.43; 1822 contracts, 130 events)
+                          within  -3.52 [-6.62, -0.42] (se 1.57; 1822 contracts, 130 events)
+     discovery taker-NO   between -2.58 [-6.61, +1.45] (se 2.03; 779 contracts, 122 events)
+                          within  -2.06 [-7.00, +2.88] (se 2.49; 779 contracts, 122 events)
+     difference, between: NO minus YES +2.95 [-1.71, +7.62] (YES slope -5.62, NO slope -2.67)
+     difference, within:  NO minus YES +1.25 [-3.24, +5.74] (YES slope -3.56, NO slope -2.31)
+  Other series:
+     held-out taker-YES   between -0.50 [-2.21, +1.21] (se 0.87; 2659 contracts, 340 events)
+                          within  -0.98 [-2.95, +0.99] (se 1.00; 2659 contracts, 340 events)
+     discovery taker-NO   between -1.81 [-4.47, +0.85] (se 1.35; 1102 contracts, 277 events)
+                          within  -1.71 [-5.01, +1.59] (se 1.67; 1102 contracts, 277 events)
+     difference, between: NO minus YES -1.29 [-4.22, +1.63] (YES slope -0.53, NO slope -1.82)
+     difference, within:  NO minus YES -0.84 [-3.91, +2.24] (YES slope -1.32, NO slope -2.15)
+  All series:
+     held-out taker-YES   between -2.44 [-4.00, -0.88] (se 0.79; 4481 contracts, 470 events)
+                          within  -1.81 [-3.48, -0.14] (se 0.85; 4481 contracts, 470 events)
+     discovery taker-NO   between -2.42 [-4.65, -0.19] (se 1.13; 1881 contracts, 399 events)
+                          within  -1.79 [-4.55, +0.96] (se 1.40; 1881 contracts, 399 events)
+     difference, between: NO minus YES +0.04 [-2.51, +2.58] (YES slope -2.48, NO slope -2.44)
+     difference, within:  NO minus YES -0.22 [-2.79, +2.35] (YES slope -2.05, NO slope -2.27)
+
+PART 2. Prospective plan, primary cut (taker-YES, at least 3 earlier orders): standard error and minimum detectable effect
+  all series: held-out slope -2.93, se 1.06 with 442 events; planned events 520; se at the plan 0.98; minimum detectable effect (one-sided 5%, 80% power) 2.44 cents per SD
+  non-Trump series: held-out slope -0.59, se 1.16 with 317 events; planned events 376; se at the plan 1.06; minimum detectable effect (one-sided 5%, 80% power) 2.64 cents per SD
+  (non-Trump share of held-out events: 72.3%; the plan stops at 520 eligible events)

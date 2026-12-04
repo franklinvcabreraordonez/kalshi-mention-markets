@@ -1,0 +1,1630 @@
+PRINTED OUTPUT OF THE EXPLORATORY CELLS 75a TO 94a (saved notebook outputs, verbatim except that local user-name paths are replaced by <local>).
+These cells answer the referee-style audit questions; the numbers in Sections 4.4, 5.3 and 6 of the paper were printed here and not saved as tables. Registered results are in audit_out/*.json.
+
+===== CELL 75a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 75a  Sec. Press check in the Study 1 confirmation sample (EXPLORATORY; reads saved tables only; changes nothing)
+--- printed output ---
+Values found: split = ['confirmation'] | side = ['no', 'yes'] | rows = 2205 
+
+REPRODUCTION OF THE REGISTERED H2 SAMPLE (registered: n = 617, events = 146, mean +2.33, 95% CI [-1.74, +6.40])
+  rebuilt here: n = 617, events = 146, mean +2.33 cents, 95% CI [-1.74, +6.40], one-sided p = 0.1286
+  MATCHES the registered H2 sample.
+
+EXPLORATORY: KXSECPRESSMENTION, Study 1 confirmation sample (taker-NO, in band)
+  n = 15, events = 3, mean -2.38 cents, 95% CI [-41.94, +37.18], one-sided p = 0.7576
+
+EXPLORATORY: every series with at least 30 contracts (descriptive; no p-values)
+  KXHEARINGMENTION       n =  44, events =  13, mean  -4.54, 95% CI [-23.41, +14.33]
+  KXMAMDANIMENTION       n =  50, events =  22, mean +10.12, 95% CI [-1.69, +21.93]
+  KXTRUMPMENTION         n = 245, events =  44, mean  +1.54, 95% CI [-5.16, +8.23]
+  KXTRUMPMENTIONB        n = 112, events =  20, mean  +7.64, 95% CI [-1.89, +17.17]
+  KXVANCEMENTION         n =  70, events =  17, mean  -3.64, 95% CI [-18.48, +11.20]
+  KXWCMENTION            n =  36, events =   8, mean  +6.35, 95% CI [-6.61, +19.31]
+
+EXPLORATORY: KXSECPRESSMENTION pooled over Study 1 and Study 2B (disjoint events; post hoc pool)
+  n = 221, events = 38, mean +8.11 cents, 95% CI [+2.33, +13.89], one-sided p = 0.0029
+
+These are exploratory looks at one series chosen after a registered breakdown; read them as a replication check on a lead, not as a test.
+
+===== CELL 76a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 76a  Order-size result: robustness to price shape and notional size (EXPLORATORY; reads one saved table; changes nothing)
+--- printed output ---
+Columns: ['ticker', 'event', 'series', 'side', 'p', 'y', 'premium_c', 'z', 'mean_size', 'n_prior', 'vol_prior', 'tercile'] | rows: 4481
+
+Regression of the premium (cents) on size; coefficient is per SD of ln size (z) or ln notional* (D):
+  A. Registered: z + linear price                            -2.48  (SE 0.79)  95% CI [-4.03, -0.93]  n = 4481, clusters = 470 (event)
+  B. z + piecewise-linear price spline (knots .25/.50/.75)   -2.42  (SE 0.80)  95% CI [-3.98, -0.85]  n = 4481, clusters = 470 (event)
+  C. z + price-band fixed effects                            -2.44  (SE 0.79)  95% CI [-4.00, -0.88]  n = 4481, clusters = 470 (event)
+  D. dollar notional* + price spline                         -2.61  (SE 0.86)  95% CI [-4.29, -0.92]  n = 4481, clusters = 470 (event)
+  E. z + price-band FE + series FE                           -2.75  (SE 0.80)  95% CI [-4.33, -1.18]  n = 4481, clusters = 470 (event)
+  F. z + price-band FE, clustered by series                  -2.44  (SE 1.22)  95% CI [-5.09, +0.21]  n = 4481, clusters = 13 (series)
+  G. Within event + price-band FE                            -1.81  (SE 0.85)  95% CI [-3.48, -0.14]  n = 4481, clusters = 470 (event)
+
+REGISTERED CHECK (Study 1b: -2.48, SE 0.79): MATCHES.
+*Notional uses the test price for every earlier order (earlier-order prices are not in the table), so ln(notional) = ln(size) + ln(price).
+
+WHY IT MATTERS: does size track price?  (mean z and mean premium by price band; correlation of z with price = -0.09)
+          n  mean_z  mean_premium
+band                             
+10-25   961    0.36          7.22
+25-40  1011    0.13          6.04
+40-60  1036    0.11          9.15
+60-75   780    0.06          8.61
+75-90   693    0.13          3.45
+
+SLOPE BY PRICE BAND (premium on z within each band; event-clustered; descriptive):
+   10-25: -1.74  (SE 1.09)  95% CI [-3.88, +0.40]  n = 961, events = 327
+   25-40: -5.79  (SE 1.53)  95% CI [-8.81, -2.77]  n = 1011, events = 337
+   40-60: -1.75  (SE 1.68)  95% CI [-5.05, +1.54]  n = 1036, events = 359
+   60-75: -2.22  (SE 1.83)  95% CI [-5.82, +1.37]  n = 780, events = 331
+   75-90: -0.70  (SE 1.51)  95% CI [-3.66, +2.26]  n = 693, events = 300
+
+Exploratory: run after the registered tests on examined data. Report which specifications keep the sign and the interval.
+
+===== CELL 77a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 77a  Which quote data do I have? (read-only; prints structure only, changes nothing)
+--- printed output ---
+1. Saved tables with 'candle' in the name:
+  candle_gate.csv  (0.04 MB)
+     columns: ['series', 'event', 'ticker', 'T', 'http', 'n_candles', 'age_s', 'bid', 'ask', 'price', 'two_sided', 'spread_c', 'usable']
+     quote-like columns, share non-null: {'bid': 0.75, 'ask': 0.75, 'spread_c': 0.63}
+  candle_vs_log.csv  (0.23 MB)
+     columns: ['event', 'ticker', 'minute', 'candle', 'age_s', 'log_bid', 'log_ask', 'c_bid', 'c_ask', 'match']
+     quote-like columns, share non-null: {'log_bid': 1.0, 'log_ask': 1.0, 'c_bid': 0.73, 'c_ask': 0.73}
+
+2. Raw cache:
+  20442 files; top-level entries: ['FED-24DEC-T4.25_1733252100_1734548100.json', 'FED-24DEC-T4.50_1733252100_1734548100.json', 'FED-24DEC-T4.75_1733252100_1734548100.json', 'FED-24DEC-T5.25_1733252100_1734548100.json', 'FED-24JAN-T5.00_1705431300_1706727300.json', 'FED-24JAN-T5.25_1705431300_1706727300.json', 'FED-24JAN-T5.50_1705431300_1706727300.json', 'FED-24JUL-T4.00_1721152500_1722448500.json', 'FED-24JUL-T4.25_1721152500_1722448500.json', 'FED-24JUL-T4.50_1721152500_1722448500.json', 'FED-24JUL-T4.75_1721152500_1722448500.json', 'FED-24JUL-T5.00_1721152500_1722448500.json']
+  files with 'candle' in the path: 0
+  of the first 0 candle files, 0 contain bid/ask fields
+
+Paste this whole output. It decides whether a quote-midpoint premium and a spread control are possible from data already on disk.
+
+===== CELL 77b (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 77b  Quote-data quality and cache inventory (read-only; prints summaries only, changes nothing)
+--- printed output ---
+1. candle_gate.csv: 307 rows, 15 events, 8 series
+   http: {200: 307}
+   usable: {True: 170, False: 137}
+   two_sided: {True: 192, False: 115}
+   n_candles: non-null 1.00; 10/50/90th percentiles [0.0, 28.0, 57.0]
+   age_s: non-null 0.75; 10/50/90th percentiles [10.0, 36.0, 2005.0]
+   spread_c: non-null 0.63; 10/50/90th percentiles [0.0, 0.0, 0.1]
+      series                     event                         ticker                         T  http  n_candles  age_s  bid  ask  price  two_sided  spread_c  usable
+KXMLBMENTION KXMLBMENTION-26JUN12AZCIN KXMLBMENTION-26JUN12AZCIN-BASE 2026-06-13 14:45:37+00:00   200          0    NaN  NaN  NaN    NaN      False       NaN   False
+KXMLBMENTION KXMLBMENTION-26JUN12AZCIN KXMLBMENTION-26JUN12AZCIN-BUNT 2026-06-13 14:45:37+00:00   200          0    NaN  NaN  NaN    NaN      False       NaN   False
+KXMLBMENTION KXMLBMENTION-26JUN12AZCIN KXMLBMENTION-26JUN12AZCIN-ERRO 2026-06-13 14:45:37+00:00   200          0    NaN  NaN  NaN    NaN      False       NaN   False
+KXMLBMENTION KXMLBMENTION-26JUN12AZCIN KXMLBMENTION-26JUN12AZCIN-EXTR 2026-06-13 14:45:37+00:00   200          0    NaN  NaN  NaN    NaN      False       NaN   False
+KXMLBMENTION KXMLBMENTION-26JUN12AZCIN KXMLBMENTION-26JUN12AZCIN-GRAN 2026-06-13 14:45:37+00:00   200          0    NaN  NaN  NaN    NaN      False       NaN   False
+
+2. candle_vs_log.csv: 2315 rows, 26 tickers
+   match: {True: 1453, False: 862}
+   rows with candle and log quotes: 1682; |bid diff| 10/50/90th pct [0.0, 0.0, 0.0], exact equal 0.89; |ask diff| 10/50/90th pct [0.0, 0.0, 0.0], exact equal 0.94
+   candle age_s 10/50/90th pct: [0.0, 60.0, 480.0]
+
+3. raw_cache: 20442 files; extensions {'.json': 20442}
+   name prefixes (top 15): {'KXTRUMPMENTION': 5440, 'KXWCMENTION': 2282, 'KXTRUMPMENTIONB': 1837, 'KXMLBMENTION': 1575, 'KXVANCEMENTION': 1433, 'KXMAMDANIMENTION': 1305, 'KXSECPRESSMENTION': 1201, 'KXBERNIEMENTION': 902, 'KXPOLITICSMENTION': 820, 'KXFOXNEWSMENTION': 775, 'KXHEARINGMENTION': 748, 'KXFEDMENTION': 623, 'KXMENTION': 622, 'KXNFLMENTION': 259, 'FED': 159}
+   KXBERNIEMENTION: KXBERNIEMENTION-25AUG22-ALE_1755806400_1755896400.json | top-level: ['source', 'rows'] | first list: ('rows', ['count_fp', 'created_time', 'is_block_trade', 'no_price_dollars', 'taker_book_side', 'taker_outcome_side', 'taker_side', 'ticker', 'trade_id', 'yes_price_dollars'], 4) | has yes_bid/yes_ask: False
+   KXFED: KXFED-26APR-T2.75_1776189300_1777485300.json | top-level: ['source', 'rows'] | first list: ('rows', ['count_fp', 'created_time', 'is_block_trade', 'no_price_dollars', 'taker_book_side', 'taker_outcome_side', 'taker_side', 'ticker', 'trade_id', 'yes_price_dollars'], 35) | has yes_bid/yes_ask: False
+   KXFEDMENTION: KXFEDMENTION-25DEC-ADP_1765391400_1765398600.json | top-level: ['source', 'rows'] | first list: ('rows', ['count_fp', 'created_time', 'is_block_trade', 'no_price_dollars', 'taker_book_side', 'taker_outcome_side', 'taker_side', 'ticker', 'trade_id', 'yes_price_dollars'], 179) | has yes_bid/yes_ask: False
+   KXFIGHTMENTION: KXFIGHTMENTION-26JUL11GREMCK-BLOO_1782771000_1783874017.json | top-level: ['source', 'rows'] | first list: ('rows', ['count_fp', 'created_time', 'is_block_trade', 'no_price_dollars', 'taker_book_side', 'taker_outcome_side', 'taker_side', 'ticker', 'trade_id', 'yes_price_dollars'], 277) | has yes_bid/yes_ask: False
+   KXFOXNEWSMENTION: KXFOXNEWSMENTION-26APR02-APOL_1775202722_1775220724.json | top-level: ['source', 'rows'] | first list: ('rows', ['count_fp', 'created_time', 'is_block_trade', 'no_price_dollars', 'taker_book_side', 'taker_outcome_side', 'taker_side', 'ticker', 'trade_id', 'yes_price_dollars'], 26) | has yes_bid/yes_ask: False
+   KXHEARINGMENTION: KXHEARINGMENTION-26APR14-AFFO_1776153795_1776171797.json | top-level: ['source', 'rows'] | first list: ('rows', ['count_fp', 'created_time', 'is_block_trade', 'no_price_dollars', 'taker_book_side', 'taker_outcome_side', 'taker_side', 'ticker', 'trade_id', 'yes_price_dollars'], 7) | has yes_bid/yes_ask: False
+   KXLASTWORDMENTION: KXLASTWORDMENTION-26FEB10-BODY_1770681600_1770734841.json | top-level: ['source', 'rows'] | first list: ('rows', ['count_fp', 'created_time', 'is_block_trade', 'no_price_dollars', 'taker_book_side', 'taker_outcome_side', 'taker_side', 'ticker', 'trade_id', 'yes_price_dollars'], 953) | has yes_bid/yes_ask: False
+   KXMAMDANIMENTION: KXMAMDANIMENTION-25NOV06-ADAM_1762346683_1762364685.json | top-level: ['source', 'rows'] | first list: ('rows', ['count_fp', 'created_time', 'is_block_trade', 'no_price_dollars', 'taker_book_side', 'taker_outcome_side', 'taker_side', 'ticker', 'trade_id', 'yes_price_dollars'], 15) | has yes_bid/yes_ask: False
+
+Paste this whole output.
+
+===== CELL 78a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 78a  Print the cells that define the candle check and the test time T (read-only; searches saved notebooks, changes nothing)
+--- printed output ---
+Notebooks searched: ['kalshi_event_window_audit.ipynb']
+
+===== CANDLE CHECK (writes candle_gate.csv): 3 matching cells (showing up to 3) =====
+
+--- kalshi_event_window_audit.ipynb, cell index 67, 4732 characters ---
+# CELL 52 - DATA GATE 4 (public API; reads NO outcomes; saves candle_gate.csv). Kalshi's candlestick endpoints return, per minute, the open/high/low/close of the YES BID and the YES ASK.
+# Question: for past (archived) mention events, do those minute candles give a usable two-sided quote at the Study 1 test time T = last close - delta?
+# Uses a random sample of DEVELOPMENT events only (no outcomes are read). Reports how fresh the last candle before T is, how often the quote is two-sided, and how wide the spreads are.
+import time, requests
+from pathlib import Path
+N_EVENTS, SEED52, WINDOW_MIN, CAP_S = 15, 5252, 60, 360
+BASE52 = "https://external-api.kalshi.com/trade-api/v2"
+OUT52 = OUT_DIR if "OUT_DIR" in globals() else Path("audit_out")
+
+def get52(path, params, tries=6):
+    wait = 5
+    for _ in range(tries):
+        try: r = requests.get(BASE52 + path, params=params, timeout=30)
+        except Exception as e: print("network error:", type(e).__name__); time.sleep(wait); continue
+        if r.status_code == 429: print(f"rate limited, waiting {wait}s"); time.sleep(wait); wait = min(wait * 2, 120); continue
+        return r
+    return None
+
+def qpx(d, k):                                              # a price from {'close_dollars': '0.5600'} or the older {'close': 56} (cents)
+    if not isinstance(d, dict): return np.nan
+    if d.get(k + "_dollars") is not None: return float(d[k + "_dollars"])
+    if d.get(k) is not None: return float(d[k]) / 100.0
+    return np.nan
+
+ev = pd.read_csv(OUT52 / "sample_freeze_events.csv"); ct = pd.read_csv(OUT52 / "sample_freeze_contracts.csv")
+dev = ev[ev["split"] == "development"].copy(); pick = dev.sample(min(N_EVENTS, len(dev)), random_state=SEED52)
+rows, t_req, n429 = [], [], 0
+for _, e in pick.iterrows():
+    T = pd.to_datetime(e["last_close_utc"], utc=True, format="ISO8601") - pd.Timedelta(hours=float(e["delta_h"])); Tts = int(T.timestamp())
+    for tk in ct.loc[ct["event"] == e["event"], "ticker"]:
+        t0 = time.time(); r = get52(f"/historical/markets/{tk}/candlesticks", {"start_ts": Tts - WINDOW_MIN * 60, "end_ts": Tts + 60, "period_interval": 1}); t_req.append(time.time() - t0)
+        row = {"series": e["series"], "event": e["event"], "ticker": tk, "T": T, "http": None if r is None else r.status_code, "n_candles": 0, "age_s": np.nan, "bid": np.nan, "ask": np.nan, "price": np.nan}
+        if r is not None and r.status_code == 200:
+            js = r.json(); lst = js.get("candlesticks") or next((v for v in js.values() if isinstance(v, list)), []); row["n_candles"] = len(lst)
+            before = [c for c in lst if c.get("end_period_ts") is not None and c["end_period_ts"] <= Tts]
+            if before:
+                c = max(before, key=lambda x: x["end_period_ts"]); row.update({"age_s": Tts - c["end_period_ts"], "bid": qpx(c.get("yes_bid"), "close"), "ask": qpx(c.get("yes_ask"), "close"), "price": qpx(c.get("price"), "close")})
+        rows.append(row)
+G = pd.DataFrame(rows); G["two_sided"] = (G["bid"] > 0) & (G["ask"] < 1) & (G["bid"] < G["ask"]); G["spread_c"] = np.where(G["two_sided"], 100 * (G["ask"] - G["bid"]).round(6), np.nan)
+G["usable"] = (G["age_s"] <= CAP_S) & G["two_sided"]; G.to_csv(OUT52 / "candle_gate.csv", index=False)
+n = len(G); ok = G["http"] == 200
+print(f"CANDLE GATE (development events only, no outcomes): {pick['event'].nunique()} events, {n} contracts requested | HTTP 200: {100 * ok.mean():.0f}% | median {np.median(t_req):.2f} s per request")
+print(f"  at least one candle in the {WINDOW_MIN} minutes before T: {100 * (G['n_candles'] > 0).mean():.0f}% | a candle at or before T: {100 * G['age_s'].notna().mean():.0f}%")
+for lab, lim in (("within 1 minute of T", 60), (f"within {CAP_S // 60} minutes of T (the plan's freshness cap)", CAP_S), ("within 60 minutes of T", 3600)):
+    print(f"  last candle {lab}: {100 * (G['age_s'] <= lim).mean():.0f}%")
+print(f"  of ALL contracts: two-sided quote at that candle {100 * G['two_sided'].mean():.0f}%, usable (two-sided and fresh within {CAP_S // 60} min) {100 * G['usable'].mean():.0f}%")
+if G["usable"].any(): print(f"  spread of usable quotes, cents: quartiles {G.loc[G['usable'], 'spread_c'].quantile([.25, .5, .75]).round(1).tolist()}; share at or under 2 cents {100 * (G.loc[G['usable'], 'spread_c'] <= 2).mean():.0f}%")
+print("\nBY SERIES (share of contracts that are usable, and median usable spread in cents):"); display(G.groupby("series").agg(contracts=("ticker", "size"), events=("event", "nunique"), usable_pct=("usable", lambda x: 100 * x.mean()), median_spread_c=("spread_c", "median")).round(1))
+print("\nEXAMPLES:"); display(G[["ticker", "T", "n_candles", "age_s", "bid", "ask", "price", "spread_c", "usable"]].head(10).reset_index(drop=True))
+
+--- kalshi_event_window_audit.ipynb, cell index 68, 2457 characters ---
+# CELL 52a - Re-read of the candle gate (OFFLINE: reads only audit_out/candle_gate.csv written by Cell 52; NO API calls; NO outcomes).
+# Cell 52's spread summary mixed in contracts priced near 0 or 1 cent (for example bid 0.0099, ask 0.0100), which the plan's 0.10-0.90 band excludes. This restricts everything to the band.
+from pathlib import Path
+OUT52a = OUT_DIR if "OUT_DIR" in globals() else Path("audit_out")
+G = pd.read_csv(OUT52a / "candle_gate.csv"); G["mid"] = np.where(G["two_sided"], (G["bid"] + G["ask"]) / 2, np.nan)
+n = len(G); two = G["two_sided"]; inb = two & G["mid"].between(0.10, 0.90); ext = two & ~G["mid"].between(0.10, 0.90)
+print(f"CANDLE GATE RE-READ: {n} contracts in {G['event'].nunique()} events (development events only, no outcomes)")
+print(f"  a candle at or before T: {100 * G['age_s'].notna().mean():.0f}% | two-sided quote at that candle: {100 * two.mean():.0f}%")
+print(f"  of the two-sided quotes: inside the 0.10-0.90 band {100 * inb.sum() / max(two.sum(), 1):.0f}%, outside it (priced near 0 or 1) {100 * ext.sum() / max(two.sum(), 1):.0f}%")
+print("\nIN-BAND TWO-SIDED QUOTES AS A SHARE OF ALL CONTRACTS, by how old the last candle is (Study 1's last-trade analog: 38% of contracts priced and in band):")
+for lab, lim in (("candle within 1 minute of T", 60), ("within 6 minutes", 360), ("within 60 minutes", 3600)): print(f"  {lab}: {100 * (inb & (G['age_s'] <= lim)).mean():.0f}%")
+for lab, mask in (("in-band, any age up to 60 min", inb & (G["age_s"] <= 3600)), ("in-band, fresh within 6 min", inb & (G["age_s"] <= 360))):
+    if mask.any(): print(f"  spread of {lab}, cents: quartiles {G.loc[mask, 'spread_c'].quantile([.25, .5, .75]).round(1).tolist()} (n = {int(mask.sum())}); share at or under 2 cents {100 * (G.loc[mask, 'spread_c'] <= 2).mean():.0f}%")
+print("\nBY SERIES:"); display(G.assign(any_candle=G["age_s"].notna(), in_band=inb, in_band_fresh6=inb & (G["age_s"] <= 360), spread_inband=np.where(inb, G["spread_c"], np.nan)).groupby("series").agg(
+    contracts=("ticker", "size"), events=("event", "nunique"), any_candle_pct=("any_candle", lambda x: 100 * x.mean()), in_band_pct=("in_band", lambda x: 100 * x.mean()),
+    in_band_fresh6_pct=("in_band_fresh6", lambda x: 100 * x.mean()), median_spread_inband_c=("spread_inband", "median")).round(1))
+print("\nEXAMPLES of in-band quotes:"); display(G.loc[inb, ["ticker", "age_s", "bid", "ask", "mid", "spread_c"]].head(8).round(4).reset_index(drop=True))
+
+--- kalshi_event_window_audit.ipynb, cell index 115, 2934 characters ---
+# CELL 77b  Quote-data quality and cache inventory (read-only; prints summaries only, changes nothing)
+# Summarizes the 15-event candle check (how complete and fresh were candle quotes, and did they match the live logger) and sorts the raw cache into file families.
+import json, re
+from collections import Counter
+from pathlib import Path
+import numpy as np, pandas as pd
+s77_root = OUT_DIR if "OUT_DIR" in globals() else Path("audit_out")
+q = lambda s: s.quantile([0.1, 0.5, 0.9]).round(1).tolist()
+g = pd.read_csv(s77_root / "candle_gate.csv", low_memory=False)
+print(f"1. candle_gate.csv: {len(g)} rows, {g['event'].nunique()} events, {g['series'].nunique()} series")
+for c in ["http", "usable", "two_sided"]:
+    print(f"   {c}:", g[c].value_counts(dropna=False).to_dict())
+for c in ["n_candles", "age_s", "spread_c"]:
+    x = pd.to_numeric(g[c], errors="coerce"); print(f"   {c}: non-null {x.notna().mean():.2f}; 10/50/90th percentiles {q(x.dropna()) if x.notna().any() else 'n/a'}")
+print(g.head(5).to_string(index=False))
+v = pd.read_csv(s77_root / "candle_vs_log.csv", low_memory=False)
+print(f"\n2. candle_vs_log.csv: {len(v)} rows, {v['ticker'].nunique()} tickers")
+print("   match:", v["match"].value_counts(dropna=False).to_dict())
+both = v.dropna(subset=["c_bid", "c_ask", "log_bid", "log_ask"])
+if len(both):
+    db = (both["c_bid"] - both["log_bid"]).abs(); da = (both["c_ask"] - both["log_ask"]).abs()
+    print(f"   rows with candle and log quotes: {len(both)}; |bid diff| 10/50/90th pct {q(db)}, exact equal {np.mean(db == 0):.2f}; |ask diff| 10/50/90th pct {q(da)}, exact equal {np.mean(da == 0):.2f}")
+x = pd.to_numeric(v["age_s"], errors="coerce"); print("   candle age_s 10/50/90th pct:", q(x.dropna()) if x.notna().any() else "n/a")
+raw = s77_root / "raw_cache"; files = sorted([p for p in raw.rglob("*") if p.is_file()], key=lambda p: (not p.name.startswith("KX"), p.name)) if raw.exists() else []
+fam = Counter(re.split(r"[-_.]", p.name)[0] for p in files)
+print(f"\n3. raw_cache: {len(files)} files; extensions {dict(Counter(p.suffix for p in files))}")
+print("   name prefixes (top 15):", dict(fam.most_common(15)))
+seen = set()
+for p in files:
+    f = re.split(r"[-_.]", p.name)[0]
+    if f in seen or len(seen) >= 8: continue
+    seen.add(f)
+    try:
+        t = p.read_text(encoding="utf-8", errors="ignore"); j = json.loads(t); inner = None
+        top = list(j.keys())[:8] if isinstance(j, dict) else f"list of {len(j)}"
+        if isinstance(j, dict):
+            for k, val in j.items():
+                if isinstance(val, list) and val and isinstance(val[0], dict): inner = (k, list(val[0].keys())[:12], len(val)); break
+        print(f"   {f}: {p.name[:60]} | top-level: {top} | first list: {inner} | has yes_bid/yes_ask: {bool(re.search('yes_bid|yes_ask', t))}")
+    except Exception as e:
+        print(f"   {f}: {p.name[:60]} | not JSON ({type(e).__name__})")
+print("\nPaste this whole output.")
+
+===== TEST TIME T / LAST CLOSE (where last_close is assigned): 1 matching cells (showing up to 3) =====
+
+--- kalshi_event_window_audit.ipynb, cell index 36, 3753 characters ---
+# CELL 29 (revised again) - Mention-market census: how many series, events and contracts exist beyond FOMC? (RUN). No price-outcome analysis.
+# Fixes: (1) timestamps are parsed with format="ISO8601" because Kalshi mixes formats with and without microseconds; the default parser
+# turned some into missing values and undercounted late events. (2) MAX_SERIES now covers all MENTION series (the first run listed only 80 of 429).
+# Needs list_all (Cell 17) and the API client (Cell 03). This takes a while (several minutes to about 20); you may run it overnight.
+# Gate (fixed in the plan): >= 100 events with >= 8 resolved markets each. Events closing after 2025-12-31 are the candidate confirmatory sample.
+MAX_SERIES = 450
+MIN_RESOLVED = 8
+CUTOFF = pd.Timestamp("2026-01-01", tz="UTC")
+
+def parse_utc(s):
+    try:
+        return pd.to_datetime(s, utc=True, errors="coerce", format="ISO8601")
+    except (ValueError, TypeError):                                    # very old pandas: parse one by one
+        def one(x):
+            try:
+                return pd.Timestamp(datetime.fromisoformat(re.sub(r"(\.\d{6})\d+", r"\1", str(x).replace("Z", "+00:00"))))
+            except (ValueError, TypeError):
+                return pd.NaT
+        return pd.to_datetime(s.map(one), utc=True)
+
+all_series = cli.get("/series").get("series", [])
+ms29 = [s for s in all_series if "MENTION" in (s.get("ticker") or "").upper()]
+print(len(ms29), "series have MENTION in the ticker; listing markets for up to", MAX_SERIES)
+now29 = pd.Timestamp.now(tz="UTC")
+rows29 = []
+for i, s in enumerate(ms29[:MAX_SERIES]):
+    if i and i % 50 == 0:
+        print(f"  ... {i} series listed")
+    mk29 = list_all(s["ticker"])
+    if not mk29:
+        continue
+    d = pd.DataFrame(mk29)
+    d["vol"] = pd.to_numeric(d.get("volume_fp"), errors="coerce")
+    d["close"] = parse_utc(d["close_time"]) if "close_time" in d else pd.to_datetime(pd.Series(pd.NaT, index=d.index), utc=True)
+    resolved = d[d["result"].isin(["yes", "no"])] if "result" in d else d.iloc[0:0]
+    ev_close = d.groupby("event_ticker")["close"].min()                       # one close time per event
+    ev_res = resolved.groupby("event_ticker").size().reindex(ev_close.index, fill_value=0)
+    ok = ev_res >= MIN_RESOLVED
+    rows29.append({"series": s["ticker"], "title": (s.get("title") or "")[:40], "markets": len(d),
+                   "events": len(ev_close), "events_ge8": int(ok.sum()), "events_ge8_2026plus": int((ok & (ev_close >= CUTOFF)).sum()),
+                   "resolved": len(resolved), "share_yes": float((resolved["result"] == "yes").mean()) if len(resolved) else float("nan"),
+                   "volume_total": float(d["vol"].sum()), "volume_median": float(d["vol"].median()),
+                   "first_close": d["close"].min(), "last_close": d["close"].max(),
+                   "events_last_12m": int((ev_close >= now29 - pd.Timedelta(days=365)).sum()),
+                   "close_unparsed": int(d["close"].isna().sum())})
+census29 = pd.DataFrame(rows29).sort_values("events_ge8", ascending=False)
+display(census29.head(40).round(3))
+tot_ge8, tot_new = int(census29["events_ge8"].sum()), int(census29["events_ge8_2026plus"].sum())
+print(f"\nTOTAL across {len(census29)} series with markets: {int(census29['events'].sum())} events, {int(census29['markets'].sum())} markets, "
+      f"{int(census29['resolved'].sum())} resolved, volume {census29['volume_total'].sum():,.0f} contracts")
+print(f"events with >= {MIN_RESOLVED} resolved markets: {tot_ge8}  (of which closing after 2025-12-31: {tot_new})")
+print("markets whose close_time could not be parsed:", int(census29["close_unparsed"].sum()))
+print("GATE (>= 100 events with >= 8 resolved markets):", "PASS" if tot_ge8 >= 100 else "FAIL")
+
+Paste this whole output.
+
+===== CELL 78b (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 78b  Print the cell that froze the sample (where last_close_utc and delta_h come from) and the "real-time last close" rule (read-only; searches saved notebooks, changes nothing)
+--- printed output ---
+===== SAMPLE FREEZE (writes sample_freeze_events.csv with last_close_utc): 5 matching cells (showing up to 2) =====
+
+--- kalshi_event_window_audit.ipynb, cell index 48, 4196 characters ---
+# CELL 39 - Freeze the sample list and its hash (RUN). METADATA ONLY: event and contract tickers, split labels and delta per series. No prices and no outcomes are read.
+# Applies the confirmed rules: series and delta from sel33b (Cell 37); an eligible contract is a binary any-mention contract (broad count filter, no "event does not qualify")
+# with a yes/no result (only its EXISTENCE is used, never its value); an eligible event has at least 8 eligible contracts and a real-time last close; the split uses the earliest
+# market open time (before 2026-07-01 = development, otherwise confirmation). Needs sel33b (Cell 37), cov33b (Cell 37), BROAD_RE (Cell 36), list_all (Cell 17).
+# Save the printed hashes somewhere time-stamped (email them to yourself, or post them to a registry) BEFORE any non-FOMC outcome is read.
+import hashlib
+FREEZE_SPLIT, MIN_ELIG_EVENT = pd.Timestamp("2026-07-01", tz="UTC"), 8
+FREEZE_AT = pd.Timestamp.now(tz="UTC")
+
+def parse_utc(s):
+    try:
+        return pd.to_datetime(s, utc=True, errors="coerce", format="ISO8601")
+    except (ValueError, TypeError):
+        def one(x):
+            try:
+                return pd.Timestamp(datetime.fromisoformat(re.sub(r"(\.\d{6})\d+", r"\1", str(x).replace("Z", "+00:00"))))
+            except (ValueError, TypeError):
+                return pd.NaT
+        return pd.to_datetime(s.map(one), utc=True)
+
+ev_rows, ct_rows = [], []
+for ser, dl in sel33b.sort_index().items():
+    d = pd.DataFrame(list_all(ser))
+    d["open"], d["close"] = parse_utc(d["open_time"]), parse_utc(d["close_time"])
+    w = d["custom_strike"].map(lambda c: (c or {}).get("Word") if isinstance(c, dict) else None) if "custom_strike" in d else pd.Series(None, index=d.index)
+    w = w.fillna(d.get("yes_sub_title", pd.Series("", index=d.index))).fillna("").str.strip()
+    d["word"] = w
+    d["elig"] = d["result"].isin(["yes", "no"]) & ~w.map(lambda x: bool(BROAD_RE.search(x))) & (w != "Event does not qualify")
+    g = d.groupby("event_ticker").agg(open_min=("open", "min"), close_max=("close", "max"), n_elig=("elig", "sum"))
+    g["real_time"] = g["close_max"].notna() & ~((g["close_max"].dt.second == 0) & (g["close_max"].dt.microsecond == 0))
+    g = g[(g["n_elig"] >= MIN_ELIG_EVENT) & g["real_time"]]
+    for evt, r in g.sort_index().iterrows():
+        split = "development" if r["open_min"] < FREEZE_SPLIT else "confirmation"
+        ev_rows.append({"series": ser, "delta_h": int(dl), "event": evt, "split": split, "open_min_utc": r["open_min"].strftime("%Y-%m-%dT%H:%M:%SZ"),
+                        "last_close_utc": r["close_max"].strftime("%Y-%m-%dT%H:%M:%S.%fZ"), "n_eligible": int(r["n_elig"])})
+        for _, c in d[(d["event_ticker"] == evt) & d["elig"]].sort_values("ticker").iterrows():
+            ct_rows.append({"series": ser, "event": evt, "ticker": c["ticker"], "word": c["word"], "split": split})
+events_df, contracts_df = pd.DataFrame(ev_rows), pd.DataFrame(ct_rows)
+ev_path, ct_path = OUT_DIR / "sample_freeze_events.csv", OUT_DIR / "sample_freeze_contracts.csv"
+events_df.to_csv(ev_path, index=False, lineterminator="\n")
+contracts_df.to_csv(ct_path, index=False, lineterminator="\n")
+sel33b.to_csv(OUT_DIR / "sample_freeze_delta_by_series.csv", header=True, lineterminator="\n")
+cov33b.to_csv(OUT_DIR / "sample_freeze_dev_coverage.csv", lineterminator="\n")           # saved so a kernel restart cannot lose Cell 37's results
+sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+h_ev, h_ct = sha(ev_path), sha(ct_path)
+h_all = hashlib.sha256((h_ev + h_ct).encode()).hexdigest()
+print(f"Frozen at {FREEZE_AT:%Y-%m-%d %H:%M:%S} UTC")
+print(events_df.groupby("split").agg(events=("event", "nunique"), contracts=("n_eligible", "sum")))
+print("series:", events_df["series"].nunique(), "| contracts file rows:", len(contracts_df), "(must equal the contracts total above)")
+print("\nSHA-256 events file   :", h_ev)
+print("SHA-256 contracts file:", h_ct)
+print("SHA-256 combined      :", h_all)
+print("\nFiles:", ev_path, "|", ct_path)
+print("NEXT: save the three hashes and both files somewhere time-stamped (an email to yourself, a private repository commit, or a public registry) before any non-FOMC outcome is read.")
+
+--- kalshi_event_window_audit.ipynb, cell index 52, 5222 characters ---
+# CELL 42 - Baseline word rates and the orthogonalization slope g, from DEVELOPMENT outcomes only (RUN). NO PRICES.
+# Registered definitions: b = (wins + 5 * r_series) / (n + 5) for the exact same word string in earlier events of the same series (an event is earlier if it CLOSED before the
+# focal event's first market opened); with no history b = r_series; with no earlier events in the series, r_series is the pooled rate over all earlier events.
+# g = the within-event OLS slope of the standardized salience S_rank on b over the valid development contracts; S_perp = S_rank - g * (b - event mean of b over valid contracts).
+# Confirmation outcomes are not used here: that split's rows are discarded unseen. Needs list_all (Cell 17) and the frozen files from Cell 39 and Cell 40a. Saves its outputs.
+import json
+K_PRIOR = 5
+ev42 = pd.read_csv(OUT_DIR / "sample_freeze_events.csv")
+ct42 = pd.read_csv(OUT_DIR / "sample_freeze_contracts.csv")
+sal42 = pd.read_csv(OUT_DIR / "salience_panel.csv")
+
+def compute_baseline(contracts_o, events, targets, k=K_PRIOR):
+    """contracts_o: event, series, word, y (0/1). events: event, series, open_min_utc, last_close_utc. Returns a Series b indexed like the rows of the target events."""
+    ev = events.drop_duplicates("event").set_index("event")
+    t_open = pd.to_datetime(ev["open_min_utc"], utc=True); t_close = pd.to_datetime(ev["last_close_utc"], utc=True)
+    c = contracts_o[["event", "series", "word", "y"]]
+    by_event = {e: g for e, g in c.groupby("event")}
+    series_of = ev["series"]
+    parts = []
+    for e in targets:
+        s, t0 = series_of[e], t_open[e]
+        earlier = t_close.index[(t_close < t0).to_numpy()]
+        earlier_s = [x for x in earlier if series_of[x] == s and x in by_event]
+        prev_s = pd.concat([by_event[x] for x in earlier_s]) if earlier_s else c.iloc[0:0]
+        if len(prev_s):
+            r = float(prev_s["y"].mean())
+        else:
+            prev_all = pd.concat([by_event[x] for x in earlier if x in by_event]) if len(earlier) else c.iloc[0:0]
+            r = float(prev_all["y"].mean()) if len(prev_all) else np.nan
+        stats = prev_s.groupby("word")["y"].agg(["sum", "count"]) if len(prev_s) else pd.DataFrame({"sum": [], "count": []})
+        cur = by_event[e]
+        wins = cur["word"].map(stats["sum"]).fillna(0.0).to_numpy(); n = cur["word"].map(stats["count"]).fillna(0.0).to_numpy()
+        parts.append(pd.Series((wins + k * r) / (n + k), index=cur.index))
+    return pd.concat(parts) if parts else pd.Series(dtype=float)
+
+def make_s_perp(df, g):
+    ok = df["s_rank"].notna() & df["b"].notna()
+    bbar = df.loc[ok].groupby("event")["b"].transform("mean")
+    out = pd.Series(np.nan, index=df.index)
+    out[ok] = df.loc[ok, "s_rank"] - g * (df.loc[ok, "b"] - bbar)
+    return out
+
+def estimate_g(df):
+    v = df.loc[df["s_rank"].notna() & df["b"].notna()]
+    v = v[v.groupby("event")["b"].transform("size") >= 2]
+    bc = v["b"] - v.groupby("event")["b"].transform("mean"); sc = v["s_rank"] - v.groupby("event")["s_rank"].transform("mean")
+    return float((bc * sc).sum() / (bc ** 2).sum()), len(v), int(v["event"].nunique())
+
+if True:
+    dev_ct = ct42[ct42["split"] == "development"].copy()
+    dev_tickers = set(dev_ct["ticker"])
+    pieces = []
+    for ser in sorted(dev_ct["series"].unique()):
+        d = pd.DataFrame(list_all(ser))
+        pieces.append(d.loc[d["ticker"].isin(dev_tickers), ["ticker", "result"]])      # confirmation rows are dropped here, unseen
+    res = pd.concat(pieces).drop_duplicates("ticker")
+    dev_ct = dev_ct.merge(res, on="ticker", how="left")
+    bad = int((~dev_ct["result"].isin(["yes", "no"])).sum())
+    dev_ct = dev_ct[dev_ct["result"].isin(["yes", "no"])].copy()
+    dev_ct["y"] = (dev_ct["result"] == "yes").astype(int)
+    dev_ct[["ticker", "y"]].to_csv(OUT_DIR / "outcomes_dev.csv", index=False)
+    dev_ev = ev42[ev42["split"] == "development"]
+    dev_ct["b"] = compute_baseline(dev_ct, dev_ev, list(dev_ev["event"]))
+    dev_ct = dev_ct.merge(sal42[["ticker", "s_raw", "s_rank", "valid", "map_status"]], on="ticker", how="left")
+    g, n_g, ev_g = estimate_g(dev_ct)
+    dev_ct["s_perp"] = make_s_perp(dev_ct, g)
+    dev_ct[["ticker", "event", "series", "word", "b", "s_rank", "s_perp"]].to_csv(OUT_DIR / "baseline_dev.csv", index=False)
+    json.dump({"g": g, "k_prior": K_PRIOR, "development_contracts_used": n_g, "development_events_used": ev_g,
+               "estimated_at_utc": str(pd.Timestamp.now(tz="UTC"))}, open(OUT_DIR / "orthogonalization_g.json", "w"), indent=1)
+    v = dev_ct[dev_ct["s_perp"].notna()]
+    chk = float(((v["b"] - v.groupby("event")["b"].transform("mean")) * v["s_perp"]).sum())
+    print(f"development contracts: {len(dev_ct)} with outcomes ({bad} without a yes/no result were dropped) in {dev_ct['event'].nunique()} events")
+    print(f"baseline rate defined for {dev_ct['b'].notna().mean():.0%} of them; median b = {dev_ct['b'].median():.3f}")
+    print(f"g = {g:.4f}, estimated from {n_g} valid development contracts in {ev_g} events (saved to audit_out/orthogonalization_g.json)")
+    print(f"check: within-event sum of (b - event mean) * S_perp = {chk:.2e} (should be about 0), SD of S_perp = {v['s_perp'].std():.3f}")
+
+===== RULE MENTIONING A REAL-TIME LAST CLOSE: 4 matching cells (showing up to 2) =====
+
+--- kalshi_event_window_audit.ipynb, cell index 40, 4410 characters ---
+# CELL 33 - Coverage at event-END anchors (RUN). BLIND-SAFE: prices and order counts only, never outcomes.
+# Anchor for an event whose closes are real-time: T_A = the LAST close among the event's markets (close_max) minus DELTA hours; the test price is the
+# last order in the 5 hours before T_A. Events whose last close is a round clock time are placeholders (no timing information) and are excluded.
+# Needs p31 (Cell 31), list_all (Cell 17), fetch_trades (Cell 05), parse_trades (Cell 04), collapse_fills (Cell 08). Roughly 15-30 minutes.
+DELTAS_H, LOOKBACK_H, BAND33, MIN_COV = [1, 3, 6], 5, (0.10, 0.90), 0.60
+
+def parse_utc(s):
+    try:
+        return pd.to_datetime(s, utc=True, errors="coerce", format="ISO8601")
+    except (ValueError, TypeError):
+        def one(x):
+            try:
+                return pd.Timestamp(datetime.fromisoformat(re.sub(r"(\.\d{6})\d+", r"\1", str(x).replace("Z", "+00:00"))))
+            except (ValueError, TypeError):
+                return pd.NaT
+        return pd.to_datetime(s.map(one), utc=True)
+
+rows33, excluded33 = [], []
+for ser, grp in p31.groupby("series"):
+    d_all = pd.DataFrame(list_all(ser))
+    if d_all.empty:
+        continue
+    d_all["open"] = parse_utc(d_all["open_time"])
+    d_all["close"] = parse_utc(d_all["close_time"])
+    for evt in grp["event"].unique():
+        d = d_all[d_all["event_ticker"] == evt]
+        close_max = d["close"].max()
+        if pd.isna(close_max) or (close_max.second == 0 and close_max.microsecond == 0):
+            excluded33.append({"series": ser, "event": evt, "reason": "placeholder (round) last close"})
+            continue
+        elig = set(grp.loc[grp["event"] == evt, "ticker"])
+        for _, m in d[d["ticker"].isin(elig)].iterrows():
+            t0, t1 = m["open"].timestamp(), close_max.timestamp()
+            src, raw = fetch_trades(m["ticker"], t0, t1 + 1)
+            o = pd.DataFrame(columns=["ts", "price_c"])
+            if raw:
+                f = parse_trades(raw, m["ticker"]); f = f[(f["ts"] >= t0) & (f["ts"] <= t1)]
+                if len(f):
+                    o = collapse_fills(f).sort_values("ts")
+            row = {"series": ser, "event": evt, "ticker": m["ticker"]}
+            for dl in DELTAS_H:
+                ta = t1 - dl * 3600
+                prev = o[(o["ts"] <= ta) & (o["ts"] > ta - LOOKBACK_H * 3600)] if len(o) else o
+                p = float(prev["price_c"].iloc[-1]) / 100 if len(prev) else np.nan
+                row[f"priced_{dl}h"] = bool(len(prev))
+                row[f"inband_{dl}h"] = bool(len(prev)) and BAND33[0] <= p <= BAND33[1]
+            rows33.append(row)
+    print(f"  {ser}: {sum(1 for r in rows33 if r['series'] == ser)} contracts at real-time events")
+
+p33 = pd.DataFrame(rows33)
+ex33 = pd.DataFrame(excluded33)
+agg = {"contracts": ("ticker", "size"), "events": ("event", "nunique")}
+for dl in DELTAS_H:
+    agg[f"priced_{dl}h"] = (f"priced_{dl}h", "mean")
+    agg[f"priced_inband_{dl}h"] = (f"inband_{dl}h", "mean")
+cov33 = p33.groupby("series").agg(**agg)
+cov33["placeholder_events_excluded"] = ex33.groupby("series").size().reindex(cov33.index, fill_value=0) if len(ex33) else 0
+display(cov33.round(2))
+
+# Rule (proposed): per series pick the DELTA with the highest share of contracts that are priced AND inside the 0.10-0.90 band,
+# among deltas where at least 60% of contracts are priced; a series with no such delta is excluded.
+sel = {}
+for ser, r in cov33.iterrows():
+    ok = [dl for dl in DELTAS_H if r[f"priced_{dl}h"] >= MIN_COV]
+    if ok:
+        sel[ser] = max(ok, key=lambda dl: (round(r[f"priced_inband_{dl}h"], 6), -dl))     # ties go to the smaller delta
+sel33 = pd.Series(sel, name="delta_hours")
+print("\nSelected delta per series (hours before the last close):")
+display(sel33.to_frame())
+kept = cov33.loc[list(sel)] if sel else cov33.iloc[0:0]
+tot_c = int(kept["contracts"].sum()) if len(kept) else 0
+exp_inband = float(sum(kept.loc[s, "contracts"] * kept.loc[s, f"priced_inband_{dl}h"] for s, dl in sel.items())) if sel else 0.0
+print(f"series kept: {len(kept)} of {len(cov33)} | sampled contracts in kept series: {tot_c} | expected priced-in-band contracts: {exp_inband:.0f} "
+      f"({(exp_inband / max(tot_c, 1)):.0%} of those contracts)")
+print(f"events excluded as placeholders: {len(ex33)} of {p31['event'].nunique()} sampled")
+p33.drop(columns=[]).to_csv(OUT_DIR / "anchor_coverage_end_anchor.csv", index=False)
+
+--- kalshi_event_window_audit.ipynb, cell index 41, 3634 characters ---
+# CELL 34 - Sample sizing under the proposed rules (RUN). METADATA ONLY plus Cell 33's price-coverage rates; no outcomes are analyzed.
+# Needs sel33 and cov33 (Cell 33) and list_all (Cell 17). Applies the PROPOSED in-band floor: a series whose selected delta leaves under 20% of its
+# contracts priced and inside the 0.10-0.90 band is dropped (the Cell 33 rule alone kept series such as Last Word with 0% usable contracts).
+INBAND_FLOOR, SPLIT34 = 0.20, pd.Timestamp("2026-07-01", tz="UTC")
+COUNT_RE34 = re.compile(r"(.+?)\s+(\d+)\s*\+(?:\s*times)?")
+
+def parse_utc(s):
+    try:
+        return pd.to_datetime(s, utc=True, errors="coerce", format="ISO8601")
+    except (ValueError, TypeError):
+        def one(x):
+            try:
+                return pd.Timestamp(datetime.fromisoformat(re.sub(r"(\.\d{6})\d+", r"\1", str(x).replace("Z", "+00:00"))))
+            except (ValueError, TypeError):
+                return pd.NaT
+        return pd.to_datetime(s.map(one), utc=True)
+
+rows34 = []
+for ser, dl in sel33.items():
+    rate = float(cov33.loc[ser, f"priced_inband_{dl}h"])
+    if rate < INBAND_FLOOR:
+        rows34.append({"series": ser, "delta_h": dl, "inband_rate": rate, "kept": False})
+        continue
+    d = pd.DataFrame(list_all(ser))
+    d["open"], d["close"] = parse_utc(d["open_time"]), parse_utc(d["close_time"])
+    word = d["custom_strike"].map(lambda c: (c or {}).get("Word") if isinstance(c, dict) else None) if "custom_strike" in d else pd.Series(None, index=d.index)
+    word = word.fillna(d.get("yes_sub_title", pd.Series("", index=d.index))).fillna("")
+    d["elig"] = d["result"].isin(["yes", "no"]) & ~word.str.fullmatch(COUNT_RE34.pattern, flags=re.I) & (word != "Event does not qualify")
+    g = d.groupby("event_ticker").agg(open_min=("open", "min"), close_max=("close", "max"), n_elig=("elig", "sum"))
+    g["real_time"] = g["close_max"].notna() & ~((g["close_max"].dt.second == 0) & (g["close_max"].dt.microsecond == 0))
+    g = g[(g["n_elig"] >= 8) & g["real_time"]]
+    conf, dev = g[g["open_min"] >= SPLIT34], g[g["open_min"] < SPLIT34]
+    rows34.append({"series": ser, "delta_h": dl, "inband_rate": rate, "events_dev": len(dev), "events_conf": len(conf),
+                   "contracts_dev": int(dev["n_elig"].sum()), "contracts_conf": int(conf["n_elig"].sum()),
+                   "projected_inband_conf": float(conf["n_elig"].sum()) * rate, "kept": True})
+tbl34 = pd.DataFrame(rows34)
+display(tbl34.round(2))
+k = tbl34[tbl34["kept"]]
+n_conf, n_dev = float(k["projected_inband_conf"].sum()), float((k["contracts_dev"] * k["inband_rate"]).sum())
+print(f"\nSeries kept: {len(k)} of {len(tbl34)} | real-time eligible events: development {int(k['events_dev'].sum())}, confirmation {int(k['events_conf'].sum())}")
+print(f"Projected priced-in-band contracts: development {n_dev:,.0f}, confirmation {n_conf:,.0f}  (eligible contracts in confirmation: {int(k['contracts_conf'].sum()):,})")
+# Minimum detectable effect on the salience coefficient per 1 SD of the (within-event standardized) salience index:
+# MDE = (z_alpha_one_sided + z_power) * resid_sd * sqrt(design_effect) / sqrt(n). Assumptions (judgment): residual sd 0.5, design effect 1.5, alpha 0.05 one-sided, power 80%.
+mde = lambda n: (1.645 + 0.842) * 0.5 * np.sqrt(1.5) / np.sqrt(n) * 100 if n > 0 else float("nan")
+print(f"Minimum detectable effect per SD of salience (cents; one-sided, 80% power, residual sd 0.5, design effect 1.5): confirmation {mde(n_conf):.1f}, development {mde(n_dev):.1f}")
+print("These are rough: they ignore the loss from event fixed effects and assume the confirmation sample resembles the development sample.")
+
+Paste this whole output.
+
+===== CELL 78c (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 78c  (A) What do books look like at in-band prices? (offline)  (B) print the order-building cells (read-only)
+--- printed output ---
+A. Candle books at in-band prices (candle close price between 0.10 and 0.90): 0 of 307 contracts have a candle, in-band price
+   none: no contract has a candle with an in-band close price
+   for contrast, candles with out-of-band price: 231; two-sided share 83%
+
+===== B. def collapse_fills: 1 matching cells (showing the last one) =====
+
+--- kalshi_event_window_audit.ipynb, cell index 8, 2131 characters ---
+# CELL 08 - Event helpers and event table (RUN)
+assert not SERIES_FED.startswith("PASTE"), "Set SERIES_FED in Cell 02, then re-run Cell 02"
+N_EVENTS = 4   # audit the same-meeting event plus the next 3 meetings
+
+def _close_ts(m):
+    return datetime.fromisoformat(m["close_time"].replace("Z", "+00:00")).timestamp()
+
+def markets_for_release(series, rel):
+    # The API ignored my close-time filter, so filter client-side: keep events that close no earlier than
+    # 12h before the release, ordered by close time, and take the first N_EVENTS.
+    mk = list_markets(series, None, rel - 86400, rel + CLOSE_PAD_DAYS * 86400)
+    by = {}
+    for m in mk:
+        m["close_ts"] = _close_ts(m)
+        by.setdefault(m.get("event_ticker", "UNKNOWN"), []).append(m)
+    ranked = sorted(by.items(), key=lambda kv: min(x["close_ts"] for x in kv[1]))
+    ranked = [(k, v) for k, v in ranked if min(x["close_ts"] for x in v) >= rel - 12 * 3600]
+    return ranked[:N_EVENTS]
+
+def collapse_fills(df):
+    # Fills that share (ticker, timestamp) are one taker order split across resting orders. Merge them:
+    # contracts are summed and price is volume-weighted.
+    d = df.copy()
+    d["pxq"] = d["price_c"] * d["count"]
+    g = d.groupby(["ticker", "ts"], as_index=False).agg(count=("count", "sum"), pxq=("pxq", "sum"))
+    g["price_c"] = np.where(g["count"] > 0, g["pxq"] / g["count"], np.nan)
+    return g[["ts", "ticker", "price_c", "count"]].dropna(subset=["price_c"])
+
+ev_type, date, series = EVENTS[0]
+rel = release_epoch(ev_type, date)
+chosen = markets_for_release(series, rel)
+rows_ev = []
+for evt_tk, ml in chosen:
+    c = min(x["close_ts"] for x in ml)
+    rows_ev.append({"event_ticker": evt_tk, "n_markets": len(ml),
+                    "close_et": datetime.fromtimestamp(c, ET).strftime("%Y-%m-%d %H:%M"),
+                    "close_min_vs_release": round((c - rel) / 60, 1),
+                    "status": ml[0].get("status")})
+print(f"events selected for {ev_type} {date} (release = {datetime.fromtimestamp(rel, ET):%Y-%m-%d %H:%M} ET):")
+display(pd.DataFrame(rows_ev))
+mk = [m for _, ml in chosen for m in ml]   # used by Cell 09
+
+===== B. def parse_trades: 1 matching cells (showing the last one) =====
+
+--- kalshi_event_window_audit.ipynb, cell index 4, 1306 characters ---
+# CELL 04 - Trade parsing (accepts a few field-name variants; fails loudly if none match)
+def _ts(t):
+    for k in ("created_time", "created_ts", "ts", "timestamp"):
+        v = t.get(k)
+        if v is None:
+            continue
+        if isinstance(v, (int, float)):
+            return float(v)
+        s = re.sub(r"(\.\d{6})\d+", r"\1", str(v).replace("Z", "+00:00"))
+        try:
+            dt = datetime.fromisoformat(s)
+            return (dt if dt.tzinfo else dt.replace(tzinfo=UTC)).timestamp()
+        except ValueError:
+            continue
+    raise KeyError(f"no timestamp field; keys seen: {sorted(t.keys())}")
+
+def _price_cents(t):
+    if t.get("yes_price") is not None:
+        return float(t["yes_price"])
+    if t.get("yes_price_dollars") is not None:
+        return 100.0 * float(t["yes_price_dollars"])
+    raise KeyError(f"no yes-price field; keys seen: {sorted(t.keys())}")
+
+def _count(t):
+    for k in ("count", "count_fp", "contracts"):
+        if t.get(k) is not None:
+            return float(t[k])
+    return 1.0
+
+def parse_trades(rows, ticker):
+    out = [{"ts": _ts(t), "ticker": t.get("ticker", ticker), "price_c": _price_cents(t), "count": _count(t)}
+           for t in rows]
+    return pd.DataFrame(out, columns=["ts", "ticker", "price_c", "count"])
+
+print("parser ready")
+
+===== B. CELL 63a (order-flow features): 1 matching cells (showing the last one) =====
+
+--- kalshi_event_window_audit.ipynb, cell index 94, 5070 characters ---
+# CELL 63a - BLIND PREPARATION for a held-out test of the order-size result. Uses PRICES AND RAW TRADES ONLY: no outcome is read, loaded or used anywhere in this cell. Writes audit_out/exploratory/dev_flow_features.csv and prints its SHA-256.
+# (1) Fixed constants taken from the samples already analyzed: tercile cut-offs of the mean earlier order size, and the standard deviation of ln(mean size), in the Study 1 premium sample.
+# (2) Order-flow features for every DEVELOPMENT contract priced inside 0.10-0.90, built exactly as in Cell 62b (same window, same order merging, last order excluded), with the same validation against the registered development prices and sides.
+# (3) Blind counts of the planned held-out sample: development contracts whose last order was a taker-YES (their outcomes have never been analyzed; the taker-NO ones were used in Study 2B and in Cell 62c/62d), and the standard error the Study 1 result implies for that sample size.
+# Needs Cells 60a and 62b run in this session (it reuses load_rows, orders and files from 62b).
+assert REPRO_OK and all(n in globals() for n in ("load_rows", "orders", "files", "SMALL", "BIG")), "run Cells 60a and 62b first (same notebook session)"
+FFo = pd.read_csv(EXP / "flow_features.csv"); FFo["ln_mean_size"] = np.log(FFo["mean_size"]); AA = S1[["ticker", "event"]].merge(FFo, on="ticker", how="inner").dropna(subset=["mean_size"])
+c1, c2 = AA["mean_size"].quantile([1 / 3, 2 / 3]).to_numpy(); sd_ln = float(AA["ln_mean_size"].std(ddof=1)); mu_ln = float(AA["ln_mean_size"].mean()); n_ev_A = int(AA["event"].nunique())
+print(f"CONSTANTS FROM THE STUDY 1 PREMIUM SAMPLE ({len(AA)} contracts, {n_ev_A} events): tercile cut-offs of mean earlier order size = {c1:.2f} and {c2:.2f} contracts; ln(mean size) has mean {mu_ln:.4f} and SD {sd_ln:.4f}.")
+DEV_PATH = globals().get("DEV_PATH_OVERRIDE", AUD / "development_prices.csv")
+dv = pd.read_csv(DEV_PATH); dv["Tm"] = pd.to_datetime(dv["T_utc"], utc=True, format="ISO8601", errors="coerce"); dv = dv[dv["p"].between(0.10, 0.90) & dv["Tm"].notna()].copy()
+out, val = [], []
+for i, r in enumerate(dv.itertuples(index=False)):
+    d = load_rows(r.ticker); rec = {"ticker": r.ticker, "event": r.event, "series": r.series, "side": r.side, "p": r.p}
+    if d is not None:
+        g = orders(d, r.Tm)
+        if g is not None:
+            last = g.iloc[-1]; val.append({"price_ok": abs(last["px"] - r.p) < 0.006, "side_ok": last["side"] == r.side}); pr = g.iloc[:-1]
+            if len(pr):
+                v = pr["cnt"].sum(); rec.update({"n_prior": len(pr), "vol_prior": v, "mean_size": pr["cnt"].mean(), "median_size": pr["cnt"].median(), "small_share": float((pr["cnt"] <= SMALL).mean()), "big_vol_share": float(pr.loc[pr["cnt"] >= BIG, "cnt"].sum() / v),
+                                                  "block_share": float(pr["bq"].sum() / v), "yes_imb": float((pr["yq"].sum() - (v - pr["yq"].sum())) / v)})
+    out.append(rec)
+    if (i + 1) % 2000 == 0: print(f"  {i + 1} of {len(dv)} development contracts processed")
+FD = pd.DataFrame(out); Vd = pd.DataFrame(val); okd = float((Vd["price_ok"] & Vd["side_ok"]).mean()) if len(Vd) else 0.0
+print(f"VALIDATION: raw trades found for {len(Vd)} of {len(dv)} in-band development contracts; the rebuilt last order matches the registered price and side for {100*okd:.1f}% of them.")
+if len(Vd) and okd >= 0.98:
+    path = EXP / "dev_flow_features.csv"; FD.to_csv(path, index=False, lineterminator="\n"); h = hashlib.sha256(path.read_bytes()).hexdigest(); has = FD["n_prior"].notna() if "n_prior" in FD else pd.Series(False, index=FD.index)
+    FD["is_yes"] = FD["side"] == "yes"; held = FD[FD["is_yes"] & has]; seen = FD[~FD["is_yes"] & has]
+    se_pred = 1.01 * np.sqrt(n_ev_A / max(held["event"].nunique(), 1))
+    print(f"\nSaved {path.name}. SHA-256: {h}\nStore this hash outside the computer (email it to yourself) BEFORE any development outcome beyond those already used is analyzed.")
+    print(f"\nBLIND COUNTS (no outcomes): in-band development contracts with at least one earlier order: {int(has.sum())} of {len(FD)}.")
+    print(f"  PLANNED HELD-OUT SAMPLE (last order taker-YES): {len(held)} contracts in {held['event'].nunique()} events, {held['series'].nunique()} series.")
+    print(f"  already seen in Study 2B / Cells 62c-62d (last order taker-NO): {len(seen)} contracts in {seen['event'].nunique()} events.")
+    print(f"  If the Study 1 precision scales with the number of events, the standard error of the size coefficient on the held-out sample is about {se_pred:.2f} cents per SD (Study 1: 1.01 with {n_ev_A} events); an effect of -2.8 would then have a t-statistic near {2.8 / se_pred:.1f}, an effect of half that size near {1.4 / se_pred:.1f}.")
+    print("\nHeld-out sample by series:"); show(held.groupby("series").agg(contracts=("ticker", "size"), events=("event", "nunique")).sort_values("contracts", ascending=False))
+else: print("STOP: the parsing does not reproduce the registered development prices and sides well enough (need at least 98%); do not proceed. Paste this output to me.")
+
+Paste this whole output.
+
+===== CELL 79a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 79a  Order-size result with alternative size measures and liquidity/imbalance controls (EXPLORATORY; offline; reads two saved tables; changes nothing)
+--- printed output ---
+held-out rows: 4481 | merged feature columns found: ['median_size', 'small_share', 'big_vol_share', 'yes_imb'] | rows with features: 4481
+
+Coefficient on the FIRST regressor (cents of premium per SD), with 95% CI clustered by event; every row also has price-band fixed effects:
+  1. Mean size (registered measure, z)                 band FE: -2.44 [-4.00, -0.88] | within event: -1.81 [-3.48, -0.14]  (n = 4481)
+  2. Median size, ln, standardized                     band FE: -2.16 [-3.58, -0.75] | within event: -1.52 [-2.93, -0.10]  (n = 4481)
+  3. Share of orders at or below the small-lot cut     band FE: +1.83 [+0.44, +3.22] | within event: +1.57 [+0.15, +2.99]  (n = 4481)
+  4. Share of volume in large orders                   band FE: -1.66 [-3.18, -0.13] | within event: -0.58 [-2.19, +1.02]  (n = 4481)
+  5. Mean size + order-side imbalance                  band FE: -2.32 [-3.88, -0.76] | within event: -1.79 [-3.46, -0.13]  (n = 4481)
+  6. Mean size + imbalance + ln number of orders       band FE: -2.11 [-3.78, -0.44] | within event: -1.54 [-3.27, +0.20]  (n = 4481)
+
+Expected signs if small orders go with a larger premium: rows 1-2 negative, row 3 positive, row 4 negative. Compare row 1 with Cell 76a (C: -2.44, G: -1.81).
+Exploratory: run after the registered tests on examined data. Report all six rows, not a selection.
+
+===== CELL 80a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 80a  Event overlap, time stability, series-level inference and the CI on the 6.6-cent premium (EXPLORATORY; offline; reads saved tables; changes nothing)
+--- printed output ---
+REGISTERED CHECK, band FE on all held-out contracts (Cell 76a: -2.44): -2.44 [-4.00, -0.88] (n = 4481, events = 470)
+
+1. EVENT OVERLAP WITH THE STUDY 2B SAMPLE (audit C6)
+   held-out events: 470 | Study 2B events: 424 | in both: 400 (85% of held-out events; 96% of held-out contracts)
+   order-size estimate on held-out events NOT in the Study 2B sample (band FE): -2.42 [-6.36, +1.53] (n = 197, events = 70) | within event: -0.35 [-6.67, +5.98] (n = 197, events = 70)
+
+2. TIME STABILITY (audit C16): events split into thirds by market open time
+   earliest third  2025-02-12 to 2026-03-05: band FE -3.16 [-5.97, -0.34] (n = 1591, events = 157)
+   middle third    2026-03-06 to 2026-05-11: band FE -3.63 [-6.49, -0.77] (n = 1385, events = 156)
+   latest third    2026-05-11 to 2026-06-30: band FE -1.84 [-4.17, +0.49] (n = 1505, events = 157)
+   with month fixed effects (band FE): -3.01 [-4.51, -1.51] (n = 4481, events = 470)
+
+3. SERIES-LEVEL INFERENCE (audit C8): coefficient within each series (band FE, event clusters), series with at least 10 events
+           series  events    n  beta   se
+ KXFOXNEWSMENTION      10   47 -7.53 8.54
+ KXHEARINGMENTION      29  159 -1.08 4.04
+ KXMAMDANIMENTION      57  358 -2.56 1.69
+        KXMENTION      29  185 -3.71 4.32
+     KXMLBMENTION      51  199 -2.16 1.76
+KXPOLITICSMENTION      46  270  0.42 3.05
+KXSECPRESSMENTION      37  436 -1.07 2.42
+   KXTRUMPMENTION      85 1236 -6.81 1.95
+  KXTRUMPMENTIONB      45  586 -4.65 2.01
+   KXVANCEMENTION      28  343 -1.99 2.77
+      KXWCMENTION      40  540  4.73 1.96
+   random-effects mean (DerSimonian-Laird weights, Hartung-Knapp interval, 11 series): -2.02 [-4.27, +0.24] | tau = 2.53 | I2 = 53%
+   series-level sign-flip permutation test of the weighted mean (2048 flips): weighted mean -2.06, one-sided p = 0.0708
+
+4. THE 6.6-CENT PREMIUM (audit A5): Study 1 confirmation sample, in band, analyzed
+   n = 2205 contracts in 172 events | mean premium +6.64 cents, 95% CI [+3.90, +9.38] (CR1, clustered by event)
+
+Exploratory: report all rows. Series-level and permutation results are the main inference for the order-size claim.
+
+===== CELL 80b (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 80b  Print Cells 62b, 62c and 62d from the saved notebook (read-only; searches saved notebooks, changes nothing)
+--- printed output ---
+===== CELL 62b: 1 matching cells (showing up to the last two) =====
+
+--- kalshi_event_window_audit.ipynb, cell index 91, 5018 characters ---
+# CELL 62b - READ-ONLY on raw_cache: build per-contract ORDER-FLOW features from the saved raw trades and VALIDATE the parsing by reproducing the registered test prices and sides. Writes only audit_out/exploratory/flow_features.csv. No API calls.
+# Window and order logic copy Cell 43: orders in (T - 5 h, T], fills with the same timestamp merged into one order, taker side = side with the larger fill count. The LAST order (the registered test price) is excluded from every feature, so features describe the flow BEFORE it (no mechanical link to the premium).
+# Features: n_prior (orders), vol_prior (contracts), mean_size, median_size, small_share (share of orders of at most 5 contracts), big_vol_share (share of volume in orders of at least 100 contracts), block_share (share of volume flagged as block trades), yes_imb ((taker-YES volume - taker-NO volume) / volume).
+# Thresholds (5 and 100) are fixed here in advance, not tuned. Assumed record fields: created_time, count_fp, yes_price_dollars, taker_side, is_block_trade, trade_id (the fields seen in Cell 61e).
+assert REPRO_OK, "run Cell 60a first (same notebook session)"
+import time
+CD = AUD / "raw_cache"; LOOK_H = 5; SMALL, BIG = 5, 100
+files = {}
+for f in CD.glob("*.json"): files.setdefault(f.stem.rsplit("_", 2)[0], []).append(f)
+T_all = pd.concat([S1[["ticker", "event", "T", "p", "side"]].assign(src="Study 1"), S2[["ticker", "event", "T", "p", "side"]].assign(src="Study 2B")], ignore_index=True).rename(columns={"T": "Tm"})
+def load_rows(tk):
+    rows = []
+    for f in files.get(tk, []):
+        try: rows += json.loads(f.read_text(encoding="utf-8")).get("rows", [])
+        except Exception: pass
+    if not rows: return None
+    d = pd.DataFrame(rows); d["ts"] = pd.to_datetime(d["created_time"], utc=True, format="ISO8601", errors="coerce"); d["cnt"] = pd.to_numeric(d["count_fp"], errors="coerce"); d["px"] = pd.to_numeric(d["yes_price_dollars"], errors="coerce")
+    d["blk"] = d["is_block_trade"].astype(str).str.lower().isin(["true", "1"]) if "is_block_trade" in d else False
+    if "trade_id" in d: d = d.drop_duplicates("trade_id")
+    return d.dropna(subset=["ts", "cnt", "px"])
+def orders(d, T):
+    f = d[(d["ts"] > T - pd.Timedelta(hours=LOOK_H)) & (d["ts"] <= T)]
+    if f.empty: return None
+    f = f.assign(pxq=f["px"] * f["cnt"], yq=np.where(f["taker_side"] == "yes", f["cnt"], 0.0), bq=np.where(f["blk"], f["cnt"], 0.0))
+    g = f.groupby("ts").agg(cnt=("cnt", "sum"), pxq=("pxq", "sum"), yq=("yq", "sum"), bq=("bq", "sum")).reset_index(); g["px"] = g["pxq"] / g["cnt"]
+    sv = (f.groupby(["ts", "taker_side"])["cnt"].sum().reset_index().sort_values(["ts", "cnt"], ascending=[True, False], kind="stable").drop_duplicates("ts").set_index("ts")["taker_side"]); g["side"] = g["ts"].map(sv)
+    return g.sort_values("ts").reset_index(drop=True)
+out, val, t0 = [], [], time.time()
+for i, r in enumerate(T_all.itertuples(index=False)):
+    d = load_rows(r.ticker); rec = {"ticker": r.ticker, "src": r.src}
+    if d is not None and pd.notna(r.Tm):
+        g = orders(d, r.Tm)
+        if g is not None:
+            last = g.iloc[-1]; val.append({"price_ok": abs(last["px"] - r.p) < 0.006, "side_ok": last["side"] == r.side}); pr = g.iloc[:-1]
+            if len(pr):
+                v = pr["cnt"].sum(); rec.update({"n_prior": len(pr), "vol_prior": v, "mean_size": pr["cnt"].mean(), "median_size": pr["cnt"].median(), "small_share": float((pr["cnt"] <= SMALL).mean()), "big_vol_share": float(pr.loc[pr["cnt"] >= BIG, "cnt"].sum() / v),
+                                                  "block_share": float(pr["bq"].sum() / v), "yes_imb": float((pr["yq"].sum() - (v - pr["yq"].sum())) / v)})
+    out.append(rec)
+    if (i + 1) % 1000 == 0: print(f"  {i + 1} of {len(T_all)} contracts processed ({time.time() - t0:.0f} s)")
+FF = pd.DataFrame(out); V = pd.DataFrame(val); ok = float((V["price_ok"] & V["side_ok"]).mean()) if len(V) else 0.0
+print(f"VALIDATION: raw trades found for {len(V)} of {len(T_all)} contracts; the reconstructed last order matches the registered price (within 0.6 cent) and side for {100*ok:.1f}% of them (price alone {100*V['price_ok'].mean():.1f}%, side alone {100*V['side_ok'].mean():.1f}%)." if len(V) else "VALIDATION FAILED: no contract could be rebuilt from the cache.")
+if len(V) and ok >= 0.98:
+    FF.to_csv(EXP / "flow_features.csv", index=False); has = FF["n_prior"].notna() if "n_prior" in FF else pd.Series(False, index=FF.index)
+    print(f"Saved flow_features.csv: {int(has.sum())} contracts with at least one earlier order in the window ({100*has.mean():.0f}% of {len(FF)}).")
+    print("\nDISTRIBUTION OF THE FEATURES (contracts with prior orders):"); show(FF.loc[has, ["n_prior", "vol_prior", "mean_size", "median_size", "small_share", "big_vol_share", "block_share", "yes_imb"]].describe(percentiles=[0.1, 0.5, 0.9]).round(3))
+else: print("STOP: the parsing does not reproduce the registered test prices and sides well enough (need at least 98%); do not run Cell 62c. Paste this output to me.")
+
+===== CELL 62c: 1 matching cells (showing up to the last two) =====
+
+--- kalshi_event_window_audit.ipynb, cell index 92, 3204 characters ---
+# CELL 62c - EXPLORATORY: does the order flow before the last order predict the premium or the sell-YES net return? A clientele / demand-pressure check (Barber-Odean, Han-Kumar style). OFFLINE (reads flow_features.csv from Cell 62b).
+# Family declared in advance: 5 features (ln mean order size, small-order share, big-order volume share, block share, YES-taker imbalance), each standardized, and 2 outcomes = 10 tests. Outcome A: premium p - y over all analyzed Study 1 contracts, controls = price p and a taker-YES dummy.
+# Outcome B: net return of selling YES in the pooled taker-NO samples (H2 and P1B), control = price p. Event-clustered CR1 errors; Holm adjustment across the 10 tests. Cents. All exploratory.
+assert REPRO_OK and "ols_multi" in globals(), "run Cells 60a, 61a and 62b first (same notebook session)"
+FF = pd.read_csv(EXP / "flow_features.csv"); FF["ln_mean_size"] = np.log(FF["mean_size"]); FEAT = ["ln_mean_size", "small_share", "big_vol_share", "block_share", "yes_imb"]
+A = S1.merge(FF.drop(columns=["src"]), on="ticker", how="left"); A["gap_c"] = 100 * A["gap"]; A["yes"] = (A["side"] == "yes").astype(float)
+Bn = pd.concat([H2[["ticker", "event", "p", "r"]].rename(columns={"r": "net"}), P1B[["ticker", "event", "p", "R"]].rename(columns={"R": "net"})], ignore_index=True).merge(FF.drop(columns=["src"]), on="ticker", how="left"); Bn["net_c"] = 100 * Bn["net"]
+rows = []
+for outc, d0, yv, ctrl in (("A: premium p - y (Study 1, all analyzed)", A, "gap_c", ["p", "yes"]), ("B: sell-YES net return (H2 + P1B pooled)", Bn, "net_c", ["p"])):
+    for f in FEAT:
+        d = d0.dropna(subset=[f, yv] + ctrl).copy()
+        if d["event"].nunique() < 30 or d[f].std() == 0: rows.append({"outcome": outc, "feature": f, "n": len(d), "coef": np.nan, "p_raw": np.nan}); continue
+        d["z"] = (d[f] - d[f].mean()) / d[f].std(ddof=1); t, G, N = ols_multi(d[yv], [d["z"]] + [d[c] for c in ctrl], d["event"], ["z"] + ctrl); r = t.iloc[1]; tt = r["coef"] / r["se"]
+        rows.append({"outcome": outc, "feature": f, "n": N, "events": G, "coef (cents per SD)": round(r["coef"], 2), "SE": round(r["se"], 2), "95% CI": f"[{r['lo']:+.2f}, {r['hi']:+.2f}]", "p_raw": 2 * (1 - T_CDF(abs(tt), G - 1))})
+R62 = pd.DataFrame(rows); ok = R62["p_raw"].notna(); m = int(ok.sum()); o = R62.loc[ok, "p_raw"].sort_values().index; adj = np.minimum(1.0, np.maximum.accumulate((m - np.arange(m)) * R62.loc[o, "p_raw"].to_numpy()))
+R62["p_Holm"] = np.nan; R62.loc[o, "p_Holm"] = adj; R62["p_raw"] = R62["p_raw"].round(4); R62["p_Holm"] = R62["p_Holm"].round(4); R62.to_csv(EXP / "flow_features_tests.csv", index=False)
+print(f"ORDER-FLOW FEATURES AND THE PREMIUM / NET RETURN (exploratory; family of {m} tests, Holm-adjusted):"); show(R62)
+print("\nHow to read: a positive 'yes_imb' coefficient on the premium would mean the YES premium is larger where the earlier flow was more YES-heavy (demand pressure); a positive 'small_share' or negative 'ln_mean_size' would mean larger premia where the flow is more retail-like. Only p_Holm below 0.05 would deserve a prospective test; everything else is a description. The features come from the same 5-hour window as the registered price but exclude the last order.")
+
+===== CELL 62d: 1 matching cells (showing up to the last two) =====
+
+--- kalshi_event_window_audit.ipynb, cell index 93, 6513 characters ---
+# CELL 62d - EXPLORATORY: how robust is the order-size result of Cell 62c? Series fixed effects, volume controls, within-event comparison, a minimum of 3 earlier orders, each sample separately, and a tercile table. OFFLINE.
+# Features tested (the two that mattered in 62c): ln_mean_size (log of the mean earlier order size) and big_vol_share (share of earlier volume in orders of at least 100 contracts), each standardized within the sample used.
+# Outcome A = premium p - y (Study 1, all analyzed; control: price, taker-YES dummy). Outcome B = sell-YES net return (H2 and P1B, pooled and separately; control: price). Event-clustered CR1 errors. Cents. Exploratory.
+# CORRECTION: an earlier version of this cell reported a 'volume controls' row for ln_mean_size that was NOT identified (ln_mean_size = ln volume - ln orders exactly) and hid it behind a pseudo-inverse. This version checks that the focal feature is identified given the other regressors and reports 'not identified' instead of a number.
+# ln_mean_size is therefore tested with ln orders alone and with ln volume alone (each valid); big_vol_share keeps the joint volume and orders controls.
+assert REPRO_OK and (EXP / "flow_features.csv").exists(), "run Cells 60a and 62b first (same notebook session)"
+def ols_multi(y, X, cluster, names):
+    X = np.column_stack([np.ones(len(y))] + [np.asarray(c, float) for c in X]); y = np.asarray(y, float); codes, _ = pd.factorize(np.asarray(cluster)); G = codes.max() + 1; N, k = X.shape
+    bread = np.linalg.pinv(X.T @ X); b = bread @ X.T @ y; u = y - X @ b; sc = np.zeros((G, k)); np.add.at(sc, codes, X * u[:, None])
+    V = (G / (G - 1)) * ((N - 1) / (N - k)) * bread @ (sc.T @ sc) @ bread; se = np.sqrt(np.clip(np.diag(V), 0, None)); h = T_Q(0.975, G - 1)
+    return pd.DataFrame({"term": ["const"] + list(names), "coef": b, "se": se, "lo": b - h * se, "hi": b + h * se}), G, N
+def identified(z, others):
+    O = np.column_stack([np.ones(len(z))] + [np.asarray(c, float) for c in others]); z = np.asarray(z, float); res = z - O @ (np.linalg.pinv(O) @ z)
+    return float(res.var() / z.var()) > 1e-6
+def demean(df, cols, by="event"): return {c: (df[c] - df.groupby(by)[c].transform("mean")).to_numpy(float) for c in cols}
+FF = pd.read_csv(EXP / "flow_features.csv").drop(columns=["src"]); FF["ln_mean_size"] = np.log(FF["mean_size"]); FF["ln_vol"] = np.log(FF["vol_prior"].clip(lower=1e-6)); FF["ln_n"] = np.log(FF["n_prior"])
+A = S1.assign(gap_c=100 * S1["gap"], yes=(S1["side"] == "yes").astype(float)); A = A.merge(FF, on="ticker", how="inner")
+H2n = H2.assign(net_c=100 * H2["r"]).merge(FF, on="ticker", how="inner"); P1n = P1B.assign(net_c=100 * P1B["R"]).merge(FF, on="ticker", how="inner"); Bp = pd.concat([H2n, P1n], ignore_index=True)
+DATA = [("A: premium, Study 1", A, "gap_c", ["p", "yes"]), ("B: net return, pooled H2+P1B", Bp, "net_c", ["p"]), ("B: net return, H2 only (Study 1)", H2n, "net_c", ["p"]), ("B: net return, P1B only (Study 2B)", P1n, "net_c", ["p"])]
+rows = []
+SPECS = {"ln_mean_size": ["base", "+ series FE", "+ ln orders", "+ ln volume", "+ series FE + ln orders", "within-event", "base, at least 3 earlier orders"],
+         "big_vol_share": ["base", "+ series FE", "+ series FE + ln volume + ln orders", "within-event", "base, at least 3 earlier orders"]}
+for dname, d0, yv, ctrl in DATA:
+    for feat, specs in SPECS.items():
+        for spec in specs:
+            d = d0.dropna(subset=[feat, yv, "ln_vol", "ln_n"] + ctrl).copy()
+            if spec.endswith("3 earlier orders"): d = d[d["n_prior"] >= 3]
+            if spec == "within-event": d = d[d.groupby("event")["event"].transform("size") >= 2]
+            if d["event"].nunique() < 30 or d[feat].std() == 0: rows.append({"outcome": dname, "feature": feat, "specification": spec, "n": len(d), "note": "too few events"}); continue
+            d["z"] = (d[feat] - d[feat].mean()) / d[feat].std(ddof=1)
+            if spec == "within-event":
+                dm = demean(d, [yv, "z"] + ctrl); t, G, N = ols_multi(dm[yv], [dm["z"]] + [dm[c] for c in ctrl], d["event"], ["z"] + ctrl)
+            else:
+                ex, nm = [], []
+                if "series FE" in spec: fe = pd.get_dummies(d["series"], drop_first=True, dtype=float); ex += [fe[c] for c in fe]; nm += list(fe.columns)
+                if "ln volume" in spec: ex += [d["ln_vol"]]; nm += ["ln_vol"]
+                if "ln orders" in spec: ex += [d["ln_n"]]; nm += ["ln_n"]
+                if not identified(d["z"], [d[c] for c in ctrl] + ex): rows.append({"outcome": dname, "feature": feat, "specification": spec, "n": len(d), "note": "NOT IDENTIFIED (feature is a linear function of the controls)"}); continue
+                t, G, N = ols_multi(d[yv], [d["z"]] + [d[c] for c in ctrl] + ex, d["event"], ["z"] + ctrl + nm)
+            r = t.iloc[1]; rows.append({"outcome": dname, "feature": feat, "specification": spec, "n": N, "events": G, "coef (cents per SD)": round(r["coef"], 2), "SE": round(r["se"], 2), "95% CI": f"[{r['lo']:+.2f}, {r['hi']:+.2f}]"})
+Rb = pd.DataFrame(rows); Rb.to_csv(EXP / "order_size_robustness.csv", index=False); print("ORDER-SIZE RESULT: ROBUSTNESS (exploratory; cents per SD of the feature):"); show(Rb)
+tr = []
+for dname, d0, yv, ctrl in DATA[:2]:
+    d = d0.dropna(subset=["ln_mean_size", yv]).copy(); d["tercile"] = pd.qcut(d["ln_mean_size"], 3, labels=["smallest orders", "middle", "largest orders"])
+    for tl, g in d.groupby("tercile", observed=True):
+        c = cents(cl_mean(g["event"], g[yv] / 100)); tr.append({"outcome": dname, "tercile of mean earlier order size": tl, "median mean order size (contracts)": round(g["mean_size"].median(), 1), "n": c["n"], "events": c["clusters"], "mean (cents)": round(c["mean"], 2), "95% CI": f"[{c['ci_lo']:+.2f}, {c['ci_hi']:+.2f}]"})
+Tr = pd.DataFrame(tr); Tr.to_csv(EXP / "order_size_terciles.csv", index=False); print("\nBY TERCILE OF MEAN EARLIER ORDER SIZE (exploratory):"); show(Tr)
+print("\nHow to read: if the coefficient keeps its sign and rough size (about -2 to -3 cents per SD) with series fixed effects, activity controls (orders or volume, one at a time for ln_mean_size) and within events, and in both samples separately, the order-size pattern is not just a series or liquidity effect. The tercile table shows the economics: the premium and the sell-YES net return in the smallest-order tercile versus the largest. All of this was found in samples that have already been examined many times, so it needs a held-out test before it can be called a finding.")
+
+Paste this whole output.
+
+===== CELL 81a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 81a  Print what Cells 62c and 62d found (offline; reads three saved tables; changes nothing)
+--- printed output ---
+===== flow_features_tests.csv =====
+                                 outcome       feature    n  events  coef (cents per SD)   SE         95% CI  p_raw  coef  p_Holm
+A: premium p - y (Study 1, all analyzed)  ln_mean_size 2067   165.0                -2.82 1.01 [-4.81, -0.82] 0.0059   NaN  0.0355
+A: premium p - y (Study 1, all analyzed)   small_share 2067   165.0                 1.48 1.04 [-0.57, +3.53] 0.1568   NaN  0.4705
+A: premium p - y (Study 1, all analyzed) big_vol_share 2067   165.0                -2.48 1.10 [-4.65, -0.31] 0.0255   NaN  0.1022
+A: premium p - y (Study 1, all analyzed)   block_share 2067     NaN                  NaN  NaN            NaN    NaN   NaN     NaN
+A: premium p - y (Study 1, all analyzed)       yes_imb 2067   165.0                -0.35 1.07 [-2.47, +1.77] 0.7453   NaN  0.7453
+B: sell-YES net return (H2 + P1B pooled)  ln_mean_size 2447   534.0                -2.80 0.96 [-4.69, -0.90] 0.0039   NaN  0.0270
+B: sell-YES net return (H2 + P1B pooled)   small_share 2447   534.0                 1.07 0.90 [-0.70, +2.83] 0.2357   NaN  0.4714
+B: sell-YES net return (H2 + P1B pooled) big_vol_share 2447   534.0                -2.77 0.92 [-4.58, -0.97] 0.0027   NaN  0.0215
+B: sell-YES net return (H2 + P1B pooled)   block_share 2447     NaN                  NaN  NaN            NaN    NaN   NaN     NaN
+B: sell-YES net return (H2 + P1B pooled)       yes_imb 2447   534.0                 2.17 0.87 [+0.46, +3.87] 0.0128   NaN  0.0638
+
+===== order_size_robustness.csv =====
+                           outcome       feature                       specification    n  events  coef (cents per SD)   SE          95% CI
+               A: premium, Study 1  ln_mean_size                                base 2067     165                -2.82 1.01  [-4.81, -0.82]
+               A: premium, Study 1  ln_mean_size                         + series FE 2067     165                -3.20 1.07  [-5.31, -1.10]
+               A: premium, Study 1  ln_mean_size                         + ln orders 2067     165                -3.31 1.04  [-5.37, -1.25]
+               A: premium, Study 1  ln_mean_size                         + ln volume 2067     165                -4.10 1.66  [-7.38, -0.82]
+               A: premium, Study 1  ln_mean_size             + series FE + ln orders 2067     165                -3.19 1.07  [-5.30, -1.08]
+               A: premium, Study 1  ln_mean_size                        within-event 2056     154                -3.73 1.12  [-5.95, -1.52]
+               A: premium, Study 1  ln_mean_size     base, at least 3 earlier orders 1864     153                -2.36 1.05  [-4.43, -0.28]
+               A: premium, Study 1 big_vol_share                                base 2067     165                -2.48 1.10  [-4.65, -0.31]
+               A: premium, Study 1 big_vol_share                         + series FE 2067     165                -3.05 1.17  [-5.36, -0.74]
+               A: premium, Study 1 big_vol_share + series FE + ln volume + ln orders 2067     165                -1.30 1.86  [-4.98, +2.39]
+               A: premium, Study 1 big_vol_share                        within-event 2056     154                -3.77 1.28  [-6.31, -1.24]
+               A: premium, Study 1 big_vol_share     base, at least 3 earlier orders 1864     153                -2.16 1.12  [-4.38, +0.06]
+      B: net return, pooled H2+P1B  ln_mean_size                                base 2447     534                -2.80 0.96  [-4.69, -0.90]
+      B: net return, pooled H2+P1B  ln_mean_size                         + series FE 2447     534                -3.61 0.96  [-5.49, -1.73]
+      B: net return, pooled H2+P1B  ln_mean_size                         + ln orders 2447     534                -2.98 1.09  [-5.13, -0.83]
+      B: net return, pooled H2+P1B  ln_mean_size                         + ln volume 2447     534                -3.24 1.58  [-6.34, -0.14]
+      B: net return, pooled H2+P1B  ln_mean_size             + series FE + ln orders 2447     534                -3.66 1.08  [-5.79, -1.54]
+      B: net return, pooled H2+P1B  ln_mean_size                        within-event 2368     455                -2.57 1.22  [-4.97, -0.18]
+      B: net return, pooled H2+P1B  ln_mean_size     base, at least 3 earlier orders 2184     494                -2.91 1.00  [-4.87, -0.95]
+      B: net return, pooled H2+P1B big_vol_share                                base 2447     534                -2.77 0.92  [-4.58, -0.97]
+      B: net return, pooled H2+P1B big_vol_share                         + series FE 2447     534                -3.58 0.93  [-5.41, -1.75]
+      B: net return, pooled H2+P1B big_vol_share + series FE + ln volume + ln orders 2447     534                -1.93 1.58  [-5.03, +1.17]
+      B: net return, pooled H2+P1B big_vol_share                        within-event 2368     455                -2.46 1.16  [-4.74, -0.18]
+      B: net return, pooled H2+P1B big_vol_share     base, at least 3 earlier orders 2184     494                -2.60 0.96  [-4.49, -0.72]
+  B: net return, H2 only (Study 1)  ln_mean_size                                base  566     135                -3.78 1.89  [-7.52, -0.03]
+  B: net return, H2 only (Study 1)  ln_mean_size                         + series FE  566     135                -4.68 2.01  [-8.67, -0.70]
+  B: net return, H2 only (Study 1)  ln_mean_size                         + ln orders  566     135                -3.60 2.10  [-7.75, +0.55]
+  B: net return, H2 only (Study 1)  ln_mean_size                         + ln volume  566     135                -3.31 3.08  [-9.39, +2.78]
+  B: net return, H2 only (Study 1)  ln_mean_size             + series FE + ln orders  566     135                -4.17 2.17  [-8.45, +0.12]
+  B: net return, H2 only (Study 1)  ln_mean_size                        within-event  546     115                -5.43 2.63 [-10.64, -0.23]
+  B: net return, H2 only (Study 1)  ln_mean_size     base, at least 3 earlier orders  508     123                -1.66 2.03  [-5.68, +2.36]
+  B: net return, H2 only (Study 1) big_vol_share                                base  566     135                -3.03 1.79  [-6.57, +0.52]
+  B: net return, H2 only (Study 1) big_vol_share                         + series FE  566     135                -3.78 1.80  [-7.35, -0.22]
+  B: net return, H2 only (Study 1) big_vol_share + series FE + ln volume + ln orders  566     135                 0.89 3.32  [-5.68, +7.46]
+  B: net return, H2 only (Study 1) big_vol_share                        within-event  546     115                -4.38 2.38  [-9.10, +0.35]
+  B: net return, H2 only (Study 1) big_vol_share     base, at least 3 earlier orders  508     123                -2.67 1.82  [-6.28, +0.94]
+B: net return, P1B only (Study 2B)  ln_mean_size                                base 1881     399                -2.47 1.12  [-4.66, -0.27]
+B: net return, P1B only (Study 2B)  ln_mean_size                         + series FE 1881     399                -3.30 1.10  [-5.47, -1.14]
+B: net return, P1B only (Study 2B)  ln_mean_size                         + ln orders 1881     399                -2.74 1.28  [-5.26, -0.22]
+B: net return, P1B only (Study 2B)  ln_mean_size                         + ln volume 1881     399                -3.12 1.86  [-6.76, +0.53]
+B: net return, P1B only (Study 2B)  ln_mean_size             + series FE + ln orders 1881     399                -3.58 1.25  [-6.04, -1.12]
+B: net return, P1B only (Study 2B)  ln_mean_size                        within-event 1822     340                -1.78 1.37  [-4.47, +0.91]
+B: net return, P1B only (Study 2B)  ln_mean_size     base, at least 3 earlier orders 1676     371                -3.30 1.14  [-5.55, -1.05]
+B: net return, P1B only (Study 2B) big_vol_share                                base 1881     399                -2.69 1.07  [-4.78, -0.59]
+B: net return, P1B only (Study 2B) big_vol_share                         + series FE 1881     399                -3.48 1.09  [-5.63, -1.34]
+B: net return, P1B only (Study 2B) big_vol_share + series FE + ln volume + ln orders 1881     399                -2.51 1.82  [-6.08, +1.06]
+B: net return, P1B only (Study 2B) big_vol_share                        within-event 1822     340                -1.95 1.32  [-4.54, +0.64]
+B: net return, P1B only (Study 2B) big_vol_share     base, at least 3 earlier orders 1676     371                -2.59 1.12  [-4.79, -0.39]
+
+===== order_size_terciles.csv =====
+                     outcome tercile of mean earlier order size  median mean order size (contracts)   n  events  mean (cents)          95% CI
+         A: premium, Study 1                    smallest orders                                12.6 689     135         10.58 [+6.74, +14.41]
+         A: premium, Study 1                             middle                                30.5 689     140          4.61  [+0.84, +8.38]
+         A: premium, Study 1                     largest orders                                65.9 689     137          3.52  [-0.69, +7.74]
+B: net return, pooled H2+P1B                    smallest orders                                14.5 816     364          4.64  [+1.35, +7.93]
+B: net return, pooled H2+P1B                             middle                                37.5 816     349         -2.48  [-5.96, +1.00]
+B: net return, pooled H2+P1B                     largest orders                                74.5 815     327         -3.37  [-6.61, -0.13]
+
+Paste this whole output.
+
+===== CELL 82a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 82a  Combined development-sample estimate of the order-size slope, both taker sides, event-clustered (EXPLORATORY; offline; reads three saved tables; changes nothing)
+--- printed output ---
+held-out taker-YES contracts: 4481 | Study 2B taker-NO contracts with features: 1881 | events: 488 (381 appear on both sides)
+
+Slope of the premium on z (cents per SD of ln mean earlier order size), price-band fixed effects, 95% CI clustered by event:
+  taker-YES last order (Study 1b held-out)                   -2.44  [-4.00, -0.88]  (n = 4481, events = 470)
+  taker-NO last order (Study 2B; seen before the plan)       -2.42  [-4.65, -0.19]  (n = 1881, events = 399)
+  pooled, side dummy + band FE                               -2.46  [-3.80, -1.13]  (n = 6362, events = 488)
+  difference in slope, taker-NO minus taker-YES: +0.04 (SE 1.29), two-sided p = 0.977
+  pooled, within event (event FE), side dummy + band FE      -2.12  [-3.45, -0.79]  (n = 6362, events = 488)
+
+This is the combined development-sample evidence with the overlap handled by clustering. The two sides are NOT independent samples; do not describe the pooled result as a replication.
+
+===== CELL 83a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 83a  Sample funnels and event-count reconciliation (offline; reads saved tables; changes nothing)
+--- printed output ---
+CONFIRMATION SAMPLE (Study 1)
+  frozen contracts                      :   7402 contracts |  326 events
+  rows in the analysis table            :   2205 contracts |  172 events
+  with a test price                     :   2205 contracts |  172 events
+  inside the 0.10-0.90 band             :   2205 contracts |  172 events
+  analyzed (H1 sample as reported)      :   2205 contracts |  172 events
+  analyzed with a valid salience value  :   2205 contracts |  172 events
+  ... in events with at least 2 such contracts:   2193 contracts |  160 events
+  H2 sample (analyzed, last order taker-NO):    617 contracts |  146 events
+  analyzed with earlier orders (size constants sample):   2205 contracts |  172 events
+
+DEVELOPMENT SAMPLE
+  frozen contracts                      :  16691 contracts |  845 events
+  rows in development_prices.csv        :  16691 contracts |  845 events
+  with a test price                     :  12521 contracts |  772 events
+  inside the 0.10-0.90 band             :   6830 contracts |  508 events
+  ... last order taker-YES / taker-NO     : 4815 / 2015
+  with at least one earlier order       :   6362 contracts |  488 events
+  ... taker-YES (Study 1b held-out) / taker-NO:   4481 contracts |  470 events /   1881 contracts |  399 events
+  Study 1b analysis table               :   4481 contracts |  470 events
+  Study 2B analysis table               :   2015 contracts |  424 events
+
+Paste this whole output. It shows at which step 172 events become 160 or 165.
+
+===== CELL 84a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 84a  Print the registered result files compactly and find any confirmation price table (offline; read-only; changes nothing)
+--- printed output ---
+===== confirmatory_results.json =====
+  registered_hashes_verified: True
+  osf_code_committed: False
+  run_at_utc: 2026-11-19 19:34:27.815170+00:00
+  g: -0.04677510501782697
+  python: 3.13.9
+  pandas: 2.2.3
+  numpy: 2.3.5
+  counts.confirmation_contracts: 7402
+  counts.without_result: 0
+  counts.priced: 5049
+  counts.in_band: 2795
+  counts.analyzed: 2205
+  counts.series: 11
+  counts.events_with_analyzed: 172
+  counts.events_used_in_h1: 160
+  H1.n: 2193
+  H1.clusters: 160
+  H1.delta: 0.004553025928601934
+  H1.se: 0.00965433752922184
+  H1.t: 0.47160417944999244
+  H1.ci_lo: -0.014514254128320112
+  H1.ci_hi: 0.02362030598552398
+  H1.p_one_sided: 0.6817
+  H2.n: 617
+  H2.clusters: 146
+  H2.mean: 0.023348603396040366
+  H2.se: 0.020592159684984183
+  H2.t: 1.1338588935412242
+  H2.ci_lo: -0.017350967528373822
+  H2.ci_hi: 0.06404817432045455
+  H2.p_one_sided: 0.129
+  H2.gross_mean: 0.03658032719435524
+  H2.mean_fee: 0.013231723798314875
+  robustness: list of 19, first: {'analysis': '(a) equal weight per series', 'n': 2193, 'clusters': 160, 'estimat
+  missingness_comparison.mean_raw_salience_no_price: 0.021643681741224517
+  missingness_comparison.mean_raw_salience_analyzed: -0.013349999748634982
+  missingness_comparison.mean_baseline_no_price: 0.45181919490794537
+  missingness_comparison.mean_baseline_analyzed: 0.4414404095133253
+  missingness_comparison.n_no_price: 2353
+  missingness_comparison.n_analyzed: 2205
+
+===== study2b_results.json =====
+  plan_doi: 10.5281/zenodo.24396719
+  code_deposited: True
+  dev_prices_sha256: 05dc4744c641f40e17b7e7aaa2c2d6bfac12cbaf4256fa27bfa4933e5a06b563
+  registered_hashes_verified: True
+  seed: 20261205
+  run_at_utc: 2026-11-20 13:34:16.579087+00:00
+  python: 3.13.9
+  pandas: 2.2.3
+  numpy: 2.3.5
+  counts.development_contracts: 16691
+  counts.priced: 12521
+  counts.in_band: 6830
+  counts.bid_side_in_band: 2015
+  counts.without_result: 0
+  counts.analyzed: 2015
+  counts.events: 424
+  counts.series: 13
+  P1B.n: 2015
+  P1B.clusters: 424
+  P1B.mean: -0.00566346304882567
+  P1B.se: 0.0118534579199074
+  P1B.t: -0.4777899484769009
+  P1B.ci_lo: -0.028962477682635813
+  P1B.ci_hi: 0.017635551584984473
+  P1B.p_one_sided: 0.6761
+  gross_mean: 0.007896783646036073
+  fee_mean: 0.013560246694861743
+  breakdowns: list of 16, first: {'group': 'series: KXBERNIEMENTION', 'contracts': 38, 'events': 10, 'mean_cents'
+
+===== study1b_results.json =====
+  plan_doi: 10.5281/zenodo.24410354
+  code_deposited: True
+  registered_hashes_verified: True
+  hashes.sample_freeze_events.csv: 78ecfc8cdaf6ca808ba3104d44136bee45b1c7d0a9eb1f14e58e70a3ca0afa6c
+  hashes.sample_freeze_contracts.csv: c254a78b9ef45479e8c849fbf05b8dd9f81c6776fc73580010e2a792d8367531
+  hashes.development_prices.csv: 05dc4744c641f40e17b7e7aaa2c2d6bfac12cbaf4256fa27bfa4933e5a06b563
+  hashes.exploratory/dev_flow_features.csv: efd0c204fdb5697a0461afeed250f899113aaa58f4ef7d544dec0a0ef635c510
+  run_at_utc: 2026-11-21 03:16:05.739787+00:00
+  python: 3.13.9
+  pandas: 2.2.3
+  numpy: 2.3.5
+  constants.mu: 3.344
+  constants.sd: 0.9539
+  constants.cut1: 20.95
+  constants.cut2: 42.46
+  constants.seed_h1: 20261215
+  constants.seed_h2: 20261216
+  constants.bootstrap_draws: 9999
+  counts.planned_heldout: 4481
+  counts.without_result: 0
+  counts.analyzed: 4481
+  counts.events: 470
+  counts.series: 13
+  H1b.n: 4481
+  H1b.clusters: 470
+  H1b.coef: -2.4796700684558908
+  H1b.se: 0.7886342812598082
+  H1b.t: -3.1442585332389155
+  H1b.ci_lo: -4.029364024478487
+  H1b.ci_hi: -0.9299761124332946
+  H1b.p_one_sided: 0.0009
+  H1b.bootstrap_draws: 9999
+  H1b.seed: 20261215
+  H1b.per_doubling_cents: -1.8018411957952483
+  H1b_supported: True
+  H2b.n: 2960
+  H2b.clusters: 451
+  H2b.coef: 6.44988204117028
+  H2b.se: 1.9997223924099172
+  H2b.t: 3.2253887167795128
+  H2b.ci_lo: 2.5199282799207645
+  H2b.ci_hi: 10.379835802419796
+  H2b.p_one_sided: 0.0006
+  H2b.bootstrap_draws: 9999
+  H2b.seed: 20261216
+  H2b_supported: True
+  tercile_means_cents.largest.n: 1888
+  tercile_means_cents.largest.events: 367
+  tercile_means_cents.largest.mean: 4.898803789121962
+  tercile_means_cents.largest.ci_lo: 2.4208220502604223
+  tercile_means_cents.largest.ci_hi: 7.3767855279835
+  tercile_means_cents.middle.n: 1521
+  tercile_means_cents.middle.events: 369
+  tercile_means_cents.middle.mean: 6.716671722324222
+  tercile_means_cents.middle.ci_lo: 3.9394492190008936
+  tercile_means_cents.middle.ci_hi: 9.49389422564755
+  tercile_means_cents.smallest.n: 1072
+  tercile_means_cents.smallest.events: 327
+  tercile_means_cents.smallest.mean: 11.348685830292245
+  tercile_means_cents.smallest.ci_lo: 8.130167427995207
+  tercile_means_cents.smallest.ci_hi: 14.567204232589283
+
+===== files in audit_out whose name mentions confirm, price, anchor or funnel =====
+  anchor_coverage_end_anchor.csv  (0.08 MB)
+  anchor_coverage_sample.csv  (0.13 MB)
+  confirmatory_analysis_table.csv  (0.47 MB)
+  confirmatory_missingness_by_series.csv  (0.00 MB)
+  confirmatory_results.json  (0.01 MB)
+  confirmatory_robustness.csv  (0.00 MB)
+  CONFIRMATORY_RUN_DONE.txt  (0.00 MB)
+  confirmatory_summary.txt  (0.00 MB)
+  development_prices.csv  (2.14 MB)
+  exploratory\pooled_price_slope.csv  (0.00 MB)
+  exploratory\premium_price_fit.csv  (0.00 MB)
+  exploratory\price_band_split.csv  (0.00 MB)
+  paper\figures\figure1_premium_by_price_band.pdf  (0.03 MB)
+  paper\figures\figure1_premium_by_price_band.png  (0.17 MB)
+  Pre-analysis plan (draft) selling YES at the last executed bid-side price on pas.pdf  (0.17 MB)
+  price_cache.csv  (1.82 MB)
+  study2b_funnel_by_series.csv  (0.00 MB)
+
+Paste this whole output.
+
+===== CELL 85a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 85a  Age of the last print, and the registered results restricted to fresh prints (EXPLORATORY; reads raw_cache and saved tables; writes only exploratory/last_print_age.csv)
+--- printed output ---
+1500 of 9035 processed (36 s)
+  3000 of 9035 processed (70 s)
+  4500 of 9035 processed (105 s)
+  6000 of 9035 processed (138 s)
+  7500 of 9035 processed (170 s)
+  9000 of 9035 processed (202 s)
+VALIDATION: last order rebuilt for 9035 of 9035 contracts; its price matches the registered price for 99.9% (need about 98% or more).
+
+AGE OF THE LAST PRINT BEFORE T, minutes (10/25/50/75/90th percentiles; share within 15, 30, 60 min):
+  Study 1 confirmation, all analyzed       n =  2205 | [0.3, 1.2, 4.4, 15.9, 60.6] | 74% / 84% / 90%
+    of which last order taker-NO (H2)      n =   617 | [0.3, 1.2, 4.5, 17.3, 77.4] | 73% / 82% / 88%
+  development in band, taker-NO (P1B)      n =  2015 | [0.2, 1.0, 4.0, 15.4, 48.1] | 74% / 85% / 91%
+  development in band, taker-YES           n =  4815 | [0.2, 0.9, 3.9, 13.5, 48.4] | 77% / 86% / 92%
+
+RESULTS RESTRICTED TO FRESH PRINTS (cents; 95% CI clustered by event). 'all' should reproduce the registered numbers: H2 +2.33, P1B -0.57, Study 1b band-FE slope -2.44.
+  all
+     H2 +2.33 [-1.74, +6.40] (n=617, ev=146)
+     P1B -0.57 [-2.90, +1.76] (n=2015, ev=424)
+     pooled +0.11 [-1.90, +2.13] (n=2632, ev=570)
+     Study 1b slope -2.44 [-4.00, -0.88] (n=4481, ev=470)
+  last print within 60 min of T
+     H2 +1.69 [-2.53, +5.92] (n=546, ev=132)
+     P1B -0.57 [-3.01, +1.86] (n=1842, ev=397)
+     pooled -0.06 [-2.16, +2.05] (n=2388, ev=529)
+     Study 1b slope -2.48 [-4.15, -0.82] (n=4268, ev=442)
+  within 30 min
+     H2 +1.60 [-2.78, +5.97] (n=508, ev=123)
+     P1B -0.33 [-2.87, +2.22] (n=1708, ev=384)
+     pooled +0.11 [-2.08, +2.31] (n=2216, ev=507)
+     Study 1b slope -2.88 [-4.60, -1.17] (n=4022, ev=429)
+  within 15 min
+     H2 +0.99 [-3.50, +5.47] (n=448, ev=118)
+     P1B -1.00 [-3.71, +1.72] (n=1500, ev=364)
+     pooled -0.54 [-2.87, +1.78] (n=1948, ev=482)
+     Study 1b slope -2.96 [-4.85, -1.07] (n=3614, ev=417)
+
+Study 1b slope controlling for ln(1 + age of last print): -2.44 [-3.98, -0.89]; coefficient on ln(1 + age): +0.00 (SE 0.61)
+
+Exploratory. Fresh-print restrictions shrink the samples; report every row.
+
+===== CELL 86a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 86a  Economic significance of the tradability result: return on capital at risk, per-event P&L, break-even fee and capacity (EXPLORATORY; offline; reads saved tables; changes nothing)
+--- printed output ---
+H2 (Study 1, confirmation): n = 617, events = 146
+  mean net return +2.33 cents [-1.74, +6.40] | mean capital at risk (1 - p) 48.7 cents
+  return on capital at risk -1.16% [-15.39%, +13.08%] per trade (the interval is the economic bound; compare with any hurdle you care about)
+  break-even fee rate: 0.194 x P(1-P) against the actual 0.070 (net return is zero at this rate)
+  per-event P&L at one contract per qualifying contract: mean +9.9 cents, median +11.3, SD 104.9, share of events with positive P&L 58%, mean/SD +0.094
+  capacity proxy, contracts traded in the earlier orders of the 5-hour window (n = 566): median 674; share with at least 10 / 50 / 100 contracts: 96% / 87% / 78%
+
+P1B (Study 2B, development): n = 2015, events = 424
+  mean net return -0.57 cents [-2.90, +1.76] | mean capital at risk (1 - p) 47.6 cents
+  return on capital at risk -7.39% [-14.02%, -0.77%] per trade (the interval is the economic bound; compare with any hurdle you care about)
+  break-even fee rate: 0.041 x P(1-P) against the actual 0.070 (net return is zero at this rate)
+  per-event P&L at one contract per qualifying contract: mean -2.7 cents, median +6.8, SD 116.0, share of events with positive P&L 52%, mean/SD -0.023
+  capacity proxy, contracts traded in the earlier orders of the 5-hour window (n = 1881): median 756; share with at least 10 / 50 / 100 contracts: 96% / 88% / 82%
+
+pooled (H2 + P1B): n = 2632, events = 570
+  mean net return +0.11 cents [-1.90, +2.13] | mean capital at risk (1 - p) 47.9 cents
+  return on capital at risk -5.93% [-11.98%, +0.12%] per trade (the interval is the economic bound; compare with any hurdle you care about)
+  break-even fee rate: 0.076 x P(1-P) against the actual 0.070 (net return is zero at this rate)
+  per-event P&L at one contract per qualifying contract: mean +0.5 cents, median +8.8, SD 113.3, share of events with positive P&L 53%, mean/SD +0.005
+  capacity proxy, contracts traded in the earlier orders of the 5-hour window (n = 2447): median 744; share with at least 10 / 50 / 100 contracts: 96% / 88% / 81%
+
+Exploratory. The window volume excludes the last order and is not the volume available at the bid; it only indicates how much trading these contracts see.
+
+===== CELL 87a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 87a  The full price range, 1 to 99 cents: premium, realized frequency and net returns by price band (EXPLORATORY; offline; development sample; reads two saved tables; changes nothing)
+--- printed output ---
+development contracts priced 0.01-0.99 with a result: 12520 in 772 events; priced inside 0.10-0.90: 6830
+
+BY PRICE BAND (cents unless stated; 95% CI clustered by event):
+
+ [0.01, 0.05)     contracts  2693 | mean price   1.3 c | realized YES   0.1%
+   premium (price - outcome), all sides        :   +1.26 [  +1.15,   +1.37] n=2693
+   sell YES at the bid, taker-NO contracts, net :   +1.35 [  +0.75,   +1.95] n=339
+   buy YES at the ask, taker-YES contracts, net :   -1.32 [  -1.42,   -1.22] n=2354 | as % of capital: -105.85 [-107.94, -103.75] n=2354
+
+ [0.05, 0.1)      contracts   430 | mean price   7.2 c | realized YES   4.7%
+   premium (price - outcome), all sides        :   +2.56 [  +0.40,   +4.71] n=430
+   sell YES at the bid, taker-NO contracts, net :   -5.06 [ -12.24,   +2.13] n=102
+   buy YES at the ask, taker-YES contracts, net :   -5.25 [  -6.92,   -3.58] n=328 | as % of capital:  -73.90 [ -96.64,  -51.17] n=328
+
+ [0.1, 0.25)      contracts  1307 | mean price  17.4 c | realized YES  11.5%
+   premium (price - outcome), all sides        :   +5.89 [  +3.88,   +7.91] n=1307
+   sell YES at the bid, taker-NO contracts, net :   +2.16 [  -1.76,   +6.08] n=333
+   buy YES at the ask, taker-YES contracts, net :   -7.83 [  -9.92,   -5.75] n=974 | as % of capital:  -45.57 [ -58.31,  -32.82] n=974
+
+ [0.25, 0.4)      contracts  1423 | mean price  32.1 c | realized YES  27.0%
+   premium (price - outcome), all sides        :   +5.16 [  +2.39,   +7.94] n=1423
+   sell YES at the bid, taker-NO contracts, net :   +2.32 [  -3.18,   +7.81] n=357
+   buy YES at the ask, taker-YES contracts, net :   -7.12 [ -10.12,   -4.13] n=1066 | as % of capital:  -22.55 [ -31.92,  -13.18] n=1066
+
+ [0.4, 0.6)       contracts  1580 | mean price  49.7 c | realized YES  41.8%
+   premium (price - outcome), all sides        :   +7.89 [  +4.99,  +10.79] n=1580
+   sell YES at the bid, taker-NO contracts, net :   +1.32 [  -3.60,   +6.23] n=453
+   buy YES at the ask, taker-YES contracts, net :  -11.57 [ -14.85,   -8.29] n=1127 | as % of capital:  -23.59 [ -30.27,  -16.92] n=1127
+
+ [0.6, 0.75)      contracts  1254 | mean price  66.9 c | realized YES  61.0%
+   premium (price - outcome), all sides        :   +5.87 [  +2.47,   +9.27] n=1254
+   sell YES at the bid, taker-NO contracts, net :   -3.07 [  -8.15,   +2.01] n=418
+   buy YES at the ask, taker-YES contracts, net :  -11.11 [ -15.03,   -7.19] n=836 | as % of capital:  -16.74 [ -22.65,  -10.84] n=836
+
+ [0.75, 0.9)      contracts  1195 | mean price  82.0 c | realized YES  80.5%
+   premium (price - outcome), all sides        :   +1.50 [  -1.21,   +4.21] n=1195
+   sell YES at the bid, taker-NO contracts, net :   -4.63 [  -8.06,   -1.21] n=421
+   buy YES at the ask, taker-YES contracts, net :   -5.32 [  -8.73,   -1.91] n=774 | as % of capital:   -6.65 [ -10.88,   -2.43] n=774
+
+ [0.9, 0.95)      contracts   355 | mean price  91.9 c | realized YES  88.5%
+   premium (price - outcome), all sides        :   +3.46 [  -0.45,   +7.37] n=355
+   sell YES at the bid, taker-NO contracts, net :   +0.15 [  -5.43,   +5.74] n=147
+   buy YES at the ask, taker-YES contracts, net :   -5.95 [ -10.81,   -1.08] n=208 | as % of capital:   -6.56 [ -11.89,   -1.23] n=208
+
+ [0.95, 0.99)     contracts  2283 | mean price  98.7 c | realized YES  99.6%
+   premium (price - outcome), all sides        :   -0.85 [  -1.14,   -0.56] n=2283
+   sell YES at the bid, taker-NO contracts, net :   -1.18 [  -1.28,   -1.08] n=2065
+   buy YES at the ask, taker-YES contracts, net :   -1.68 [  -4.60,   +1.24] n=218 | as % of capital:   -1.73 [  -4.73,   +1.28] n=218
+
+ priced below 10 cents: n = 3123 | premium   +1.44 [  +1.12,   +1.75] n=3123 | buy-YES (taker-YES) return as % of capital -101.94 [-105.34,  -98.55] n=2682
+
+ priced at 90 cents or more: n = 2638 | premium   -0.27 [  -0.89,   +0.35] n=2638 | buy-YES (taker-YES) return as % of capital   -4.09 [  -7.12,   -1.05] n=426
+
+Exploratory. Bürgi, Deng and Whelan (2026) report that contracts priced at 10 cents or less lose more than 60% on average; compare the buy-YES % of capital rows below 10 cents.
+
+===== CELL 88a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 88a  Sensitivity to the test-time offset: premium, sell-YES return and order-size slope at 1, 3 and 6 hours before the last close (EXPLORATORY; reads raw_cache and saved tables; writes only exploratory/offset_sensitivity.cs
+--- printed output ---
+2000 of 16691 contracts processed (68 s)
+  4000 of 16691 contracts processed (118 s)
+  6000 of 16691 contracts processed (156 s)
+  8000 of 16691 contracts processed (210 s)
+  10000 of 16691 contracts processed (293 s)
+  12000 of 16691 contracts processed (389 s)
+  14000 of 16691 contracts processed (455 s)
+  16000 of 16691 contracts processed (517 s)
+VALIDATION: at the registered T the rebuilt price matches the stored price for 99.9% of 12521 contracts (need about 98% or more).
+
+BY TEST-TIME OFFSET (development sample; cents; 95% CI clustered by event). 'registered' should reproduce P1B -0.57 (taker-NO, in band) and the Study 1b slope -2.44 (taker-YES, in band).
+
+ registered  priced  12521 | in band  6825 (55% of priced)
+   in-band premium, all sides          :  +5.44 [ +3.79,  +7.09] n=6825
+   sell-YES net, taker-NO, in band     :  -0.46 [ -2.79,  +1.88] n=2011
+   order-size slope, taker-YES, band FE: -2.49 [-4.05, -0.93] n=4480, events=470
+
+ 1 h         priced   7050 | in band  3623 (51% of priced)
+   in-band premium, all sides          :  +5.69 [ +3.31,  +8.06] n=3623
+   sell-YES net, taker-NO, in band     :  -1.06 [ -4.37,  +2.25] n=1030
+   order-size slope, taker-YES, band FE: -3.78 [-6.06, -1.49] n=2435, events=260
+
+ 3 h         priced  11032 | in band  6751 (61% of priced)
+   in-band premium, all sides          :  +5.81 [ +4.16,  +7.47] n=6751
+   sell-YES net, taker-NO, in band     :  -0.90 [ -3.29,  +1.48] n=1943
+   order-size slope, taker-YES, band FE: -2.25 [-3.75, -0.74] n=4430, events=464
+
+ 6 h         priced   9943 | in band  6527 (66% of priced)
+   in-band premium, all sides          :  +5.30 [ +3.57,  +7.02] n=6527
+   sell-YES net, taker-NO, in band     :  -0.25 [ -2.76,  +2.26] n=1869
+   order-size slope, taker-YES, band FE: -0.51 [-1.85, +0.82] n=4167, events=429
+
+Exploratory. A premium that came from anchoring on the realized close should move systematically with the offset; report all four blocks.
+
+===== CELL 89a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 89a  Is the horizon pattern of the order-size slope composition or timing? (EXPLORATORY; offline; reads exploratory/offset_sensitivity.csv and development_prices.csv; changes nothing)
+--- printed output ---
+MATCHED contracts (in band with earlier orders at 1, 3 and 6 hours): 1983 contracts in 167 events
+
+1. SLOPE AT EACH OFFSET ON THE MATCHED CONTRACTS (cents per SD of ln mean earlier order size; price-band FE; 95% CI clustered by event)
+   1 h: all sides (side dummy) -5.33 [-8.67, -2.00] (n=1983) | taker-YES only -5.09 [-9.32, -0.85] (n=1416)
+   3 h: all sides (side dummy) -5.74 [-9.66, -1.82] (n=1983) | taker-YES only -5.34 [-10.17, -0.52] (n=1411)
+   6 h: all sides (side dummy) -1.21 [-3.12, +0.69] (n=1983) | taker-YES only -0.43 [-2.59, +1.73] (n=1489)
+
+2. STACKED: one regression over the three offsets on the matched contracts (premium on z x offset, offset dummies, side dummy, band FE; clusters = events)
+   slope at 1 h: -5.28 [-8.60, -1.97]
+   slope at 3 h: -5.72 [-9.61, -1.83]
+   slope at 6 h: -1.31 [-3.20, +0.58]
+   difference 1 h minus 6 h: -3.97 [-6.74, -1.20] (n=5949 rows, 167 events)
+
+3. TRUMP SERIES VERSUS OTHER SERIES AT EACH OFFSET (all in-band contracts with earlier orders, taker-YES, band FE; not matched)
+   1 h Trump series : -6.09 [-10.15, -2.03] (n=1211, events=83)
+   1 h other series : -1.99 [-4.56, +0.58] (n=1224, events=177)
+   3 h Trump series : -5.37 [-8.21, -2.53] (n=1792, events=127)
+   3 h other series : -0.23 [-1.86, +1.40] (n=2638, events=337)
+   6 h Trump series : -0.85 [-3.00, +1.29] (n=1976, events=150)
+   6 h other series : -0.03 [-1.70, +1.64] (n=2191, events=279)
+
+Exploratory. Matched contracts remove composition; a gap that survives on them points to timing. Report all three blocks.
+
+===== CELL 90a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 90a  Gather the four missing items from saved files and saved notebook outputs (read-only; changes nothing)
+--- printed output ---
+Notebooks read: ['kalshi_event_window_audit.ipynb'] | code cells: 132 | cells with saved output: 129 
+
+A3. STATED POWER OR MINIMUM DETECTABLE EFFECT (saved outputs)
+   [kalshi_event_window_audit.ipynb cell 12: # CELL 12 - Decision readout (RUN). Paste this output back to me.]
+     RECOMMENDATION: 30-minute / event-level only; expect low power for lead-lag. Medians over 2 event-contracts: 1-min share=0.12, 5-min share=0.50, 5-min bins with >=3 strikes=0.00 (threshold 0.80, a judgment call)
+   [kalshi_event_window_audit.ipynb cell 41: # CELL 34 - Sample sizing under the proposed rules (RUN). METADATA ONL]
+     Minimum detectable effect per SD of salience (cents; one-sided, 80% power, residual sd 0.5, design effect 1.5): confirmation 2.0, development 1.4
+   [kalshi_event_window_audit.ipynb cell 46: # CELL 37 - Apply the broad count-format filter WITHOUT re-downloading]
+     Minimum detectable effect per SD of salience (cents; same assumptions as Cell 34): confirmation 2.0, development 1.4  (before: 2.0 and 1.4)
+   [kalshi_event_window_audit.ipynb cell 50: # CELL 40a - Compute the salience index from the cached Wikipedia data]
+     Projected usable confirmation contracts after the salience coverage: about 4,166 (from 5,744); minimum detectable effect about 2.4 cents per SD (nominal 2.0)
+   [kalshi_event_window_audit.ipynb cell 56: # CELL 44b - Confirmation-sample size from PRICES and SALIENCE only (R]
+     largest series share of analyzed contracts: 38% | detectable effect about 3.2 cents per SD (before extra noise from mapping errors)
+   [kalshi_event_window_audit.ipynb cell 83: # CELL 60h - EXPLORATORY: logistic recalibration (Le-style): logit P(Y]
+     How to read: if a is clearly negative and b is near 1, the premium is a roughly constant shift (an optimism or YES-side effect); if b is clearly below 1 (prices too extreme) or above 1 (compressed), the miscalibration changes with price. Th
+   [kalshi_event_window_audit.ipynb cell 117: # CELL 78b  Print the cell that froze the sample (where last_close_utc]
+     # Minimum detectable effect on the salience coefficient per 1 SD of the (within-event standardized) salience index:
+   [kalshi_event_window_audit.ipynb cell 117: # CELL 78b  Print the cell that froze the sample (where last_close_utc]
+     # MDE = (z_alpha_one_sided + z_power) * resid_sd * sqrt(design_effect) / sqrt(n). Assumptions (judgment): residual sd 0.5, design effect 1.5, alpha 0.05 one-sided, power 80%.
+
+C14. SPECIFICATION INVENTORY (rows in saved result tables; a lower bound, since printed-only runs are not counted)
+   confirmatory_robustness.csv: 19 rows
+   exploratory/flow_features_tests.csv: 10 rows
+   exploratory/order_size_robustness.csv: 48 rows
+   exploratory/order_size_terciles.csv: 6 rows
+   exploratory/price_band_split.csv: 15 rows
+   exploratory/pooled_price_slope.csv: 4 rows
+   exploratory/size_effect_by_side.csv: 3 rows
+   exploratory/order_size_by_series_both_samples.csv: 16 rows
+   exploratory/leave_one_series_out.csv: 24 rows
+   exploratory/band_tests_holm.csv: 10 rows
+   study2b_breakdowns.csv: 16 rows
+   total rows listed above: 171
+   analysis cells in the notebook (cells numbered 58 to 66; first comment line):
+     # CELL 58 - SIDE CHECK (not part of either plan): how many MENTION events are open RIGHT NOW, inside and outside the 13 series your logger watches? (p
+     # CELL 59 - SIDE CHECK (OFFLINE; not part of either plan): when do the MENTION events that are open right now close, and how many contracts could they
+     # CELL 60a - EXPLORATORY ROBUSTNESS (OFFLINE, READ-ONLY): setup, integrity guard, helper functions and a reproduction check.
+     # CELL 60b - EXPLORATORY: cluster diagnostics for the two tradability tests (H2 in Study 1; P1B in Study 2B). OFFLINE.
+     # CELL 60c - EXPLORATORY: does the weighting matter? Contract-weighted (registered) versus event-equal, series-equal and series-then-event-equal weigh
+     # CELL 60d - EXPLORATORY: fee rounding sensitivity. Kalshi rounds the fee UP to the next cent per ORDER: fee = ceil(100 * 0.07 * C * p * (1 - p)) / 10
+     # CELL 60e - EXPLORATORY: where in the 0.10-0.90 band is the premium? Price bands, and a linear fit of the premium on price (intercept = premium at p 
+     # CELL 60f - EXPLORATORY: time pattern and the CFTC insider-trading window. OFFLINE.
+     # CELL 60g - EXPLORATORY: what is behind the mean? Win rate, average win and loss of the sell-YES rule (per contract, cents), both studies and pooled.
+     # CELL 60h - EXPLORATORY: logistic recalibration (Le-style): logit P(YES) = a + b * logit(price), event-clustered CR1 standard errors. OFFLINE.
+     # CELL 60i - EXPLORATORY: pooled taker-NO evidence, equivalence bounds, and the integrity check. OFFLINE.
+     # CELL 62a - EXPLORATORY: is the event-level attention-premium link (Cell 61c) just an event-type effect? Adds series fixed effects, event controls an
+     # CELL 62b - READ-ONLY on raw_cache: build per-contract ORDER-FLOW features from the saved raw trades and VALIDATE the parsing by reproducing the regi
+     # CELL 62c - EXPLORATORY: does the order flow before the last order predict the premium or the sell-YES net return? A clientele / demand-pressure chec
+     # CELL 62d - EXPLORATORY: how robust is the order-size result of Cell 62c? Series fixed effects, volume controls, within-event comparison, a minimum o
+     # CELL 63a - BLIND PREPARATION for a held-out test of the order-size result. Uses PRICES AND RAW TRADES ONLY: no outcome is read, loaded or used anywh
+     # CELL 63b - EXPLORATORY (Study 1 data only; NO development outcome is read): does the order-size effect on the premium exist separately for contracts
+     # CELL 65a - STUDY 1b DESCRIPTIVE ROBUSTNESS (run AFTER the registered Study 1b result exists; OFFLINE; reads only study1b_analysis_table.csv and stud
+     # CELL 65b - HETEROGENEITY OF THE ORDER-SIZE RESULT ACROSS SERIES (DESCRIPTIVE; OFFLINE; no outcome is fetched). Reads study1b_analysis_table.csv (hel
+     # CELL 66a - IS THE TRUMP-SERIES ORDER-SIZE RESULT ABOUT THE PERIOD WITH DOCUMENTED INSIDER TRADING? (DESCRIPTIVE; OFFLINE; no outcome is fetched.) Re
+
+C15. SALIENCE MAPPING COVERAGE AND THE GAP FROM MEASUREMENT TO TEST TIME
+   salience_panel.csv: 24093 contracts; columns ['event', 'series', 'split', 'ticker', 'word', 'wiki_title', 'map_status', 'pre7_mean', 'base90_mean', 's_raw', 's_raw_3d', 's_rank', 'valid']
+   map_status: {'ok': 17888, 'disambiguation': 4822, 'missing': 1383}
+   valid: {True: 17744, False: 6349}
+   share with a valid salience value: 73.6%
+   distinct words in the panel: 2429
+   confirmation events: 326; days from the first market open (end of the salience window) to the test time T: 10/25/50/75/90th percentiles [0.17, 0.69, 1.82, 3.5, 4.99]
+   lines mentioning a hand check or the number of mappings (saved outputs):
+   (nothing found in the saved outputs)
+
+C23. EVENT-LEVEL ATTENTION CELLS (source, then output)
+
+===== CELL 61c: 1 matching cells (showing the last one) =====
+--- source (first 2,600 characters of 2876) ---
+# ======================================================================
+# CELL 61c - EXPLORATORY: attention aggregated to the event (Da, Hua, Hung and Peng style): does an event whose words are, on average, more salient show a larger average premium? One observation per event. OFFLINE.
+# Event-level: x = mean s_perp of its analyzed words (standardized across events), y = mean premium p - y (cents), weights = number of contracts (also unweighted). Plus top versus bottom tercile of x. Heteroskedasticity-robust (each event is its own cluster).
+assert REPRO_OK and "ols_multi" in globals(), "run Cells 60a and 61a first (same notebook session)"
+E = S1.dropna(subset=["s_perp"]).groupby("event").agg(series=("series", "first"), n=("p", "size"), x=("s_perp", "mean"), xr=("s_raw", "mean"), prem=("gap", "mean")).reset_index(); E = E[E["n"] >= 3].copy()
+E["prem_c"] = 100 * E["prem"]; E["z"] = (E["x"] - E["x"].mean()) / E["x"].std(ddof=1); rows = []
+t, G, N = ols_multi(E["prem_c"], [E["z"]], E["event"], ["event-mean salience (cents per SD)"]); r = t.iloc[1]; rows.append({"version": "unweighted", "events": N, "coef (cents per SD)": round(r["coef"], 2), "SE": round(r["se"], 2), "95% CI": f"[{r['lo']:+.2f}, {r['hi']:+.2f}]"})
+w = np.sqrt(E["n"].to_numpy(float)); X = np.column_stack([w, w * E["z"].to_numpy()]); y = w * E["prem_c"].to_numpy(); bread = np.linalg.inv(X.T @ X); b = bread @ X.T @ y; u = y - X @ b            # weighted least squares by number of contracts
+meat = (X * u[:, None]).T @ (X * u[:, None]); V = (len(y) / (len(y) - 2)) * bread @ meat @ bread; se = np.sqrt(np.diag(V)); h = T_Q(0.975, len(y) - 2)
+rows.append({"version": "weighted by contracts", "events": len(y), "coef (cents per SD)": round(b[1], 2), "SE": round(se[1], 2), "95% CI": f"[{b[1]-h*se[1]:+.2f}, {b[1]+h*se[1]:+.2f}]"})
+q = E["x"].quantile([1 / 3, 2 / 3]).to_numpy(); lo, hi = E[E["x"] <= q[0]], E[E["x"] >= q[1]]; diff = hi["prem_c"].mean() - lo["prem_c"].mean(); se_d = np.sqrt(hi["prem_c"].var(ddof=1) / len(hi) + lo["prem_c"].var(ddof=1) / len(lo))
+rows.append({"version": "top minus bottom tercile (unweighted)", "events": len(hi) + len(lo), "coef (cents per SD)": round(diff, 2), "SE": round(se_d, 2), "95% CI": f"[{diff-1.96*se_d:+.2f}, {diff+1.96*se_d:+.2f}]"})
+Ev = pd.DataFrame(rows); Ev.to_csv(EXP / "event_level_attention.csv", index=False); print(f"EVENT-LEVEL ATTENTION AND THE AVERAGE PREMIUM (exploratory; {len(E)} events with at least 3 analyzed words):"); show(Ev)
+print("\nHow to read: a positive coefficient would mean events with more attention-grabbing words carry larger YES premia on 
+--- saved output (first 3,000 characters of 867) ---
+EVENT-LEVEL ATTENTION AND THE AVERAGE PREMIUM (exploratory; 155 events with at least 3 analyzed words):
+                                 version  events  coef (cents per SD)    SE           95% CI
+0                             unweighted     155                 3.14  1.88   [-0.57, +6.86]
+1                  weighted by contracts     155                 2.06  1.81   [-1.52, +5.64]
+2  top minus bottom tercile (unweighted)     104                 4.46  3.87  [-3.13, +12.05]
+How to read: a positive coefficient would mean events with more attention-grabbing words carry larger YES premia on average (the aggregate-attention analogue of Da et al.); near zero means no event-level link either. The tercile row is the same question as a simple comparison. These are descriptive, event-level numbers with about 170 observations, so they can only rule out large effects.
+
+
+===== CELL 62a: 1 matching cells (showing the last one) =====
+--- source (first 2,600 characters of 3442) ---
+# CELL 62a - EXPLORATORY: is the event-level attention-premium link (Cell 61c) just an event-type effect? Adds series fixed effects, event controls and a within-series permutation test. OFFLINE.
+# One observation per event (events with at least 3 analyzed words). x = event-mean s_perp (standardized across events); y = event-mean premium p - y in cents. Controls: mean baseline b, number of words, share of last orders that were taker-YES, test-time horizon.
+# Permutation test: shuffle x within series 20,000 times and refit the series-fixed-effects slope (null: no link once series is accounted for). Everything here is exploratory.
+assert REPRO_OK and "ols_multi" in globals(), "run Cells 60a and 61a first (same notebook session)"
+S = S1.dropna(subset=["s_perp"]).copy(); S["yes"] = (S["side"] == "yes").astype(float)
+E = S.groupby("event").agg(series=("series", "first"), n=("p", "size"), x=("s_perp", "mean"), b=("b", "mean"), yes=("yes", "mean"), dh=("delta_h", "first"), prem=("gap", "mean")).reset_index(); E = E[E["n"] >= 3].copy()
+E["prem_c"] = 100 * E["prem"]; E["z"] = (E["x"] - E["x"].mean()) / E["x"].std(ddof=1); E["logn"] = np.log(E["n"]); rows = []
+fe = pd.get_dummies(E["series"], drop_first=True, dtype=float); hz = pd.get_dummies(E["dh"].astype(int).astype(str), prefix="h", drop_first=True, dtype=float)
+def fit(label, extra, names):
+    t, G, N = ols_multi(E["prem_c"], [E["z"]] + extra, E["event"], ["event-mean salience (cents per SD)"] + names); r = t.iloc[1]
+    rows.append({"specification": label, "events": N, "coef (cents per SD)": round(r["coef"], 2), "SE (robust)": round(r["se"], 2), "95% CI": f"[{r['lo']:+.2f}, {r['hi']:+.2f}]"})
+fit("no controls (as in Cell 61c)", [], []); fit("+ series fixed effects", [fe[c] for c in fe], list(fe.columns))
+fit("+ series FE + controls (baseline b, ln words, share taker-YES, horizon)", [fe[c] for c in fe] + [E["b"], E["logn"], E["yes"]] + [hz[c] for c in hz], list(fe.columns) + ["b", "logn", "yes"] + list(hz.columns))
+# permutation test of the series-FE slope
+zc = E["z"].to_numpy(); y = E["prem_c"].to_numpy(); ser = E["series"].to_numpy(); idx = {s: np.flatnonzero(ser == s) for s in np.unique(ser)}
+def slope_fe(zv):
+    yy, zz = y.copy(), zv.copy()
+    for ix in idx.values(): yy[ix] -= yy[ix].mean(); zz[ix] -= zz[ix].mean()
+    return float((zz @ yy) / (zz @ zz))
+obs = slope_fe(zc); rng = np.random.default_rng(20261209); cnt = 0; NP = 20000
+for _ in range(NP):
+    zp = zc.copy()
+    for ix in idx.values(): zp[ix] = rng.permutation(zc[ix])
+    cnt += slope_fe(zp) >= obs
+rows.append({"specification": "within-serie
+--- saved output (first 3,000 characters of 1353) ---
+<local>\AppData\Local\Temp\ipykernel_41140\1185324909.py:9: RuntimeWarning: invalid value encountered in sqrt
+  V = (G / (G - 1)) * ((N - 1) / (N - k)) * bread @ (sc.T @ sc) @ bread; se = np.sqrt(np.diag(V)); h = T_Q(0.975, G - 1)
+EVENT-LEVEL ATTENTION AND THE PREMIUM, WITH CONTROLS (exploratory; 155 events):
+                                       specification  events  coef (cents per SD)  SE (robust)                  95% CI
+0                       no controls (as in Cell 61c)     155                 3.14         1.88          [-0.57, +6.86]
+1                             + series fixed effects     155                 2.55         2.04          [-1.48, +6.57]
+2  + series FE + controls (baseline b, ln words, ...     155                 3.06         2.86          [-2.60, +8.72]
+3  within-series slope, permutation test (one-sid...     155                 2.55          NaN  permutation p = 0.0760
+How to read: if the coefficient stays near +3 cents per SD with series fixed effects and controls and the permutation p is small, the event-level link is not just that some series have both more salient words and larger premia. If it shrinks toward zero, it was an event-type effect. Either way it is one of many exploratory looks and cannot be treated as a finding; it can motivate a pre-registered event-level hypothesis in a new sample.
+
+
+Paste this whole output (in two messages if it is too long).
+
+===== CELL 91a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 91a  Print the registered H1 secondary analyses and the per-series missingness table (read-only; changes nothing)
+--- printed output ---
+===== confirmatory_robustness.csv =====
+19 rows; columns: ['analysis', 'n', 'clusters', 'estimate_cents', 'ci_lo', 'ci_hi', 'p_one_sided', 'note']
+
+                                          analysis    n  clusters  estimate_cents      ci_lo     ci_hi  p_one_sided                             note
+                       (a) equal weight per series 2193       160        1.388316  -2.935109  5.711741       0.6606                              NaN
+                     (b) leave out KXBERNIEMENTION 2175       158        0.484492  -1.436243  2.405227       0.6843                              NaN
+                    (b) leave out KXFOXNEWSMENTION 2185       159        0.383901  -1.522272  2.290075       0.6546                              NaN
+                    (b) leave out KXHEARINGMENTION 2033       144       -0.003071  -2.046788  2.040646       0.4970                              NaN
+                    (b) leave out KXMAMDANIMENTION 1989       132        0.971125  -1.037638  2.979887       0.8276                              NaN
+                        (b) leave out KXMLBMENTION 2176       155        0.440995  -1.472744  2.354734       0.6813                              NaN
+                   (b) leave out KXPOLITICSMENTION 2129       151        0.539357  -1.379363  2.458078       0.7101                              NaN
+                   (b) leave out KXSECPRESSMENTION 2139       157        0.570391  -1.359027  2.499810       0.7201                              NaN
+                      (b) leave out KXTRUMPMENTION 1358       115       -0.680330  -3.101318  1.740657       0.2980                              NaN
+                     (b) leave out KXTRUMPMENTIONB 1837       140        0.361008  -1.732942  2.454958       0.6306                              NaN
+                      (b) leave out KXVANCEMENTION 1832       137        1.156637  -0.842383  3.155657       0.8684                              NaN
+                         (b) leave out KXWCMENTION 2077       152        0.494870  -1.486139  2.475880       0.6900                              NaN
+           (c) test time 1 h before the last close   26         3        6.958968 -28.442657 42.360593          NaN fewer than 20 events: no p-value
+           (c) test time 3 h before the last close 1464       105       -0.146890  -2.631133  2.337354       0.4630                              NaN
+           (c) test time 6 h before the last close  703        52        1.719634  -1.253622  4.692890       0.8770                              NaN
+                             (c) sports broadcasts  133        13       -0.143557  -7.328907  7.041793          NaN fewer than 20 events: no p-value
+                    (c) political and media events 2060       147        0.479145  -1.509446  2.467737       0.6906                              NaN
+         (e) spike indicator (raw salience >= 0.5) 2193       160        3.402797  -5.470627 12.276221       0.7696                              NaN
+(d) conditional logit, log-odds per SD of salience 2060       143        0.035948  -0.082415  0.154311          NaN        log-odds units, not cents
+
+===== confirmatory_missingness_by_series.csv =====
+11 rows; columns: ['series', 'analyzed', 'no salience or baseline', 'no test price', 'outside 0.10-0.90']
+
+           series  analyzed  no salience or baseline  no test price  outside 0.10-0.90
+  KXBERNIEMENTION     0.042                    0.011          0.353              0.594
+ KXFOXNEWSMENTION     0.051                    0.013          0.135              0.801
+ KXHEARINGMENTION     0.586                    0.055          0.154              0.205
+ KXMAMDANIMENTION     0.416                    0.067          0.383              0.134
+     KXMLBMENTION     0.025                    0.031          0.652              0.291
+KXPOLITICSMENTION     0.298                    0.069          0.417              0.216
+KXSECPRESSMENTION     0.614                    0.136          0.182              0.068
+   KXTRUMPMENTION     0.332                    0.089          0.216              0.363
+  KXTRUMPMENTIONB     0.369                    0.087          0.356              0.188
+   KXVANCEMENTION     0.475                    0.120          0.178              0.228
+      KXWCMENTION     0.223                    0.152          0.363              0.263
+
+===== confirmatory_summary.txt (first 3,500 characters) =====
+Confirmatory run completed 2026-11-19 19:34:27.815170+00:00 | OSF code committed before the run: False
+Sample: 7402 confirmation contracts -> priced 5049 -> inside 0.10-0.90 2795 -> analyzed 2205 in 11 series; 160 events used
+H1: delta = +0.46 cents per SD | SE 0.97 | t = 0.47 | 95% CI [-1.45, +2.36] | one-sided p = 0.6817
+H2: n = 617 | gross +3.66 cents, fee 1.32, net +2.33 cents | 95% CI [-1.74, +6.40] | one-sided p = 0.1290
+
+Robustness table:
+                                          analysis    n  clusters  estimate_cents   ci_lo  ci_hi  p_one_sided                             note
+                       (a) equal weight per series 2193       160           1.388  -2.935  5.712        0.661                              NaN
+                     (b) leave out KXBERNIEMENTION 2175       158           0.484  -1.436  2.405        0.684                              NaN
+                    (b) leave out KXFOXNEWSMENTION 2185       159           0.384  -1.522  2.290        0.655                              NaN
+                    (b) leave out KXHEARINGMENTION 2033       144          -0.003  -2.047  2.041        0.497                              NaN
+                    (b) leave out KXMAMDANIMENTION 1989       132           0.971  -1.038  2.980        0.828                              NaN
+                        (b) leave out KXMLBMENTION 2176       155           0.441  -1.473  2.355        0.681                              NaN
+                   (b) leave out KXPOLITICSMENTION 2129       151           0.539  -1.379  2.458        0.710                              NaN
+                   (b) leave out KXSECPRESSMENTION 2139       157           0.570  -1.359  2.500        0.720                              NaN
+                      (b) leave out KXTRUMPMENTION 1358       115          -0.680  -3.101  1.741        0.298                              NaN
+                     (b) leave out KXTRUMPMENTIONB 1837       140           0.361  -1.733  2.455        0.631                              NaN
+                      (b) leave out KXVANCEMENTION 1832       137           1.157  -0.842  3.156        0.868                              NaN
+                         (b) leave out KXWCMENTION 2077       152           0.495  -1.486  2.476        0.690                              NaN
+           (c) test time 1 h before the last close   26         3           6.959 -28.443 42.361          NaN fewer than 20 events: no p-value
+           (c) test time 3 h before the last close 1464       105          -0.147  -2.631  2.337        0.463                              NaN
+           (c) test time 6 h before the last close  703        52           1.720  -1.254  4.693        0.877                              NaN
+                             (c) sports broadcasts  133        13          -0.144  -7.329  7.042          NaN fewer than 20 events: no p-value
+                    (c) political and media events 2060       147           0.479  -1.509  2.468        0.691                              NaN
+         (e) spike indicator (raw salience >= 0.5) 2193       160           3.403  -5.471 12.276        0.770                              NaN
+(d) conditional logit, log-odds per SD of salience 2060       143           0.036  -0.082  0.154          NaN        log-odds units, not cents
+
+Paste this whole output.
+
+===== CELL 92a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 92a  Reconcile the Study 1 Trump-minus-other difference in the order-size slope (EXPLORATORY; offline; reads two saved tables; changes nothing)
+--- printed output ---
+Study 1 taker-YES contracts with earlier orders: 1501 in 161 events; Trump series 819 contracts, other series 682
+
+Slope of the premium on z (cents per SD of ln mean earlier order size; z standardized within this sample; price control as stated):
+  Trump series (separate regression, own price slope)            -3.57 [-6.97, -0.16] (n = 819, events = 67)
+  all other series (separate regression, own price slope)        -1.20 [-4.80, +2.40] (n = 682, events = 94)
+  all contracts (one regression)                                 -2.12 [-4.54, +0.31] (n = 1501, events = 161)
+  (i) difference of the two separate slopes, Trump minus other   -2.36 (SE 2.49; the groups share no events)
+  (ii) pooled, common price slope: z x Trump coefficient         -1.99 [-6.81, +2.84] (n = 1501, events = 161)
+  (iii) pooled, group-specific price slopes: z x Trump coefficient -2.36 [-7.26, +2.54] (n = 1501, events = 161)
+
+How to read: (iii) must equal (i). If (ii) is near -1.99, the saved number used a common price slope and the difference between -1.99 and -2.37 is a specification choice, not an error. Report (i) or (iii), which let the price relation differ by group.
+
+===== CELL 93a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 93a  Print the saved output of Cell 76a (read-only; searches the saved notebook; changes nothing)
+--- printed output ---
+Cell 76a found in 1 place(s).
+
+--- kalshi_event_window_audit.ipynb, cell index 113: saved output (2307 characters) ---
+Columns: ['ticker', 'event', 'series', 'side', 'p', 'y', 'premium_c', 'z', 'mean_size', 'n_prior', 'vol_prior', 'tercile'] | rows: 4481
+
+Regression of the premium (cents) on size; coefficient is per SD of ln size (z) or ln notional* (D):
+  A. Registered: z + linear price                            -2.48  (SE 0.79)  95% CI [-4.03, -0.93]  n = 4481, clusters = 470 (event)
+  B. z + piecewise-linear price spline (knots .25/.50/.75)   -2.42  (SE 0.80)  95% CI [-3.98, -0.85]  n = 4481, clusters = 470 (event)
+  C. z + price-band fixed effects                            -2.44  (SE 0.79)  95% CI [-4.00, -0.88]  n = 4481, clusters = 470 (event)
+  D. dollar notional* + price spline                         -2.61  (SE 0.86)  95% CI [-4.29, -0.92]  n = 4481, clusters = 470 (event)
+  E. z + price-band FE + series FE                           -2.75  (SE 0.80)  95% CI [-4.33, -1.18]  n = 4481, clusters = 470 (event)
+  F. z + price-band FE, clustered by series                  -2.44  (SE 1.22)  95% CI [-5.09, +0.21]  n = 4481, clusters = 13 (series)
+  G. Within event + price-band FE                            -1.81  (SE 0.85)  95% CI [-3.48, -0.14]  n = 4481, clusters = 470 (event)
+
+REGISTERED CHECK (Study 1b: -2.48, SE 0.79): MATCHES.
+*Notional uses the test price for every earlier order (earlier-order prices are not in the table), so ln(notional) = ln(size) + ln(price).
+
+WHY IT MATTERS: does size track price?  (mean z and mean premium by price band; correlation of z with price = -0.09)
+          n  mean_z  mean_premium
+band                             
+10-25   961    0.36          7.22
+25-40  1011    0.13          6.04
+40-60  1036    0.11          9.15
+60-75   780    0.06          8.61
+75-90   693    0.13          3.45
+
+SLOPE BY PRICE BAND (premium on z within each band; event-clustered; descriptive):
+   10-25: -1.74  (SE 1.09)  95% CI [-3.88, +0.40]  n = 961, events = 327
+   25-40: -5.79  (SE 1.53)  95% CI [-8.81, -2.77]  n = 1011, events = 337
+   40-60: -1.75  (SE 1.68)  95% CI [-5.05, +1.54]  n = 1036, events = 359
+   60-75: -2.22  (SE 1.83)  95% CI [-5.82, +1.37]  n = 780, events = 331
+   75-90: -0.70  (SE 1.51)  95% CI [-3.66, +2.26]  n = 693, events = 300
+
+Exploratory: run after the registered tests on examined data. Report which specifications keep the sign and the interval.
+
+
+Paste this whole output.
+
+===== CELL 94a (notebook kalshi_event_window_audit.ipynb) =====
+# CELL 94a  Do the saved files contain scheduled event start times? (read-only; scans saved tables and small JSON files; changes nothing)
+--- printed output ---
+Scanning audit_out (skipping raw_cache and the largest files)
+
+CSV  event_summary.csv: share_5min_bins_ge_min_strikes = 0.0; date = 2026-01-13; n_strikes_listed = 11; close_min_vs_release = 21925.0
+CSV  incentive_schedules_all.csv: updated_ts = 2026-11-19T22:11:25.229977Z
+CSV  mention_contracts_26JUN_26JUL.csv: custom_strike = {"Word": "Family Fight / Family Feud"}; close_time = 2026-07-29T19:40:51Z
+CSV  minute_counts.csv: n_strikes_ntm = 0
+CSV  open_mention_events.csv: close = 2027-04-28 13:30:00+00:00; opened = 2026-10-23 13:00:00+00:00; days_to_close = 159.35434348944446
+CSV  paper\manuscript_number_check.csv: ledger_row_start = spread.diff | Spread and side of the las
+CSV  sample_freeze_events.csv: open_min_utc = 2025-08-21T20:00:00Z; last_close_utc = 2025-08-26T17:52:13.995606Z
+CSV  series_gate3.csv: first_open = 2026-08-20 16:00:00+00:00; pct_opened_before_first_program = 1.7370892018779345
+
+Files with time-like fields: 8 CSV, 0 JSON.
+
+sample_freeze_events.csv columns: ['series', 'delta_h', 'event', 'split', 'open_min_utc', 'last_close_utc', 'n_eligible']
+
+How to read: a field that holds the SCHEDULED start of the event (not a market open or close time) is what the live-event test needs. Paste this whole output.

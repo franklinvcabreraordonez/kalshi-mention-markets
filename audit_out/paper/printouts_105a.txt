@@ -1,0 +1,29 @@
+===== CELL 105a OUTPUT (score of the rated 60-word mapping check, run 2026-11-21) =====
+INTEGRITY: original 60 rows, rated copy 60 rows; registered columns unchanged: True; original ratings still blank: True
+Ratings filled: 60 of 60; rated_on values: no rated_on column
+
+SHARE RATED CORRECT, all 60 words: 44/60 = 73.3% (95% Wilson interval 61.0 to 82.9%); preset bar 60%
+  status disambiguation  0/9 = 0.0% (0.0 to 29.9%)
+  status missing         0/1 = 0.0% (0.0 to 79.3%)
+  status ok              44/50 = 88.0% (76.2 to 94.4%)
+WORDS THAT MAP TO A NORMAL ARTICLE (the only ones that enter H1): 44/50 = 88.0% (76.2 to 94.4%)
+
+AGREEMENT WITH CLAUDE'S DRAFT: 60 of 60 letters the same; changed rows: []
+
+Rows rated n (row, status, word, page, note):
+   2 disambiguation Union                            Union
+   4 disambiguation Fetterman                        Fetterman
+  15 disambiguation Alien                            Alien
+  16 ok             Rodgers                          Rodgers
+  17 disambiguation Fine / Fines / Fined             Fine
+  19 disambiguation Usha                             Usha
+  21 ok             Afford / Affordable / Affordabil Affordance
+  25 ok             Green / Greener                  Green
+  31 disambiguation Radical Left                     Radical left
+  33 ok             Sanctuary                        Sanctuary
+  39 disambiguation SAVE Act / Save America Act      SAVE Act
+  41 disambiguation Foster                           Foster
+  46 disambiguation Paper Tiger                      Paper tiger (disambiguation)
+  47 ok             Congress / Congressional         Congress
+  49 missing        Magic Money                      nan
+  59 ok             Cartel / Drug                    Cartel

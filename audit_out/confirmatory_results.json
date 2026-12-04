@@ -1,0 +1,241 @@
+{
+ "registered_hashes_verified": true,
+ "osf_code_committed": false,
+ "run_at_utc": "2026-11-19 19:34:27.815170+00:00",
+ "g": -0.04677510501782697,
+ "python": "3.13.9",
+ "pandas": "2.2.3",
+ "numpy": "2.3.5",
+ "counts": {
+  "confirmation_contracts": 7402,
+  "without_result": 0,
+  "priced": 5049,
+  "in_band": 2795,
+  "analyzed": 2205,
+  "series": 11,
+  "events_with_analyzed": 172,
+  "events_used_in_h1": 160
+ },
+ "H1": {
+  "n": 2193,
+  "clusters": 160,
+  "delta": 0.004553025928601934,
+  "se": 0.00965433752922184,
+  "t": 0.47160417944999244,
+  "ci_lo": -0.014514254128320112,
+  "ci_hi": 0.02362030598552398,
+  "p_one_sided": 0.6817
+ },
+ "H2": {
+  "n": 617,
+  "clusters": 146,
+  "mean": 0.023348603396040366,
+  "se": 0.020592159684984183,
+  "t": 1.1338588935412242,
+  "ci_lo": -0.017350967528373822,
+  "ci_hi": 0.06404817432045455,
+  "p_one_sided": 0.129,
+  "gross_mean": 0.03658032719435524,
+  "mean_fee": 0.013231723798314875
+ },
+ "robustness": [
+  {
+   "analysis": "(a) equal weight per series",
+   "n": 2193,
+   "clusters": 160,
+   "estimate_cents": 1.3883158596,
+   "ci_lo": -2.9351088486,
+   "ci_hi": 5.7117405677,
+   "p_one_sided": 0.6606,
+   "note": ""
+  },
+  {
+   "analysis": "(b) leave out KXBERNIEMENTION",
+   "n": 2175,
+   "clusters": 158,
+   "estimate_cents": 0.4844921258,
+   "ci_lo": -1.4362430343,
+   "ci_hi": 2.4052272859,
+   "p_one_sided": 0.6843,
+   "note": ""
+  },
+  {
+   "analysis": "(b) leave out KXFOXNEWSMENTION",
+   "n": 2185,
+   "clusters": 159,
+   "estimate_cents": 0.3839013013,
+   "ci_lo": -1.522272215,
+   "ci_hi": 2.2900748176,
+   "p_one_sided": 0.6546,
+   "note": ""
+  },
+  {
+   "analysis": "(b) leave out KXHEARINGMENTION",
+   "n": 2033,
+   "clusters": 144,
+   "estimate_cents": -0.0030711625,
+   "ci_lo": -2.0467883564,
+   "ci_hi": 2.0406460314,
+   "p_one_sided": 0.497,
+   "note": ""
+  },
+  {
+   "analysis": "(b) leave out KXMAMDANIMENTION",
+   "n": 1989,
+   "clusters": 132,
+   "estimate_cents": 0.9711248376,
+   "ci_lo": -1.0376377131,
+   "ci_hi": 2.9798873884,
+   "p_one_sided": 0.8276,
+   "note": ""
+  },
+  {
+   "analysis": "(b) leave out KXMLBMENTION",
+   "n": 2176,
+   "clusters": 155,
+   "estimate_cents": 0.4409951851,
+   "ci_lo": -1.4727439894,
+   "ci_hi": 2.3547343597,
+   "p_one_sided": 0.6813,
+   "note": ""
+  },
+  {
+   "analysis": "(b) leave out KXPOLITICSMENTION",
+   "n": 2129,
+   "clusters": 151,
+   "estimate_cents": 0.5393574944,
+   "ci_lo": -1.3793632082,
+   "ci_hi": 2.4580781971,
+   "p_one_sided": 0.7101,
+   "note": ""
+  },
+  {
+   "analysis": "(b) leave out KXSECPRESSMENTION",
+   "n": 2139,
+   "clusters": 157,
+   "estimate_cents": 0.5703914022,
+   "ci_lo": -1.3590272107,
+   "ci_hi": 2.499810015,
+   "p_one_sided": 0.7201,
+   "note": ""
+  },
+  {
+   "analysis": "(b) leave out KXTRUMPMENTION",
+   "n": 1358,
+   "clusters": 115,
+   "estimate_cents": -0.6803301284,
+   "ci_lo": -3.1013175332,
+   "ci_hi": 1.7406572765,
+   "p_one_sided": 0.298,
+   "note": ""
+  },
+  {
+   "analysis": "(b) leave out KXTRUMPMENTIONB",
+   "n": 1837,
+   "clusters": 140,
+   "estimate_cents": 0.3610080446,
+   "ci_lo": -1.7329417726,
+   "ci_hi": 2.4549578618,
+   "p_one_sided": 0.6306,
+   "note": ""
+  },
+  {
+   "analysis": "(b) leave out KXVANCEMENTION",
+   "n": 1832,
+   "clusters": 137,
+   "estimate_cents": 1.1566372293,
+   "ci_lo": -0.8423830403,
+   "ci_hi": 3.155657499,
+   "p_one_sided": 0.8684,
+   "note": ""
+  },
+  {
+   "analysis": "(b) leave out KXWCMENTION",
+   "n": 2077,
+   "clusters": 152,
+   "estimate_cents": 0.4948704974,
+   "ci_lo": -1.4861393377,
+   "ci_hi": 2.4758803325,
+   "p_one_sided": 0.69,
+   "note": ""
+  },
+  {
+   "analysis": "(c) test time 1 h before the last close",
+   "n": 26,
+   "clusters": 3,
+   "estimate_cents": 6.9589680258,
+   "ci_lo": -28.4426566207,
+   "ci_hi": 42.3605926723,
+   "p_one_sided": null,
+   "note": "fewer than 20 events: no p-value"
+  },
+  {
+   "analysis": "(c) test time 3 h before the last close",
+   "n": 1464,
+   "clusters": 105,
+   "estimate_cents": -0.1468895338,
+   "ci_lo": -2.6311328927,
+   "ci_hi": 2.3373538251,
+   "p_one_sided": 0.463,
+   "note": ""
+  },
+  {
+   "analysis": "(c) test time 6 h before the last close",
+   "n": 703,
+   "clusters": 52,
+   "estimate_cents": 1.7196339403,
+   "ci_lo": -1.2536223434,
+   "ci_hi": 4.692890224,
+   "p_one_sided": 0.877,
+   "note": ""
+  },
+  {
+   "analysis": "(c) sports broadcasts",
+   "n": 133,
+   "clusters": 13,
+   "estimate_cents": -0.1435570908,
+   "ci_lo": -7.328906906,
+   "ci_hi": 7.0417927244,
+   "p_one_sided": null,
+   "note": "fewer than 20 events: no p-value"
+  },
+  {
+   "analysis": "(c) political and media events",
+   "n": 2060,
+   "clusters": 147,
+   "estimate_cents": 0.4791453242,
+   "ci_lo": -1.5094461251,
+   "ci_hi": 2.4677367736,
+   "p_one_sided": 0.6906,
+   "note": ""
+  },
+  {
+   "analysis": "(e) spike indicator (raw salience >= 0.5)",
+   "n": 2193,
+   "clusters": 160,
+   "estimate_cents": 3.4027967782,
+   "ci_lo": -5.4706270629,
+   "ci_hi": 12.2762206192,
+   "p_one_sided": 0.7696,
+   "note": ""
+  },
+  {
+   "analysis": "(d) conditional logit, log-odds per SD of salience",
+   "n": 2060,
+   "clusters": 143,
+   "estimate_cents": 0.035948227,
+   "ci_lo": -0.0824145585,
+   "ci_hi": 0.1543110126,
+   "p_one_sided": null,
+   "note": "log-odds units, not cents"
+  }
+ ],
+ "missingness_comparison": {
+  "mean_raw_salience_no_price": 0.021643681741224517,
+  "mean_raw_salience_analyzed": -0.013349999748634982,
+  "mean_baseline_no_price": 0.45181919490794537,
+  "mean_baseline_analyzed": 0.4414404095133253,
+  "n_no_price": 2353,
+  "n_analyzed": 2205
+ }
+}

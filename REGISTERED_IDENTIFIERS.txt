@@ -1,0 +1,22 @@
+REGISTERED IDENTIFIERS (as recorded by the author; check each against its public page)
+Study 1: OSF registration https://osf.io/dtejk/ (registered 2026-11-18 at 6:35 PM as displayed on the registration page, US Eastern time; embargoed to 2028-01-31); view-only link https://osf.io/dtejk/overview?view_only=eb85fb5b97074d8198713593c13d7320
+  Code on Zenodo DOI 10.5281/zenodo.24377284 (concept DOI 10.5281/zenodo.24377283); DOI created 2026-11-19 19:28:57 UTC (DataCite). Confirmatory run: 2026-11-19 19:34:27.815170+00:00. The plan said the code would be committed to the OSF project before the run; it was deposited on Zenodo instead (result file: osf_code_committed = False).
+Study 2B: plan DOI 10.5281/zenodo.24396719 (version 1; all versions 10.5281/zenodo.24396718), registered 2026-11-20 12:41:54 UTC; analysis code version 3, DOI 10.5281/zenodo.24396948, registered 12:49:45 UTC. Run: 2026-11-20 13:34:16.579087+00:00
+Study 1b: plan DOI 10.5281/zenodo.24410354 (registered 2026-11-21 02:57:20 UTC); analysis code version 2, DOI 10.5281/zenodo.24410400 (registered 03:03:34 UTC). Run: 2026-11-21 03:16:05.739787+00:00
+  Correction notice for the Study 1b plan: version 3, DOI 10.5281/zenodo.24426046, published 2026-11-21 (all versions 10.5281/zenodo.24410353). The plan stated that no analysis relating development outcomes to order size or order flow had been run before it was filed; that was incorrect (see the notice and the paper, Appendix A).
+Registered analysis file study1b_analysis.py (Zenodo version 2 code): SHA-256 1b8ddafa910b6a6ffe7c2b2adfeea48bcf76c6eb0df714b98859e1c2ef2b5b28 (Unix line endings)
+Study 2 (live quote logger): closed 2026-11-21 by Change Proposal 4 after collecting none of its 1,000 target contracts; files kept unmodified; no Study 2 analysis was run.
+Seeds: Study 1 H2 20261119; Study 2B 20261205; Study 1b H1b 20261215, H2b 20261216 (draws: 9,999)
+
+SHA-256 OF REGISTERED INPUT FILES
+sample_freeze_events.csv   78ecfc8cdaf6ca808ba3104d44136bee45b1c7d0a9eb1f14e58e70a3ca0afa6c
+sample_freeze_contracts.csv   c254a78b9ef45479e8c849fbf05b8dd9f81c6776fc73580010e2a792d8367531
+development_prices.csv   05dc4744c641f40e17b7e7aaa2c2d6bfac12cbaf4256fa27bfa4933e5a06b563
+exploratory/dev_flow_features.csv   efd0c204fdb5697a0461afeed250f899113aaa58f4ef7d544dec0a0ef635c510
+
+PROJECT BACKUPS (zip SHA-256 values the author stored outside the computer)
+109 files   3280cfccd8d4fcaf9ba390cd1ab9854b847869031cedcd2220c3e8059e513d65
+111 files   821db7cd8c0d791977a284aa01c4a11ec587d9b17e92fed58354ffb73c397069
+77 files   b5154cbcd7f1097bb2ef40dbb5034d19675e8d83981509cf17dfbf9d6f7294c3
+90 files   92182ccf07b21f60e46ba7a2418b94b5c3b98240f4452a910e087b9d3dd33acf
+95 files   89a526fe963a5b6b64becd6c607754df45f7d2a2322c843dc9980f8f4956581e

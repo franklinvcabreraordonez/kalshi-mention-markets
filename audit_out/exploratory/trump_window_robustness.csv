@@ -1,0 +1,7 @@
+sample,n,events,mean (cents),95% CI,p (mean>0)
+"P1B, all (registered)",2015,424,-0.57,"[-2.90, +1.76]",0.6883
+P1B without Trump contracts tested Dec 2025-Feb 2026,1804,390,-0.25,"[-2.65, +2.16]",0.5829
+P1B Trump series only,817,125,-3.85,"[-8.11, +0.40]",0.9628
+"P1B Trump series, tested Dec 2025-Feb 2026",211,34,-3.31,"[-12.19, +5.58]",0.7707
+"P1B Trump series, tested after Feb 2026",606,91,-4.04,"[-8.98, +0.89]",0.9427
+P1B non-Trump series,1198,299,1.68,"[-0.94, +4.29]",0.105

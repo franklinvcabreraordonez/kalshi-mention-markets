@@ -1,0 +1,9 @@
+===== CELL 131b OUTPUT (the rater's own returned file, read directly) =====
+Rows: 60. Rater 1 correct: 44 (73.3%); rater 2 correct: 41 (68.3%).
+2x2 (rows rater 1, columns rater 2): y/y 41, y/n 3, n/y 0, n/n 16
+Agreement: 57 of 60 = 95.0%; Cohen's kappa = 0.88
+
+Disagreements (3):
+  [5] KXMENTION: 'Stress Test / Stress Testing' -> Stress testing (ok); rater 1 y, rater 2 n; rater 2 note: Likely bank stress tests; page is general stress testing
+  [9] KXTRUMPMENTION: 'Newscum' -> List of nicknames used by Donald Trump (ok); rater 1 y, rater 2 n; rater 2 note: List page, broader than the nickname itself; no dedicated article
+  [28] KXMENTION: 'Unsustainable' -> Sustainability (ok); rater 1 y, rater 2 n; rater 2 note: Closest page is Sustainability but 'unsustainable' in speeches usually means 'ca

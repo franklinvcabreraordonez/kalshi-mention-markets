@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+quote_log*/
+raw_cache/
+event_meta_cache/
+*.jsonl.gz
+*.env

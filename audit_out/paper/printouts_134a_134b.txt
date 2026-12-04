@@ -1,0 +1,47 @@
+===== CELL 134a OUTPUT (timestamp batches that mix taker sides; side-rule sensitivity) =====
+Note added when saving: no batch mixes taker sides and none is tied, so the five side rules give identical estimates. The rebuilt samples have 4,477 and 2,011 contracts, four fewer of each type than the registered 4,481 and 2,015, so the rebuilt estimates (-2.48 and -0.46) differ slightly from the registered ones (-2.44 and -0.57). The cell does not establish why four contracts of each type drop out.
+
+Development contracts in band with an outcome: 6830 (registered: taker-YES 4815, taker-NO 2015)
+Rebuilding batches for 6830 contracts ...
+
+PART 1. Batch composition: 409001 batches in 6830 contracts
+   batches with fills on both taker sides: 0.00%; ties in volume: 0.00%; ties in fill count: 0.00%; fill-count rule gives a different side from the volume rule: 0.00%
+   last batches mixed: 0.00%; last batches tied: 0.00%; contracts whose last batch is mixed, by registered side: yes 0.00%, no 0.00%
+   mean share of mixed batches among a contract's earlier batches: 0.00%
+
+PART 2. Sensitivity of the Study 1b slope (taker-YES last orders; at least one earlier order) and the Study 2B mean net return (taker-NO last orders) to the side rule
+
+  V0 as constructed (side = larger volume; ties go to NO)
+     Study 1b slope  -2.48 [-4.04, -0.93] (4477 contracts, 470 events)
+     Study 2B net    -0.46 [-2.79, +1.88] (2011 contracts, 424 events)
+
+  V1 side by fill count, ties excluded
+     Study 1b slope  -2.48 [-4.04, -0.93] (4477 contracts, 470 events)
+     Study 2B net    -0.46 [-2.79, +1.88] (2011 contracts, 424 events)
+
+  V2 exclude contracts whose last batch is mixed
+     Study 1b slope  -2.48 [-4.04, -0.93] (4477 contracts, 470 events)
+     Study 2B net    -0.46 [-2.79, +1.88] (2011 contracts, 424 events)
+
+  V3 earlier size from pure-side batches only
+     Study 1b slope  -2.48 [-4.04, -0.93] (4477 contracts, 470 events)
+     Study 2B net    -0.46 [-2.79, +1.88] (2011 contracts, 424 events)
+
+  V4 exclude ties in the last batch
+     Study 1b slope  -2.48 [-4.04, -0.93] (4477 contracts, 470 events)
+     Study 2B net    -0.46 [-2.79, +1.88] (2011 contracts, 424 events)
+
+Targets (paper): Study 1b between-event slope -2.44 [-4.00, -0.88] in 4,481 contracts; Study 2B mean net return -0.57 in 2,015 contracts (all taker-NO contracts, with or without earlier orders).
+
+===== CELL 134b OUTPUT (series-level power of the prospective plan by simulation) =====
+Held-out series: 11; DerSimonian-Laird tau^2 = 6.42 (as in Section 6.2); per-event variances range 154 to 729
+
+Power of the one-sided series-level sign-flip test at 5 percent, 520 planned events, 4000 simulations per cell
+true mean slope   all 11 series     without the two Trump series (9)  (heterogeneity: tau^2 and half of it)
+0.0               0.05    0.05      0.05    0.05         (all: tau^2 6.4, 3.2; non-Trump: tau^2 6.4, 3.2)
+-0.8              0.16    0.19      0.14    0.18         (all: tau^2 6.4, 3.2; non-Trump: tau^2 6.4, 3.2)
+-1.5              0.35    0.44      0.30    0.39         (all: tau^2 6.4, 3.2; non-Trump: tau^2 6.4, 3.2)
+-2.0              0.51    0.65      0.45    0.59         (all: tau^2 6.4, 3.2; non-Trump: tau^2 6.4, 3.2)
+-2.5              0.66    0.80      0.59    0.74         (all: tau^2 6.4, 3.2; non-Trump: tau^2 6.4, 3.2)
+
+At mu = 0 the entry is the false-positive rate. Entries are power for rejecting a zero mean slope in favour of a negative one.

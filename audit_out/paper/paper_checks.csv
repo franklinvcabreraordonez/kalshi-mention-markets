@@ -1,0 +1,62 @@
+check,status,detail
+registered input unchanged: sample_freeze_events.csv,OK,
+registered input unchanged: sample_freeze_contracts.csv,OK,
+registered input unchanged: development_prices.csv,OK,
+registered input unchanged: exploratory/dev_flow_features.csv,OK,
+locked file unchanged since the exploratory cells: sample_freeze_events.csv,OK,
+locked file unchanged since the exploratory cells: sample_freeze_contracts.csv,OK,
+locked file unchanged since the exploratory cells: development_prices.csv,OK,
+locked file unchanged since the exploratory cells: confirmatory_analysis_table.csv,OK,
+locked file unchanged since the exploratory cells: confirmatory_results.json,OK,
+locked file unchanged since the exploratory cells: study2b_analysis_table.csv,OK,
+locked file unchanged since the exploratory cells: study2b_results.json,OK,
+run-done marker present: CONFIRMATORY_RUN_DONE.txt,OK,
+run-done marker present: STUDY2B_RUN_DONE.txt,OK,
+run-done marker present: STUDY1B_RUN_DONE.txt,OK,
+registered value: Study 1 H1 delta,OK,"saved 0.4553, reported 0.46"
+registered value: Study 1 H1 SE,OK,"saved 0.9654, reported 0.97"
+registered value: Study 1 H1 CI low,OK,"saved -1.4514, reported -1.45"
+registered value: Study 1 H1 CI high,OK,"saved 2.3620, reported 2.36"
+registered value: Study 1 H1 one-sided p,OK,"saved 0.6817, reported 0.6817"
+registered value: Study 1 H2 n,OK,"saved 617.0000, reported 617"
+registered value: Study 1 H2 gross,OK,"saved 3.6580, reported 3.66"
+registered value: Study 1 H2 fee,OK,"saved 1.3232, reported 1.32"
+registered value: Study 1 H2 net,OK,"saved 2.3349, reported 2.33"
+registered value: Study 1 H2 CI low,OK,"saved -1.7351, reported -1.74"
+registered value: Study 1 H2 CI high,OK,"saved 6.4048, reported 6.4"
+registered value: Study 1 H2 one-sided p,OK,"saved 0.1290, reported 0.129"
+registered value: Study 2B P1B n,OK,"saved 2015.0000, reported 2015"
+registered value: Study 2B P1B mean,OK,"saved -0.5663, reported -0.57"
+registered value: Study 2B P1B SE,OK,"saved 1.1853, reported 1.19"
+registered value: Study 2B P1B CI low,OK,"saved -2.8962, reported -2.9"
+registered value: Study 2B P1B CI high,OK,"saved 1.7636, reported 1.76"
+registered value: Study 2B P1B one-sided p,OK,"saved 0.6761, reported 0.6761"
+registered value: Study 2B gross,OK,"saved 0.7897, reported 0.79"
+registered value: Study 2B mean fee,OK,"saved 1.3560, reported 1.36"
+registered value: Study 1b planned held-out,OK,"saved 4481.0000, reported 4481"
+registered value: Study 1b analyzed,OK,"saved 4481.0000, reported 4481"
+registered value: Study 1b events,OK,"saved 470.0000, reported 470"
+registered value: Study 1b series,OK,"saved 13.0000, reported 13"
+registered value: Study 1b without result,OK,"saved 0.0000, reported 0"
+registered value: Study 1b H1b coefficient,OK,"saved -2.4797, reported -2.48"
+registered value: Study 1b H1b SE,OK,"saved 0.7886, reported 0.79"
+registered value: Study 1b H1b CI low,OK,"saved -4.0294, reported -4.03"
+registered value: Study 1b H1b CI high,OK,"saved -0.9300, reported -0.93"
+registered value: Study 1b H1b one-sided p,OK,"saved 0.0009, reported 0.0009"
+registered value: Study 1b H2b difference,OK,"saved 6.4499, reported 6.45"
+registered value: Study 1b H2b CI low,OK,"saved 2.5199, reported 2.52"
+registered value: Study 1b H2b CI high,OK,"saved 10.3798, reported 10.38"
+registered value: Study 1b H2b one-sided p,OK,"saved 0.0006, reported 0.0006"
+registered value: Study 1b smallest tercile mean,OK,"saved 11.3487, reported 11.35"
+registered value: Study 1b middle tercile mean,OK,"saved 6.7167, reported 6.72"
+registered value: Study 1b largest tercile mean,OK,"saved 4.8988, reported 4.9"
+registered value: Study 1b smallest tercile n,OK,"saved 1072.0000, reported 1072"
+registered value: Study 1b middle tercile n,OK,"saved 1521.0000, reported 1521"
+registered value: Study 1b largest tercile n,OK,"saved 1888.0000, reported 1888"
+Study 1 H2: gross - fee = net (within 0.006 cents),OK,
+Study 2B: gross - fee = net (within 0.006 cents),OK,
+Study 1b: planned - without a result = analyzed,OK,
+Study 1b: tercile sizes add up to the analyzed sample,OK,
+Study 1b: plan DOI recorded as the filed plan,OK,recorded 10.5281/zenodo.24410354
+Study 1b: code deposited before the run,OK,
+"the three registered runs are in chronological order (Study 1, Study 2B, Study 1b)",OK,2026-11-19 19:34:27 | 2026-11-20 13:34:16 | 2026-11-21 03:16:05

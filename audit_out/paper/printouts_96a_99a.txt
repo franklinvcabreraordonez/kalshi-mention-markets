@@ -1,0 +1,100 @@
+===== CELL 96a OUTPUT =====
+1500 of 6496 contracts processed (47 s)
+  3000 of 6496 contracts processed (93 s)
+  4500 of 6496 contracts processed (146 s)
+  6000 of 6496 contracts processed (194 s)
+VALIDATION: raw trades rebuilt for 6362 of 6496 contracts; the rebuilt last price matches the registered price for 99.9%; for held-out contracts the rebuilt z has correlation 1.0000 with the registered z (n = 4481).
+
+HELD-OUT CONTRACTS (taker-YES last order): 4481; with a gap proxy 3629; with all four proxies 3465
+Correlation of ln-size z with each proxy: {'gap': -0.26, 'rng': 0.1, 'lev': 0.22, 'roll': 0.13}
+
+ORDER-SIZE SLOPE (cents per SD), price-band fixed effects then within event; sample with gap, range and levels, n = 3629
+  base: size only | band FE                            -3.15 [-5.40, -0.90] (n = 3629, events = 430)
+  base: size only | within event                       -1.26 [-3.68, +1.16] (n = 3629, events = 430)
+  + gap | band FE                                      -2.41 [-4.73, -0.10] (n = 3629, events = 430)
+  + gap | within event                                 -1.37 [-3.82, +1.07] (n = 3629, events = 430)
+  + rng | band FE                                      -3.04 [-5.29, -0.79] (n = 3629, events = 430)
+  + rng | within event                                 -1.29 [-3.70, +1.12] (n = 3629, events = 430)
+  + lev | band FE                                      -3.48 [-5.76, -1.19] (n = 3629, events = 430)
+  + lev | within event                                 -1.54 [-3.97, +0.89] (n = 3629, events = 430)
+  + all proxies in this sample | band FE               -2.74 [-5.07, -0.40] (n = 3629, events = 430)
+  + all proxies in this sample | within event          -1.61 [-4.07, +0.84] (n = 3629, events = 430)
+  coefficients on the proxies (cents of premium per SD of the proxy), band FE: gap +1.05 [-0.74, +2.84]; rng +2.63 [+0.35, +4.91]; lev +0.14 [-1.75, +2.04]
+
+ORDER-SIZE SLOPE (cents per SD), price-band fixed effects then within event; sample with all four proxies, n = 3465
+  base: size only | band FE                            -3.61 [-6.12, -1.09] (n = 3465, events = 411)
+  base: size only | within event                       -1.15 [-3.77, +1.47] (n = 3465, events = 411)
+  + gap | band FE                                      -2.82 [-5.38, -0.26] (n = 3465, events = 411)
+  + gap | within event                                 -1.20 [-3.83, +1.43] (n = 3465, events = 411)
+  + rng | band FE                                      -3.39 [-5.90, -0.88] (n = 3465, events = 411)
+  + rng | within event                                 -1.21 [-3.83, +1.41] (n = 3465, events = 411)
+  + lev | band FE                                      -3.96 [-6.51, -1.41] (n = 3465, events = 411)
+  + lev | within event                                 -1.47 [-4.11, +1.16] (n = 3465, events = 411)
+  + roll | band FE                                     -3.43 [-5.96, -0.90] (n = 3465, events = 411)
+  + roll | within event                                -1.14 [-3.77, +1.49] (n = 3465, events = 411)
+  + all proxies in this sample | band FE               -3.13 [-5.71, -0.54] (n = 3465, events = 411)
+  + all proxies in this sample | within event          -1.48 [-4.12, +1.17] (n = 3465, events = 411)
+  coefficients on the proxies (cents of premium per SD of the proxy), band FE: gap +1.05 [-0.79, +2.89]; rng +2.86 [+0.52, +5.20]; lev +0.21 [-1.70, +2.13]; roll +0.13 [-1.47, +1.73]
+
+BY SIDE OF THE LAST ORDER (development sample; clusters = events).
+  taker-YES (held-out): size slope, no controls        -3.15 [-5.40, -0.90] (n = 3629, events = 430)
+  taker-YES (held-out): size slope, with gap, range, levels -2.74 [-5.07, -0.40] (n = 3629, events = 430)
+      gap coefficient +1.05 [-0.74, +2.84] per SD of gap
+  taker-NO (Study 2B): size slope, no controls         -3.08 [-5.96, -0.20] (n = 1596, events = 367)
+  taker-NO (Study 2B): size slope, with gap, range, levels -3.51 [-6.59, -0.43] (n = 1596, events = 367)
+      gap coefficient -0.65 [-3.17, +1.87] per SD of gap
+  difference in size slope, taker-NO minus taker-YES, without controls: +0.17 [-3.22, +3.56] (n = 5225, events = 447)
+  difference in size slope, taker-NO minus taker-YES, with gap, range and levels (each interacted with side): -0.70 [-4.30, +2.90] (n = 5225, events = 447)
+
+===== CELL 97a OUTPUT =====
+Outcomes file: outcomes_dev.csv (column y), 16691 contracts with a 0/1 outcome, 7626 YES.
+12590 development contracts with raw trades and event times; 845 development events.
+T = open + 3 h: 139 events with T before the realized close; 1490 in-band contracts with an order; hours from T to realized close: median 3.9, share within 3 h 35%, within 12 h 91%
+  taker-YES premium (cents):  +14.15 [+10.44, +17.86] (n = 1129, events = 138)
+  taker-NO net return of selling YES (cents):  +0.87 [-5.45, +7.19] (n = 361, events = 106)
+  taker-YES order-size slope per SD:  band FE -2.23 [-4.80, +0.34] (n = 972, events = 128); within event -3.37 [-6.55, -0.19]
+T = open + 6 h: 93 events with T before the realized close; 1218 in-band contracts with an order; hours from T to realized close: median 3.8, share within 3 h 38%, within 12 h 86%
+  taker-YES premium (cents):  +10.64 [+6.13, +15.15] (n = 877, events = 93)
+  taker-NO net return of selling YES (cents):  +0.40 [-5.47, +6.28] (n = 341, events = 77)
+  taker-YES order-size slope per SD:  band FE -3.47 [-6.56, -0.39] (n = 747, events = 88); within event -3.10 [-6.46, +0.26]
+T = open + 12 h: 123 events with T before the realized close; 1671 in-band contracts with an order; hours from T to realized close: median 5.1, share within 3 h 18%, within 12 h 94%
+  taker-YES premium (cents):  +6.70 [+3.37, +10.04] (n = 1190, events = 123)
+  taker-NO net return of selling YES (cents):  -6.02 [-11.21, -0.84] (n = 481, events = 101)
+  taker-YES order-size slope per SD:  band FE -1.66 [-4.61, +1.28] (n = 1038, events = 114); within event -0.86 [-4.43, +2.71]
+T = open + 24 h: 57 events with T before the realized close; 686 in-band contracts with an order; hours from T to realized close: median 3.6, share within 3 h 36%, within 12 h 83%
+  taker-YES premium (cents):  +6.71 [+0.09, +13.33] (n = 490, events = 56)
+  taker-NO net return of selling YES (cents):  +5.06 [-1.85, +11.97] (n = 196, events = 45)
+  taker-YES order-size slope per SD:  band FE -1.22 [-5.27, +2.84] (n = 416, events = 50); within event -4.18 [-8.23, -0.12]
+TRUMP SERIES ONLY (KXTRUMPMENTION and KXTRUMPMENTIONB), taker-YES order-size slope, band FE:
+  open + 3 h: -7.61 [-11.81, -3.41] (n = 357, events = 33)
+  open + 6 h: -4.14 [-7.80, -0.48] (n = 461, events = 39)
+  open + 12 h: -0.97 [-5.19, +3.24] (n = 668, events = 53)
+  open + 24 h: too few
+
+===== CELL 98a OUTPUT =====
+H2 (Study 1): n = 617, events = 146; mean net return +2.33 [-1.74, +6.40] cents; mean capital old 48.7 c, new 50.0 c
+  one contract per trade, net return / mean capital (new base): +4.7% [-3.5%, +12.8%]
+  equal capital per trade, old base (1 - p): -1.16 [-15.39, +13.08]%   | new base (1 - p) + fee: -0.93 [-14.46, +12.60]%
+P1B (Study 2B): n = 2015, events = 424; mean net return -0.57 [-2.90, +1.76] cents; mean capital old 47.6 c, new 49.0 c
+  one contract per trade, net return / mean capital (new base): -1.2% [-5.9%, +3.6%]
+  equal capital per trade, old base (1 - p): -7.39 [-14.02, -0.77]%   | new base (1 - p) + fee: -6.94 [-13.27, -0.62]%
+pooled: n = 2632, events = 570; mean net return +0.11 [-1.90, +2.13] cents; mean capital old 47.9 c, new 49.2 c
+  one contract per trade, net return / mean capital (new base): +0.2% [-3.9%, +4.3%]
+  equal capital per trade, old base (1 - p): -5.93 [-11.98, +0.12]%   | new base (1 - p) + fee: -5.53 [-11.30, +0.24]%
+  [0.01, 0.05)     n =  2354 | old base (p): -105.85 [-107.94, -103.75] | new base (p + fee): -99.00 [-100.97, -97.04]
+  [0.05, 0.1)      n =   328 | old base (p): -73.90 [-96.64, -51.17] | new base (p + fee): -69.39 [-90.74, -48.04]
+  [0.1, 0.25)      n =   974 | old base (p): -45.57 [-58.31, -32.82] | new base (p + fee): -43.07 [-55.11, -31.03]
+  [0.25, 0.4)      n =  1066 | old base (p): -22.55 [-31.92, -13.18] | new base (p + fee): -21.52 [-30.46, -12.58]
+  [0.4, 0.6)       n =  1127 | old base (p): -23.59 [-30.27, -16.92] | new base (p + fee): -22.78 [-29.22, -16.34]
+  [0.6, 0.75)      n =   836 | old base (p): -16.74 [-22.65, -10.84] | new base (p + fee): -16.36 [-22.13, -10.59]
+  [0.75, 0.9)      n =   774 | old base (p): -6.65 [-10.88, -2.43] | new base (p + fee): -6.56 [-10.73, -2.39]
+  [0.9, 0.95)      n =   208 | old base (p): -6.56 [-11.89, -1.23] | new base (p + fee): -6.52 [-11.82, -1.22]
+  [0.95, 0.99)     n =   218 | old base (p): -1.73 [-4.73, +1.28] | new base (p + fee): -1.72 [-4.72, +1.28]
+  priced below 10 cents: n = 2682 | old -101.94 [-105.34, -98.55] | new -95.38 [-98.57, -92.20]
+  priced at 90 cents or more: n = 426 | old -4.09 [-7.12, -1.05] | new -4.06 [-7.09, -1.04]
+
+===== CELL 99a OUTPUT =====
+development contracts with order-size z and a close date: 6362; events 488; days 209; weeks 60; months 18
+POOLED SLOPE: clustered by event -2.46 [-3.80, -1.13] SE 0.68 clusters 488; by day -2.46 [-3.78, -1.15] SE 0.67 clusters 209; by week -2.46 [-3.62, -1.31] SE 0.58 clusters 60; by month -2.46 [-3.54, -1.38] SE 0.51 clusters 18
+WITHIN EVENT: by event -2.12 [-3.45, -0.79] SE 0.68 clusters 488; by day -2.12 [-3.31, -0.94] SE 0.60 clusters 209; by week -2.12 [-2.96, -1.29] SE 0.42 clusters 60; by month -2.12 [-2.84, -1.41] SE 0.34 clusters 18
+TAKER-YES HELD-OUT ONLY: by event -2.44 [-4.00, -0.88] clusters 470 (n = 4481); by day -2.44 [-4.04, -0.83] clusters 205; by week -2.44 [-3.84, -1.03] clusters 59; by month -2.44 [-3.69, -1.18] clusters 18

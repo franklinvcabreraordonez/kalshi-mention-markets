@@ -1,0 +1,13 @@
+===== CELL 126a OUTPUT (aligned with Section 6.2: Hartung-Knapp interval; sign-flip of the inverse-variance weighted mean) =====
+HELD-OUT TAKER-YES
+   between events (band FE): 11 series; random-effects mean -2.02 (Hartung-Knapp -4.27 to +0.24; I2 53%); one-sided sign-flip p (weighted mean below 0) 0.071; leave-one-out means -3.08 to -1.34; negative in 9 of 11
+      without the two Trump series (9 series): -0.79 (Hartung-Knapp -3.02 to +1.43); sign-flip p 0.273
+      validation: the paper's held-out series-level mean is -2.02 [-4.27, +0.24] with sign-flip p = 0.071 (Section 6.2)
+   within event: 11 series; random-effects mean -1.47 (Hartung-Knapp -3.68 to +0.73; I2 27%); one-sided sign-flip p (weighted mean below 0) 0.082; leave-one-out means -2.30 to -1.09; negative in 7 of 11
+      without the two Trump series (9 series): -0.76 (Hartung-Knapp -3.48 to +1.96); sign-flip p 0.252
+
+POOLED, BOTH SIDES
+   between events (band FE): 12 series; random-effects mean -3.02 (Hartung-Knapp -5.53 to -0.50; I2 55%); one-sided sign-flip p (weighted mean below 0) 0.003; leave-one-out means -3.49 to -2.40; negative in 10 of 12
+      without the two Trump series (10 series): -2.38 (Hartung-Knapp -5.48 to +0.72); sign-flip p 0.013
+   within event: 12 series; random-effects mean -2.15 (Hartung-Knapp -3.96 to -0.35; I2 19%); one-sided sign-flip p (weighted mean below 0) 0.002; leave-one-out means -2.50 to -1.94; negative in 10 of 12
+      without the two Trump series (10 series): -1.78 (Hartung-Knapp -4.25 to +0.69); sign-flip p 0.008

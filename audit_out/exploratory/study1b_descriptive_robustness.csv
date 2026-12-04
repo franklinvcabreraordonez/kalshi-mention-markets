@@ -1,0 +1,10 @@
+specification,n,clusters,coef (cents per SD),SE,95% CI,note
+"registered specification (z, price)",4481,470,-2.48,0.79,"[-4.03, -0.93]",must equal the registered H1b estimate
++ series fixed effects,4481,470,-2.79,0.8,"[-4.36, -1.22]",
++ number of earlier orders (ln),4481,470,-2.36,0.85,"[-4.03, -0.69]",
++ earlier volume (ln),4481,470,-2.2,1.25,"[-4.65, +0.26]",
+within-event (variables demeaned by event),4430,419,-1.87,0.85,"[-3.54, -0.20]",intervals approximate (no fixed-effect degrees-of-freedom correction)
+at least 3 earlier orders,4012,442,-3.03,1.05,"[-5.09, -0.97]",
+"registered specification, jackknife (CV3) by event",4481,470,-2.48,0.79,"[-4.04, -0.92]",CV3 jackknife standard error
+"registered specification, clustered by SERIES (CR1)",4481,13,-2.48,1.19,"[-5.07, +0.11]",few clusters (13); see the wild bootstrap below
+"series-level wild bootstrap, one-sided p (coefficient < 0)",4481,13,-2.48,,exact p = 0.0647; Webb p = 0.0598,"restricted, null imposed; exact = all 2^G sign patterns"

@@ -1,0 +1,50 @@
+===== CELL 112a OUTPUT =====
+PART 1. Held-out taker-YES contracts, in band, with an earlier order: 4481 contracts, 470 events; median earlier orders 20
+
+  size slope z (cents per SD) by exact number of earlier orders, between events (band FE) and within event:
+ bin 1: SD of z 1.72, SD of premium 42.5
+    1 earlier orders, band FE                    n=266, events=151: z +0.07 [-2.90, +3.04]
+    1 earlier orders, within event               n=266, events=151: z -0.37 [-4.42, +3.68]
+ bin 2: SD of z 1.34, SD of premium 42.5
+    2 earlier orders, band FE                    n=203, events=139: z -1.43 [-6.21, +3.35]
+    2 earlier orders, within event               n=203, events=139: z -0.82 [-6.95, +5.31]
+ bin 3-5: SD of z 1.08, SD of premium 42.9
+    3-5 earlier orders, band FE                  n=498, events=216: z -1.57 [-5.36, +2.22]
+    3-5 earlier orders, within event             n=498, events=216: z +0.47 [-4.63, +5.57]
+ bin 6-10: SD of z 0.89, SD of premium 42.5
+    6-10 earlier orders, band FE                 n=576, events=229: z -3.14 [-6.93, +0.65]
+    6-10 earlier orders, within event            n=576, events=229: z -4.34 [-9.20, +0.52]
+ bin 11+: SD of z 0.63, SD of premium 43.6
+    11+ earlier orders, band FE                  n=2938, events=355: z -3.59 [-6.82, -0.36]
+    11+ earlier orders, within event             n=2938, events=355: z +0.47 [-2.92, +3.86]
+
+  continuous interaction with ln(earlier orders), centered at its median:
+  band FE                                        n=4481, events=470: z -2.70 [-5.18, -0.23]; lne_c -0.14 [-1.52, +1.24]; zxl -0.32 [-1.40, +0.76]
+  within event                                   n=4481, events=470: z +0.00 [-2.43, +2.44]; lne_c -1.09 [-2.93, +0.74]; zxl +1.09 [+0.02, +2.15]
+
+  minimum of 3 earlier orders:
+  n_e >= 3, band FE                              n=4012, events=442: z -2.93 [-5.02, -0.85]
+  n_e >= 3, within event                         n=4012, events=442: z -0.73 [-2.91, +1.45]
+
+PART 2. Rebuilding the size of the last order from raw trades ...
+VALIDATION: rebuilt last price matches the stored price for 99.9% of 4481 contracts; orders = earlier orders + 1 for 100.0%
+  correlation of z with ln(last order size): +0.11; by bin: {'1': 0.01, '2': 0.05, '3-5': 0.17, '6-10': 0.09, '11+': 0.11}
+
+  all, band FE, size only                        n=4481, events=470: z -2.44 [-4.00, -0.88]
+  all, band FE, + last order size                n=4481, events=470: z -2.28 [-3.83, -0.73]; lnl_c -1.46 [-2.70, -0.21]
+      attenuation of the z slope: 6%
+  all, within event, size only                   n=4481, events=470: z -1.81 [-3.48, -0.14]
+  all, within event, + last order size           n=4481, events=470: z -1.75 [-3.42, -0.08]; lnl_c -1.30 [-2.55, -0.04]
+      attenuation of the z slope: 3%
+  1 to 10 earlier orders, band FE, size only     n=1543, events=329: z -1.63 [-3.36, +0.09]
+  1 to 10 earlier orders, band FE, + last order size n=1543, events=329: z -1.50 [-3.21, +0.22]; lnl_c -2.07 [-4.21, +0.08]
+      attenuation of the z slope: 8%
+  1 to 10 earlier orders, within event, size only n=1543, events=329: z -2.74 [-4.69, -0.80]
+  1 to 10 earlier orders, within event, + last order size n=1543, events=329: z -2.70 [-4.64, -0.77]; lnl_c -1.91 [-4.11, +0.30]
+      attenuation of the z slope: 1%
+  11 or more earlier orders, band FE, size only  n=2938, events=355: z -3.59 [-6.82, -0.36]
+  11 or more earlier orders, band FE, + last order size n=2938, events=355: z -3.42 [-6.66, -0.19]; lnl_c -1.06 [-2.62, +0.50]
+      attenuation of the z slope: 5%
+  11 or more earlier orders, within event, size only n=2938, events=355: z +0.47 [-2.92, +3.86]
+  11 or more earlier orders, within event, + last order size n=2938, events=355: z +0.53 [-2.88, +3.94]; lnl_c -0.83 [-2.45, +0.78]
+      attenuation of the z slope: -13%

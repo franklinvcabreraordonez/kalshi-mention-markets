@@ -1,0 +1,166 @@
+label,number,status,ledger_row,ledger_column,ledger_row_start
+S6 spread,+4.14,FOUND,136,value,spread.diff | Spread and side of the last order (explo | Spread-like difference (taker-YES minus 
+S6 spread,-0.07,FOUND,137,value,spread.diff_lo | Spread and side of the last order (explo | Spread-like difference (taker-YES minus 
+S6 spread,+8.35,FOUND,138,value,spread.diff_hi | Spread and side of the last order (explo | Spread-like difference (taker-YES minus 
+S6 spread,+7.80,FOUND,116,value,band.0.25-0.40 | Shape of the premium (exploratory) | Premium p - y in band 0.25-0.40 (Study 1
+S6 spread,+3.66,FOUND,16,value,s1.h2.gross | Study 1 (registered) | Study 1 H2: gross return
+S6 pooled net,+0.11,FOUND,72,value,pool.pooled.mean | Pooled net return and equivalence (explo | Pooled: net return
+S6 pooled net,-1.90,FOUND,73,value,pool.pooled.mean_lo | Pooled net return and equivalence (explo | Pooled: net return (95% CI low)
+S6 pooled net,+2.13,FOUND,74,value,pool.pooled.mean_hi | Pooled net return and equivalence (explo | Pooled: net return (95% CI high)
+S6 pooled net,-1.58,FOUND,77,value,pool.pooled.ci90_lo | Pooled net return and equivalence (explo | Pooled: 90% CI low
+S6 pooled net,+1.81,FOUND,78,value,pool.pooled.ci90_hi | Pooled net return and equivalence (explo | Pooled: 90% CI high
+S6 pooled counts,2632,FOUND,75,value,pool.pooled.n | Pooled net return and equivalence (explo | Pooled: contracts
+S6 pooled counts,570,FOUND,76,value,pool.pooled.events | Pooled net return and equivalence (explo | Pooled: events
+"S6 equivalence p, pooled",0.033,FOUND,80,value,"pool.pooled.eq2 | Pooled net return and equivalence (explo | Pooled: equivalence p, bound +-2 cents ("
+"S6 equivalence p, pooled",0.003,FOUND,81,value,"pool.pooled.eq3 | Pooled net return and equivalence (explo | Pooled: equivalence p, bound +-3 cents ("
+"S6 equivalence p, pooled",0.194,FOUND,79,value,"pool.pooled.eq1 | Pooled net return and equivalence (explo | Pooled: equivalence p, bound +-1 cents ("
+"S6 equivalence p, H1",0.287,FOUND,102,value,"h1.eq1 | H1 equivalence (exploratory) | H1: equivalence p, bound +-1 cents per S"
+"S6 equivalence p, H1",0.056,FOUND,103,value,"h1.eq2 | H1 equivalence (exploratory) | H1: equivalence p, bound +-2 cents per S"
+"S6 equivalence p, H1",0.005,FOUND,104,value,"h1.eq3 | H1 equivalence (exploratory) | H1: equivalence p, bound +-3 cents per S"
+S6 win rates,49.4,FOUND,155,value,winloss.no_rate | Win rate of the sell-YES rule (explorato | Pooled: NO-resolution rate
+S6 win rates,47.9,FOUND,156,value,winloss.implied | Win rate of the sell-YES rule (explorato | Pooled: NO rate implied by price
+S6 win rates,1.46,FOUND,157,value,winloss.excess | Win rate of the sell-YES rule (explorato | Pooled: excess NO rate
+S6 fee rounding,0.45,NOT FOUND,,,
+S6 fee rounding,+1.88,FOUND,148,value,"fee.h2.one_contract | Fee rounding (exploratory) | H2 (Study 1, taker-NO): net return for o"
+S6 fee rounding,-1.00,FOUND,151,value,fee.p1b.one_contract | Fee rounding (exploratory) | P1B (Study 2B): net return for one-contr
+S6 salience first stage,-0.35,FOUND,105,value,"logit.a | Shape of the premium (exploratory) | Log-odds shift a (Study 1, all analyzed)"
+S6 salience first stage,-1.12,FOUND,159,value,sal.within.price_lo | Does salience move price or outcome? (ex | Within-event salience coefficient on pri
+S6 salience first stage,+0.42,FOUND,160,value,sal.within.price_hi | Does salience move price or outcome? (ex | Within-event salience coefficient on pri
+S6 salience first stage,+0.10,FOUND,161,value,sal.within.outcome | Does salience move price or outcome? (ex | Within-event salience coefficient on out
+S6 salience first stage,-1.97,FOUND,162,value,sal.within.outcome_lo | Does salience move price or outcome? (ex | Within-event salience coefficient on out
+S6 salience first stage,+2.16,FOUND,163,value,sal.within.outcome_hi | Does salience move price or outcome? (ex | Within-event salience coefficient on out
+S6 salience first stage,+0.44,FOUND,164,value,sal.within.diff | Does salience move price or outcome? (ex | Within-event salience coefficient on y -
+S6 salience first stage,-1.45,FOUND,7,value,s1.h1.delta_lo | Study 1 (registered) | Study 1 H1: salience coefficient (95% CI
+S6 salience first stage,+2.34,FOUND,166,value,sal.within.diff_hi | Does salience move price or outcome? (ex | Within-event salience coefficient on y -
+S6 event-level attention,+3.14,FOUND,167,value,"evattn.unweighted | Event-level attention (exploratory) | Event-level salience coefficient, unweig"
+S6 event-level attention,-0.57,FOUND,27,value,s2b.p1b.mean | Study 2B (registered) | Study 2B P1B: net return of selling YES
+S6 event-level attention,+6.86,FOUND,169,value,"evattn.unweighted_hi | Event-level attention (exploratory) | Event-level salience coefficient, unweig"
+S6 event-level attention,+2.55,FOUND,173,value,evattn.series_fe | Event-level attention (exploratory) | Event-level coefficient with series fixe
+S6 event-level attention,-1.48,FOUND,174,value,evattn.series_fe_lo | Event-level attention (exploratory) | Event-level coefficient with series fixe
+S6 event-level attention,+6.57,FOUND,175,value,evattn.series_fe_hi | Event-level attention (exploratory) | Event-level coefficient with series fixe
+S6 event-level attention,0.076,FOUND,176,value,evattn.perm_p | Event-level attention (exploratory) | Event-level coefficient: within-series p
+S6 price slope,-1.20,FOUND,177,value,slope.pooled | Price slope of the sell-YES return (expl | Pooled change in net return per +0.10 in
+S6 price slope,-1.85,FOUND,178,value,slope.pooled_lo | Price slope of the sell-YES return (expl | Pooled change in net return per +0.10 in
+S6 price slope,-0.55,FOUND,179,value,slope.pooled_hi | Price slope of the sell-YES return (expl | Pooled change in net return per +0.10 in
+S6 price slope,+0.09,FOUND,43,value,s1b.h1b.p | Study 1b (registered held-out test) | Study 1b H1b: one-sided bootstrap p
+S6 price slope,0.011,NOT FOUND,,,
+S6 price slope,0.109,NOT FOUND,,,
+"S6 order-size terciles, net return",+4.64,NOT FOUND,,,
+"S6 order-size terciles, net return",+1.35,NOT FOUND,,,
+"S6 order-size terciles, net return",+7.93,NOT FOUND,,,
+"S6 order-size terciles, net return",-2.48,FOUND,39,value,s1b.h1b.coef | Study 1b (registered held-out test) | Study 1b H1b: coefficient on standardize
+"S6 order-size terciles, net return",-3.37,NOT FOUND,,,
+"S6 order-size terciles, premium",+10.58,NOT FOUND,,,
+"S6 order-size terciles, premium",+4.61,NOT FOUND,,,
+"S6 order-size terciles, premium",+3.52,NOT FOUND,,,
+S6 price bands,3.2,FOUND,112,value,band.0.10-0.25 | Shape of the premium (exploratory) | Premium p - y in band 0.10-0.25 (Study 1
+S6 price bands,7.8,FOUND,116,value,band.0.25-0.40 | Shape of the premium (exploratory) | Premium p - y in band 0.25-0.40 (Study 1
+S6 price bands,10.3,FOUND,120,value,band.0.40-0.60 | Shape of the premium (exploratory) | Premium p - y in band 0.40-0.60 (Study 1
+S6 price bands,8.1,FOUND,54,value,"s1b.tercile.smallest_lo | Study 1b (registered held-out test) | Study 1b: mean premium, smallest tercile"
+S6 price bands,4.0,FOUND,128,value,band.0.75-0.90 | Shape of the premium (exploratory) | Premium p - y in band 0.75-0.90 (Study 1
+S6 logistic fit,-0.350,FOUND,105,value,"logit.a | Shape of the premium (exploratory) | Log-odds shift a (Study 1, all analyzed)"
+S6 logistic fit,0.074,FOUND,106,value,logit.a_se | Shape of the premium (exploratory) | SE of a
+S6 logistic fit,1.017,FOUND,107,value,logit.b | Shape of the premium (exploratory) | Log-odds slope b
+S6 logistic fit,0.053,FOUND,108,value,logit.b_se | Shape of the premium (exploratory) | SE of b
+T7 specifications,-2.48,FOUND,39,value,s1b.h1b.coef | Study 1b (registered held-out test) | Study 1b H1b: coefficient on standardize
+T7 specifications,-4.03,FOUND,40,value,s1b.h1b.coef_lo | Study 1b (registered held-out test) | Study 1b H1b: coefficient on standardize
+T7 specifications,-0.93,FOUND,41,value,s1b.h1b.coef_hi | Study 1b (registered held-out test) | Study 1b H1b: coefficient on standardize
+T7 specifications,-2.79,FOUND,192,value,rob1b.series_fe | Study 1b descriptive robustness | Study 1b coefficient: + series fixed eff
+T7 specifications,-4.36,FOUND,193,value,rob1b.series_fe_lo | Study 1b descriptive robustness | Study 1b coefficient: + series fixed eff
+T7 specifications,-1.22,FOUND,194,value,rob1b.series_fe_hi | Study 1b descriptive robustness | Study 1b coefficient: + series fixed eff
+T7 specifications,-2.36,FOUND,195,value,rob1b.ln_orders | Study 1b descriptive robustness | Study 1b coefficient: + number of earlie
+T7 specifications,-4.03,FOUND,40,value,s1b.h1b.coef_lo | Study 1b (registered held-out test) | Study 1b H1b: coefficient on standardize
+T7 specifications,-0.69,FOUND,197,value,rob1b.ln_orders_hi | Study 1b descriptive robustness | Study 1b coefficient: + number of earlie
+T7 specifications,-2.20,FOUND,198,value,rob1b.ln_volume | Study 1b descriptive robustness | Study 1b coefficient: + earlier volume (
+T7 specifications,-4.65,FOUND,199,value,rob1b.ln_volume_lo | Study 1b descriptive robustness | Study 1b coefficient: + earlier volume (
+T7 specifications,+0.26,FOUND,200,value,rob1b.ln_volume_hi | Study 1b descriptive robustness | Study 1b coefficient: + earlier volume (
+T7 specifications,-1.87,FOUND,201,value,rob1b.within_event | Study 1b descriptive robustness | Study 1b coefficient: within-event (vari
+T7 specifications,-3.54,FOUND,202,value,rob1b.within_event_lo | Study 1b descriptive robustness | Study 1b coefficient: within-event (vari
+T7 specifications,-0.20,FOUND,203,value,rob1b.within_event_hi | Study 1b descriptive robustness | Study 1b coefficient: within-event (vari
+T7 specifications,-3.03,FOUND,204,value,rob1b.min3 | Study 1b descriptive robustness | Study 1b coefficient: at least 3 earlier
+T7 specifications,-5.09,FOUND,205,value,rob1b.min3_lo | Study 1b descriptive robustness | Study 1b coefficient: at least 3 earlier
+T7 specifications,-0.97,FOUND,206,value,rob1b.min3_hi | Study 1b descriptive robustness | Study 1b coefficient: at least 3 earlier
+T7 specifications,-4.04,FOUND,208,value,rob1b.cv3_lo | Study 1b descriptive robustness | Study 1b coefficient: registered specifi
+T7 specifications,-0.92,FOUND,209,value,rob1b.cv3_hi | Study 1b descriptive robustness | Study 1b coefficient: registered specifi
+T7 specifications,-5.07,FOUND,211,value,rob1b.series_cr1_lo | Study 1b descriptive robustness | Study 1b coefficient: registered specifi
+T7 specifications,+0.11,FOUND,72,value,pool.pooled.mean | Pooled net return and equivalence (explo | Pooled: net return
+T7 series-level p,0.0647,FOUND,213,value,rob1b.series_exact_p | Study 1b descriptive robustness | Series-level wild bootstrap: exact one-s
+T7 series-level p,0.0598,FOUND,214,value,rob1b.series_webb_p | Study 1b descriptive robustness | Series-level wild bootstrap: Webb one-si
+T7 leave-one-series-out,-1.33,FOUND,216,value,rob1b.loso_max | Study 1b descriptive robustness | Leave-one-series-out: largest coefficien
+T7 leave-one-series-out,-2.94,FOUND,215,value,rob1b.loso_min | Study 1b descriptive robustness | Leave-one-series-out: smallest coefficie
+T7 leave-one-series-out,-1.33,FOUND,216,value,rob1b.loso_max | Study 1b descriptive robustness | Leave-one-series-out: largest coefficien
+T7 leave-one-series-out,-2.93,FOUND,218,value,rob1b.loso_no_trump_lo | Study 1b descriptive robustness | Leave out KXTRUMPMENTION (95% CI low)
+T7 leave-one-series-out,+0.26,FOUND,200,value,rob1b.ln_volume_hi | Study 1b descriptive robustness | Study 1b coefficient: + earlier volume (
+T8 Trump series,-5.59,FOUND,222,value,"het.heldout.trump | Trump versus other series (descriptive) | Held-out (Study 1b), taker-YES: Trump"
+T8 Trump series,-8.39,FOUND,223,value,"het.heldout.trump_lo | Trump versus other series (descriptive) | Held-out (Study 1b), taker-YES: Trump (9"
+T8 Trump series,-2.80,FOUND,224,value,"het.heldout.trump_hi | Trump versus other series (descriptive) | Held-out (Study 1b), taker-YES: Trump (9"
+T8 Trump series,-3.58,FOUND,241,value,"het.s1.trump | Trump versus other series (descriptive) | Study 1, taker-YES: Trump"
+T8 Trump series,-7.00,FOUND,137,value,spread.diff_lo | Spread and side of the last order (explo | Spread-like difference (taker-YES minus 
+T8 Trump series,-0.16,FOUND,243,value,"het.s1.trump_hi | Trump versus other series (descriptive) | Study 1, taker-YES: Trump (95% CI high)"
+T8 other political and media,-1.38,FOUND,227,value,"het.heldout.other | Trump versus other series (descriptive) | Held-out (Study 1b), taker-YES: Other po"
+T8 other political and media,-3.49,FOUND,228,value,"het.heldout.other_lo | Trump versus other series (descriptive) | Held-out (Study 1b), taker-YES: Other po"
+T8 other political and media,+0.74,FOUND,89,value,"pool.h2.eq1 | Pooled net return and equivalence (explo | H2 (Study 1, taker-NO): equivalence p, b"
+T8 other political and media,-1.51,FOUND,246,value,"het.s1.other | Trump versus other series (descriptive) | Study 1, taker-YES: Other political and "
+T8 other political and media,-5.22,FOUND,247,value,"het.s1.other_lo | Trump versus other series (descriptive) | Study 1, taker-YES: Other political and "
+T8 other political and media,+2.20,FOUND,248,value,"het.s1.other_hi | Trump versus other series (descriptive) | Study 1, taker-YES: Other political and "
+T8 sports,+2.01,FOUND,230,value,"het.heldout.sports | Trump versus other series (descriptive) | Held-out (Study 1b), taker-YES: Sports"
+T8 sports,-0.55,FOUND,179,value,slope.pooled_hi | Price slope of the sell-YES return (expl | Pooled change in net return per +0.10 in
+T8 sports,+4.58,FOUND,145,value,"weights.premium.series | Weighting (exploratory) | Premium, series weights (Study 1)"
+T8 sports,-2.43,FOUND,249,value,"het.s1.sports | Trump versus other series (descriptive) | Study 1, taker-YES: Sports"
+T8 sports,-14.12,FOUND,250,value,"het.s1.sports_lo | Trump versus other series (descriptive) | Study 1, taker-YES: Sports (95% CI low)"
+T8 sports,+9.27,FOUND,251,value,"het.s1.sports_hi | Trump versus other series (descriptive) | Study 1, taker-YES: Sports (95% CI high)"
+T8 all except Trump,-0.57,FOUND,27,value,s2b.p1b.mean | Study 2B (registered) | Study 2B P1B: net return of selling YES
+T8 all except Trump,-2.28,FOUND,234,value,"het.heldout.nontrump_lo | Trump versus other series (descriptive) | Held-out (Study 1b), taker-YES: ALL EXCE"
+T8 all except Trump,+1.13,FOUND,235,value,"het.heldout.nontrump_hi | Trump versus other series (descriptive) | Held-out (Study 1b), taker-YES: ALL EXCE"
+T8 all except Trump,-1.21,FOUND,252,value,"het.s1.nontrump | Trump versus other series (descriptive) | Study 1, taker-YES: ALL EXCEPT the two T"
+T8 all except Trump,-4.82,FOUND,253,value,"het.s1.nontrump_lo | Trump versus other series (descriptive) | Study 1, taker-YES: ALL EXCEPT the two T"
+T8 all except Trump,+2.41,FOUND,254,value,"het.s1.nontrump_hi | Trump versus other series (descriptive) | Study 1, taker-YES: ALL EXCEPT the two T"
+T8 Trump minus other,-5.00,FOUND,238,value,"het.heldout.diff | Trump versus other series (descriptive) | Held-out (Study 1b), taker-YES: Trump-mi"
+T8 Trump minus other,-8.27,FOUND,239,value,"het.heldout.diff_lo | Trump versus other series (descriptive) | Held-out (Study 1b), taker-YES: Trump-mi"
+T8 Trump minus other,-1.74,FOUND,13,value,s1.h2.net_lo | Study 1 (registered) | Study 1 H2: net return of selling YES at
+T8 Trump minus other,-1.99,FOUND,257,value,"het.s1.diff | Trump versus other series (descriptive) | Study 1, taker-YES: Trump-minus-other di"
+T8 Trump minus other,-6.84,FOUND,258,value,"het.s1.diff_lo | Trump versus other series (descriptive) | Study 1, taker-YES: Trump-minus-other di"
+T8 Trump minus other,+2.85,FOUND,259,value,"het.s1.diff_hi | Trump versus other series (descriptive) | Study 1, taker-YES: Trump-minus-other di"
+T8 single series,+4.48,NOT FOUND,,,
+T8 single series,+0.49,NOT FOUND,,,
+T8 single series,+8.47,NOT FOUND,,,
+T8 single series,-6.53,NOT FOUND,,,
+T8 single series,-4.70,NOT FOUND,,,
+T8 single series,0.35,NOT FOUND,,,
+T9 Trump by period,-3.96,FOUND,260,value,period.before | Trump series by period (descriptive) | Trump series: before the window
+T9 Trump by period,-10.04,FOUND,261,value,period.before_lo | Trump series by period (descriptive) | Trump series: before the window (95% CI 
+T9 Trump by period,+2.11,FOUND,262,value,period.before_hi | Trump series by period (descriptive) | Trump series: before the window (95% CI 
+T9 Trump by period,-3.92,FOUND,263,value,period.inside | Trump series by period (descriptive) | Trump series: inside the window (Dec 202
+T9 Trump by period,-9.29,FOUND,264,value,period.inside_lo | Trump series by period (descriptive) | Trump series: inside the window (Dec 202
+T9 Trump by period,+1.45,FOUND,265,value,period.inside_hi | Trump series by period (descriptive) | Trump series: inside the window (Dec 202
+T9 Trump by period,-7.42,FOUND,266,value,period.after | Trump series by period (descriptive) | Trump series: after the window
+T9 Trump by period,-10.95,FOUND,267,value,period.after_lo | Trump series by period (descriptive) | Trump series: after the window (95% CI l
+T9 Trump by period,-3.89,FOUND,268,value,period.after_hi | Trump series by period (descriptive) | Trump series: after the window (95% CI h
+T9 Trump by period,-6.66,FOUND,269,value,"period.excl | Trump series by period (descriptive) | Trump series, excluding the window"
+T9 Trump by period,-9.74,FOUND,270,value,"period.excl_lo | Trump series by period (descriptive) | Trump series, excluding the window (95% "
+T9 Trump by period,-3.59,FOUND,271,value,"period.excl_hi | Trump series by period (descriptive) | Trump series, excluding the window (95% "
+T9 other series by period,-0.28,NOT FOUND,,,
+T9 other series by period,-2.15,NOT FOUND,,,
+T9 other series by period,+1.58,NOT FOUND,,,
+T9 other series by period,-3.22,NOT FOUND,,,
+T9 other series by period,-3.41,NOT FOUND,,,
+T9 other series by period,-2.57,FOUND,272,value,"period.all_excl | Trump series by period (descriptive) | ALL series, excluding the window"
+T9 other series by period,-4.27,FOUND,273,value,"period.all_excl_lo | Trump series by period (descriptive) | ALL series, excluding the window (95% CI"
+T9 other series by period,-0.86,FOUND,274,value,"period.all_excl_hi | Trump series by period (descriptive) | ALL series, excluding the window (95% CI"
+T9 Trump by quarter,-2.69,NOT FOUND,,,
+T9 Trump by quarter,-4.21,NOT FOUND,,,
+T9 Trump by quarter,-7.79,NOT FOUND,,,
+T9 Trump by quarter,-11.88,NOT FOUND,,,
+T9 Trump by quarter,-3.70,NOT FOUND,,,
+S7 order-flow measures,-2.82,FOUND,180,value,"size.s1.all | Order-size effect by side, Study 1 (expl | Study 1 order-size coefficient: all cont"
+S7 order-flow measures,-4.81,FOUND,181,value,"size.s1.all_lo | Order-size effect by side, Study 1 (expl | Study 1 order-size coefficient: all cont"
+S7 order-flow measures,-0.82,FOUND,182,value,"size.s1.all_hi | Order-size effect by side, Study 1 (expl | Study 1 order-size coefficient: all cont"
+S7 order-flow measures,-2.12,FOUND,183,value,"size.s1.yes | Order-size effect by side, Study 1 (expl | Study 1 order-size coefficient: last ord"
+S7 order-flow measures,-4.56,FOUND,184,value,"size.s1.yes_lo | Order-size effect by side, Study 1 (expl | Study 1 order-size coefficient: last ord"
+S7 order-flow measures,+0.31,FOUND,185,value,"size.s1.yes_hi | Order-size effect by side, Study 1 (expl | Study 1 order-size coefficient: last ord"
+S7 order-flow measures,-3.80,FOUND,186,value,"size.s1.no | Order-size effect by side, Study 1 (expl | Study 1 order-size coefficient: last ord"
+S7 inference checks,+1.16,NOT FOUND,,,
+S7 inference checks,+3.10,NOT FOUND,,,
+S7 inference checks,0.108,NOT FOUND,,,
+S7 inference checks,0.621,NOT FOUND,,,
+S7 inference checks,2.6,NOT FOUND,,,

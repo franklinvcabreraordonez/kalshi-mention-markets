@@ -1,0 +1,7 @@
+outcome,tercile of mean earlier order size,median mean order size (contracts),n,events,mean (cents),95% CI
+"A: premium, Study 1",smallest orders,12.6,689,135,10.58,"[+6.74, +14.41]"
+"A: premium, Study 1",middle,30.5,689,140,4.61,"[+0.84, +8.38]"
+"A: premium, Study 1",largest orders,65.9,689,137,3.52,"[-0.69, +7.74]"
+"B: net return, pooled H2+P1B",smallest orders,14.5,816,364,4.64,"[+1.35, +7.93]"
+"B: net return, pooled H2+P1B",middle,37.5,816,349,-2.48,"[-5.96, +1.00]"
+"B: net return, pooled H2+P1B",largest orders,74.5,815,327,-3.37,"[-6.61, -0.13]"

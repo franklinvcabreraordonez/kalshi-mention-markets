@@ -1,0 +1,43 @@
+===== CELL 116a OUTPUT =====
+Fetching 1171 events from https://api.elections.kalshi.com/trade-api/v2 ...
+  200 of 1171 events (43 s); markets so far 473
+  400 of 1171 events (85 s); markets so far 504
+  600 of 1171 events (127 s); markets so far 504
+  800 of 1171 events (169 s); markets so far 629
+  1000 of 1171 events (212 s); markets so far 2495
+
+Events with data: 1171 of 1171; failed or not found: 0; market rows: 3022
+Share of market rows with each field: {'open_time': 1.0, 'close_time': 1.0, 'expected_expiration_time': 1.0, 'latest_expiration_time': 1.0}
+
+Per series: events; expected expiration minus realized last close in hours (median; 10th and 90th percentile; share within 1 hour); close_time minus realized last close (median hours)
+  KXBERNIEMENTION        16 events | expected: median  +315.2, p10  +309.5, p90  +330.5, within 1h 0% | close_time: median     -1.1
+  KXFOXNEWSMENTION        4 events | expected: median  +329.8, p10  +325.7, p90  +333.2, within 1h 0% | close_time: median     -0.0
+  KXHEARINGMENTION        2 events | expected: median  +332.2, p10  +331.3, p90  +333.2, within 1h 0% | close_time: median     -0.3
+  KXMAMDANIMENTION        2 events | expected: median  +403.7, p10  +347.1, p90  +460.3, within 1h 0% | close_time: median     -1.0
+  KXPOLITICSMENTION       6 events | expected: median  +331.5, p10  +320.6, p90  +334.1, within 1h 0% | close_time: median     -0.2
+  KXSECPRESSMENTION       1 events | expected: median  +335.6, p10  +335.6, p90  +335.6, within 1h 0% | close_time: median     -0.2
+  KXTRUMPMENTION         39 events | expected: median  +315.2, p10  +309.3, p90  +331.8, within 1h 0% | close_time: median     -0.4
+  KXTRUMPMENTIONB        15 events | expected: median  +327.1, p10  +311.3, p90  +331.4, within 1h 0% | close_time: median     -0.3
+  KXVANCEMENTION         21 events | expected: median  +330.3, p10  +309.7, p90  +332.9, within 1h 0% | close_time: median     -0.1
+  status counts: {'finalized': 3022}
+
+===== CELL 117a OUTPUT =====
+Rebuilding earlier-order features from raw trades for 2015 taker-NO development contracts (in band) ...
+VALIDATION: rebuilt last price matches the stored price for 100.0% of 2015 contracts
+
+taker-NO contracts in band with an earlier order: 1881 (399 events); with an adjacent pair: 964 (51%); taker-YES: 4481, with a pair 51%
+
+PART A. Taker-NO contracts: size slope z (cents per SD) with and without the adjacent-trade spread (pair sample)
+  size only, all taker-NO, band FE                 n=1881, events=399: z -2.42 [-4.65, -0.19]
+  size only, all taker-NO, within event            n=1881, events=399: z -1.79 [-4.55, +0.96]
+  size only, pair sample, band FE                  n=964, events=273: z -2.84 [-7.81, +2.13]
+  size + spread, pair sample, band FE              n=964, events=273: z -2.40 [-7.37, +2.58]; adj_z +1.74 [-1.69, +5.16]
+  size only, pair sample, within event             n=964, events=273: z -3.79 [-10.26, +2.69]
+  size + spread, pair sample, within event         n=964, events=273: z -3.49 [-9.93, +2.95]; adj_z +1.49 [-2.61, +5.59]
+  attenuation of the taker-NO size slope by the spread (band FE): 16%   (taker-YES: 32%)
+
+PART B. Both sides in the pair sample: does the spread control change the by-side difference? (no = taker-NO indicator; zxno = size x no; adjxno = spread x no)
+  size by side, band FE                            n=3257, events=370: z -3.70 [-7.29, -0.11]; no -8.06 [-12.70, -3.42]; zxno +1.16 [-4.69, +7.00]
+  size by side + spread by side, band FE           n=3257, events=370: z -2.52 [-6.24, +1.20]; no -7.83 [-12.55, -3.11]; zxno +0.43 [-5.60, +6.47]; adj_z +3.02 [+1.05, +5.00]; adjxno -1.39 [-4.91, +2.13]
+  size by side, within event                       n=3257, events=370: z +1.97 [-1.51, +5.45]; zxno -6.11 [-10.43, -1.79]
+  size by side + spread by side, within event      n=3257, events=370: z +2.13 [-1.39, +5.65]; zxno -6.46 [-10.89, -2.03]; adj_z +0.93 [-1.65, +3.50]; adjxno -1.88 [-5.38, +1.63]

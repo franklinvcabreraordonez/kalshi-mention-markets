@@ -1,0 +1,32 @@
+===== CELL 125a OUTPUT =====
+PART 1. development_prices.csv: 16691 contracts; priced 12521
+  priced, price in [0.10, 0.90] (closed):         6834    (Table 1 reports 6,830)
+  priced, price in [0.10, 0.90) (half-open):      6759    (Table 3's five central bands sum to 6,759)
+  priced at exactly 0.90: 75; at exactly 0.10: 77; closed minus half-open: 75 (6,830 minus 6,759 = 71)
+  in band, last order no: 2015
+  in band, last order yes: 4819
+
+PART 2. Held-out taker-YES contracts: 4481 in 470 events; 13 series (Table 11 reports 11 of them)
+                   contracts  events
+series                              
+KXTRUMPMENTION          1236      85
+KXTRUMPMENTIONB          586      45
+KXWCMENTION              540      40
+KXSECPRESSMENTION        436      37
+KXMAMDANIMENTION         358      57
+KXVANCEMENTION           343      28
+KXPOLITICSMENTION        270      46
+KXMLBMENTION             199      51
+KXMENTION                185      29
+KXHEARINGMENTION         159      29
+KXBERNIEMENTION           71       9
+KXNFLMENTION              51       4
+KXFOXNEWSMENTION          47      10
+
+Series with fewer than 20 events or 100 contracts: 3; their contracts 169 and events 23
+
+===== CELL 125b OUTPUT =====
+unrounded prices: closed band [0.10, 0.90]: 6830 (Table 1: 6,830); half-open [0.10, 0.90): 6759 (Table 3: 6,759)
+exactly 0.90: 71; exactly 0.10: 75; closed minus half-open: 71
+above 0.90 but rounding to 0.9000: 2; below 0.10 but rounding to 0.1000: 2
+priced 12521; in band by side (unrounded, closed): no 2015, yes 4815

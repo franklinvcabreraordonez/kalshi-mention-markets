@@ -1,0 +1,195 @@
+{
+ "plan_doi": "10.5281/zenodo.24396719",
+ "code_deposited": true,
+ "dev_prices_sha256": "05dc4744c641f40e17b7e7aaa2c2d6bfac12cbaf4256fa27bfa4933e5a06b563",
+ "registered_hashes_verified": true,
+ "seed": 20261205,
+ "run_at_utc": "2026-11-20 13:34:16.579087+00:00",
+ "python": "3.13.9",
+ "pandas": "2.2.3",
+ "numpy": "2.3.5",
+ "counts": {
+  "development_contracts": 16691,
+  "priced": 12521,
+  "in_band": 6830,
+  "bid_side_in_band": 2015,
+  "without_result": 0,
+  "analyzed": 2015,
+  "events": 424,
+  "series": 13
+ },
+ "P1B": {
+  "n": 2015,
+  "clusters": 424,
+  "mean": -0.00566346304882567,
+  "se": 0.0118534579199074,
+  "t": -0.4777899484769009,
+  "ci_lo": -0.028962477682635813,
+  "ci_hi": 0.017635551584984473,
+  "p_one_sided": 0.6761
+ },
+ "gross_mean": 0.007896783646036073,
+ "fee_mean": 0.013560246694861743,
+ "breakdowns": [
+  {
+   "group": "series: KXBERNIEMENTION",
+   "contracts": 38,
+   "events": 10,
+   "mean_cents": 0.7752014728,
+   "ci_lo": -10.8760393872,
+   "ci_hi": 12.4264423328,
+   "p_one_sided": null,
+   "note": "fewer than 20 events: no p-value"
+  },
+  {
+   "group": "series: KXHEARINGMENTION",
+   "contracts": 106,
+   "events": 29,
+   "mean_cents": -0.4901055423,
+   "ci_lo": -11.2037667066,
+   "ci_hi": 10.2235556221,
+   "p_one_sided": 0.525,
+   "note": ""
+  },
+  {
+   "group": "series: KXMAMDANIMENTION",
+   "contracts": 136,
+   "events": 48,
+   "mean_cents": 1.9835276337,
+   "ci_lo": -5.6396614572,
+   "ci_hi": 9.6067167246,
+   "p_one_sided": 0.3082,
+   "note": ""
+  },
+  {
+   "group": "series: KXMENTION",
+   "contracts": 84,
+   "events": 23,
+   "mean_cents": -0.6669286676,
+   "ci_lo": -11.7513117327,
+   "ci_hi": 10.4174543976,
+   "p_one_sided": 0.5514,
+   "note": ""
+  },
+  {
+   "group": "series: KXMLBMENTION",
+   "contracts": 139,
+   "events": 40,
+   "mean_cents": -3.9230303415,
+   "ci_lo": -11.5226425568,
+   "ci_hi": 3.6765818737,
+   "p_one_sided": 0.8436,
+   "note": ""
+  },
+  {
+   "group": "series: KXPOLITICSMENTION",
+   "contracts": 107,
+   "events": 36,
+   "mean_cents": -4.4385125035,
+   "ci_lo": -11.7641346107,
+   "ci_hi": 2.8871096037,
+   "p_one_sided": 0.8915,
+   "note": ""
+  },
+  {
+   "group": "series: KXSECPRESSMENTION",
+   "contracts": 206,
+   "events": 35,
+   "mean_cents": 8.8708827335,
+   "ci_lo": 2.7510416177,
+   "ci_hi": 14.9907238492,
+   "p_one_sided": 0.0021,
+   "note": ""
+  },
+  {
+   "group": "series: KXTRUMPMENTION",
+   "contracts": 555,
+   "events": 80,
+   "mean_cents": -2.5195534147,
+   "ci_lo": -7.5527503301,
+   "ci_hi": 2.5136435007,
+   "p_one_sided": 0.8359,
+   "note": ""
+  },
+  {
+   "group": "series: KXTRUMPMENTIONB",
+   "contracts": 262,
+   "events": 45,
+   "mean_cents": -6.6822349208,
+   "ci_lo": -14.7285944709,
+   "ci_hi": 1.3641246294,
+   "p_one_sided": 0.9517,
+   "note": ""
+  },
+  {
+   "group": "series: KXVANCEMENTION",
+   "contracts": 103,
+   "events": 27,
+   "mean_cents": 2.4078034823,
+   "ci_lo": -8.9373511897,
+   "ci_hi": 13.7529581544,
+   "p_one_sided": 0.3302,
+   "note": ""
+  },
+  {
+   "group": "series: KXWCMENTION",
+   "contracts": 227,
+   "events": 39,
+   "mean_cents": 1.8223737371,
+   "ci_lo": -4.5035363886,
+   "ci_hi": 8.1482838628,
+   "p_one_sided": 0.2879,
+   "note": ""
+  },
+  {
+   "group": "horizon 1 h",
+   "contracts": 67,
+   "events": 18,
+   "mean_cents": 4.1931155457,
+   "ci_lo": -3.9880249385,
+   "ci_hi": 12.3742560298,
+   "p_one_sided": null,
+   "note": "fewer than 20 events: no p-value"
+  },
+  {
+   "group": "horizon 3 h",
+   "contracts": 985,
+   "events": 214,
+   "mean_cents": -1.4330268774,
+   "ci_lo": -4.8323156253,
+   "ci_hi": 1.9662618705,
+   "p_one_sided": 0.7965,
+   "note": ""
+  },
+  {
+   "group": "horizon 6 h",
+   "contracts": 963,
+   "events": 192,
+   "mean_cents": -0.0110021513,
+   "ci_lo": -3.4078113925,
+   "ci_hi": 3.38580709,
+   "p_one_sided": 0.5016,
+   "note": ""
+  },
+  {
+   "group": "with an incentive program at the test time",
+   "contracts": 131,
+   "events": 22,
+   "mean_cents": 1.7040653892,
+   "ci_lo": -8.3108979887,
+   "ci_hi": 11.719028767,
+   "p_one_sided": 0.3617,
+   "note": ""
+  },
+  {
+   "group": "without a program",
+   "contracts": 1884,
+   "events": 404,
+   "mean_cents": -0.7242146339,
+   "ci_lo": -3.1306165492,
+   "ci_hi": 1.6821872813,
+   "p_one_sided": 0.7254,
+   "note": ""
+  }
+ ]
+}

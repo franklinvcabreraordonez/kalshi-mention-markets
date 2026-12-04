@@ -1,0 +1,43 @@
+===== CELL 121b OUTPUT (sports events, public scheduled start times; ticker date matched first) =====
+Looking up scheduled start times for 291 sports events ...
+
+Match status by series and split:
+match                      ambiguous  matched  no_game  no_teams  unparsed
+series       split                                                        
+KXMLBMENTION confirmation          1       51        0         0         1
+             development           3      126        0         0         0
+KXNFLMENTION development           0        3        0         2         2
+KXWCMENTION  confirmation          0       15        0         0         1
+             development           0       76       10         0         0
+
+Matched to exactly one game (ticker date or a neighbouring date): 271 of 291 events; doubleheaders and other multi-game matches are marked ambiguous and left out
+  KXMLBMENTION   177 events | realized last close minus scheduled start (hours): median +15.8, p10 +5.3, p90 +24.6 | scheduled start minus first market open: median +70.0h, share at least 1h before start 100%
+  KXNFLMENTION     3 events | realized last close minus scheduled start (hours): median +13.6, p10 +6.8, p90 +14.6 | scheduled start minus first market open: median +70.2h, share at least 1h before start 100%
+  KXWCMENTION     91 events | realized last close minus scheduled start (hours): median +9.4, p10 +2.7, p90 +17.8 | scheduled start minus first market open: median +68.8h, share at least 1h before start 100%
+
+===== CELL 122a OUTPUT =====
+Sports development contracts with a matched start time and an outcome: 4387 in 205 events ({'KXMLBMENTION': 126, 'KXNFLMENTION': 3, 'KXWCMENTION': 76})
+
+  S - 3 h: taker-YES 738 contracts in 63 events; taker-NO 299 in 61 events
+    premium (taker-YES), cents:                  +2.05 [-1.09, +5.19]
+    net return of selling YES (taker-NO), cents:  -2.34 [-7.72, +3.04]
+    order-size slope per SD, band FE:             +2.67 [-0.12, +5.47] (n=688, events=62)
+    order-size slope per SD, within event:        +3.36 [-0.16, +6.87] (n=688, events=62)
+
+  S - 1 h: taker-YES 749 contracts in 65 events; taker-NO 352 in 64 events
+    premium (taker-YES), cents:                  +0.96 [-2.11, +4.03]
+    net return of selling YES (taker-NO), cents:  -2.20 [-7.11, +2.71]
+    order-size slope per SD, band FE:             +3.35 [+0.65, +6.04] (n=702, events=65)
+    order-size slope per SD, within event:        +2.29 [-1.64, +6.22] (n=702, events=65)
+
+  S + 1 h: taker-YES 750 contracts in 73 events; taker-NO 343 in 72 events
+    premium (taker-YES), cents:                  +2.74 [-0.08, +5.55]
+    net return of selling YES (taker-NO), cents:  +0.09 [-4.84, +5.02]
+    order-size slope per SD, band FE:             +2.99 [+0.02, +5.96] (n=684, events=70)
+    order-size slope per SD, within event:        +1.06 [-2.31, +4.44] (n=684, events=70)
+
+  registered T: taker-YES 780 contracts in 100 events; taker-NO 366 in 80 events
+    premium (taker-YES), cents:                  +2.87 [-0.11, +5.85]
+    net return of selling YES (taker-NO), cents:  -0.06 [-4.97, +4.85]
+    order-size slope per SD, band FE:             +1.94 [-0.64, +4.53] (n=736, events=91)
+    order-size slope per SD, within event:        +2.22 [-1.67, +6.11] (n=736, events=91)

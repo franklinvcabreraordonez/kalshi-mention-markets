@@ -1,0 +1,11 @@
+CORRECTION NOTICE, 21 November 2026
+
+Correction to the Study 1b plan (DOI 10.5281/zenodo.24410354).
+
+The plan states that no analysis relating development outcomes to order size or order flow was run before it was filed. That statement was incorrect.
+
+Before the plan was filed, two exploratory cells had related the net return of selling YES in the Study 2B sample (development contracts whose last order was a taker-NO; 1,881 contracts in 399 events) to order-flow features, including the mean size of earlier orders. They found a negative relation: -2.47 cents per standard deviation of ln mean earlier order size (95% CI -4.66 to -0.27), and -2.80 (-4.69 to -0.90) in the pooled Study 1 and Study 2B taker-NO samples.
+
+The Study 1b sample consists of development contracts whose last order was a taker-YES. Their outcomes had not been analyzed when the plan was filed, but 96 percent of them lie in events that also contain Study 2B contracts.
+
+The hypotheses, constants, seeds, decision rules and results of Study 1b are unchanged.

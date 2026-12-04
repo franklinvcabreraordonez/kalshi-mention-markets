@@ -1,0 +1,5 @@
+specification,events,coef (cents per SD),SE (robust),95% CI
+no controls (as in Cell 61c),155,3.14,1.88,"[-0.57, +6.86]"
++ series fixed effects,155,2.55,2.04,"[-1.48, +6.57]"
+"+ series FE + controls (baseline b, ln words, share taker-YES, horizon)",155,3.06,2.86,"[-2.60, +8.72]"
+"within-series slope, permutation test (one-sided, slope > 0)",155,2.55,,permutation p = 0.0760

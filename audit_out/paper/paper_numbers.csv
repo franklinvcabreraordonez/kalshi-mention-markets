@@ -1,0 +1,276 @@
+id,section,description,value,unit,source_file,source_sha256_12,status
+s1.counts.confirmation_contracts,Study 1 (registered),Study 1: confirmation contracts,7402,count,confirmatory_results.json,781200b2ee89,OK
+s1.counts.priced,Study 1 (registered),Study 1: contracts with a test price,5049,count,confirmatory_results.json,781200b2ee89,OK
+s1.counts.in_band,Study 1 (registered),Study 1: contracts priced inside 0.10-0.90,2795,count,confirmatory_results.json,781200b2ee89,OK
+s1.counts.analyzed,Study 1 (registered),Study 1: analyzed contracts,2205,count,confirmatory_results.json,781200b2ee89,OK
+s1.counts.series,Study 1 (registered),Study 1: series,11,count,confirmatory_results.json,781200b2ee89,OK
+s1.counts.events_used_in_h1,Study 1 (registered),Study 1: events used in H1,160,count,confirmatory_results.json,781200b2ee89,OK
+s1.h1.delta,Study 1 (registered),Study 1 H1: salience coefficient,0.45530259286019337,cents per SD,confirmatory_results.json,781200b2ee89,OK
+s1.h1.delta_lo,Study 1 (registered),Study 1 H1: salience coefficient (95% CI low),-1.4514254128320112,cents per SD,confirmatory_results.json,781200b2ee89,OK
+s1.h1.delta_hi,Study 1 (registered),Study 1 H1: salience coefficient (95% CI high),2.362030598552398,cents per SD,confirmatory_results.json,781200b2ee89,OK
+s1.h1.se,Study 1 (registered),Study 1 H1: standard error,0.965433752922184,cents per SD,confirmatory_results.json,781200b2ee89,OK
+s1.h1.p,Study 1 (registered),Study 1 H1: one-sided p,0.6817,p,confirmatory_results.json,781200b2ee89,OK
+s1.h1.t,Study 1 (registered),Study 1 H1: t,0.47160417944999244,t,confirmatory_results.json,781200b2ee89,OK
+s1.h2.net,Study 1 (registered),Study 1 H2: net return of selling YES at the bid,2.334860339604037,cents,confirmatory_results.json,781200b2ee89,OK
+s1.h2.net_lo,Study 1 (registered),Study 1 H2: net return of selling YES at the bid (95% CI low),-1.7350967528373822,cents,confirmatory_results.json,781200b2ee89,OK
+s1.h2.net_hi,Study 1 (registered),Study 1 H2: net return of selling YES at the bid (95% CI high),6.404817432045455,cents,confirmatory_results.json,781200b2ee89,OK
+s1.h2.n,Study 1 (registered),Study 1 H2: contracts,617,count,confirmatory_results.json,781200b2ee89,OK
+s1.h2.gross,Study 1 (registered),Study 1 H2: gross return,3.6580327194355244,cents,confirmatory_results.json,781200b2ee89,OK
+s1.h2.fee,Study 1 (registered),Study 1 H2: mean fee,1.3231723798314876,cents,confirmatory_results.json,781200b2ee89,OK
+s1.h2.p,Study 1 (registered),Study 1 H2: one-sided p,0.129,p,confirmatory_results.json,781200b2ee89,OK
+s2b.counts.development_contracts,Study 2B (registered),Study 2B: development contracts,16691,count,study2b_results.json,bbff2bd7ec3b,OK
+s2b.counts.priced,Study 2B (registered),Study 2B: contracts with a test price,12521,count,study2b_results.json,bbff2bd7ec3b,OK
+s2b.counts.in_band,Study 2B (registered),Study 2B: contracts priced inside 0.10-0.90,6830,count,study2b_results.json,bbff2bd7ec3b,OK
+s2b.counts.bid_side_in_band,Study 2B (registered),Study 2B: in-band contracts with a taker-NO last order,2015,count,study2b_results.json,bbff2bd7ec3b,OK
+s2b.counts.without_result,Study 2B (registered),Study 2B: contracts without a result,0,count,study2b_results.json,bbff2bd7ec3b,OK
+s2b.counts.analyzed,Study 2B (registered),Study 2B: analyzed contracts,2015,count,study2b_results.json,bbff2bd7ec3b,OK
+s2b.counts.events,Study 2B (registered),Study 2B: events,424,count,study2b_results.json,bbff2bd7ec3b,OK
+s2b.counts.series,Study 2B (registered),Study 2B: series,13,count,study2b_results.json,bbff2bd7ec3b,OK
+s2b.p1b.mean,Study 2B (registered),Study 2B P1B: net return of selling YES,-0.566346304882567,cents,study2b_results.json,bbff2bd7ec3b,OK
+s2b.p1b.mean_lo,Study 2B (registered),Study 2B P1B: net return of selling YES (95% CI low),-2.8962477682635814,cents,study2b_results.json,bbff2bd7ec3b,OK
+s2b.p1b.mean_hi,Study 2B (registered),Study 2B P1B: net return of selling YES (95% CI high),1.7635551584984472,cents,study2b_results.json,bbff2bd7ec3b,OK
+s2b.p1b.se,Study 2B (registered),Study 2B P1B: standard error,1.18534579199074,cents,study2b_results.json,bbff2bd7ec3b,OK
+s2b.p1b.p,Study 2B (registered),Study 2B P1B: one-sided p,0.6761,p,study2b_results.json,bbff2bd7ec3b,OK
+s2b.gross,Study 2B (registered),Study 2B: gross return,0.7896783646036073,cents,study2b_results.json,bbff2bd7ec3b,OK
+s2b.fee,Study 2B (registered),Study 2B: mean fee,1.3560246694861742,cents,study2b_results.json,bbff2bd7ec3b,OK
+s1b.counts.planned_heldout,Study 1b (registered held-out test),Study 1b: planned held-out contracts,4481,count,study1b_results.json,1bd059f4eb78,OK
+s1b.counts.without_result,Study 1b (registered held-out test),Study 1b: without a result,0,count,study1b_results.json,1bd059f4eb78,OK
+s1b.counts.analyzed,Study 1b (registered held-out test),Study 1b: analyzed contracts,4481,count,study1b_results.json,1bd059f4eb78,OK
+s1b.counts.events,Study 1b (registered held-out test),Study 1b: events,470,count,study1b_results.json,1bd059f4eb78,OK
+s1b.counts.series,Study 1b (registered held-out test),Study 1b: series,13,count,study1b_results.json,1bd059f4eb78,OK
+s1b.h1b.coef,Study 1b (registered held-out test),Study 1b H1b: coefficient on standardized ln(mean earlier order size),-2.4796700684558908,cents per SD,study1b_results.json,1bd059f4eb78,OK
+s1b.h1b.coef_lo,Study 1b (registered held-out test),Study 1b H1b: coefficient on standardized ln(mean earlier order size) (95% CI low),-4.029364024478487,cents per SD,study1b_results.json,1bd059f4eb78,OK
+s1b.h1b.coef_hi,Study 1b (registered held-out test),Study 1b H1b: coefficient on standardized ln(mean earlier order size) (95% CI high),-0.9299761124332946,cents per SD,study1b_results.json,1bd059f4eb78,OK
+s1b.h1b.se,Study 1b (registered held-out test),Study 1b H1b: standard error,0.7886342812598082,cents per SD,study1b_results.json,1bd059f4eb78,OK
+s1b.h1b.p,Study 1b (registered held-out test),Study 1b H1b: one-sided bootstrap p,0.0009,p,study1b_results.json,1bd059f4eb78,OK
+s1b.h1b.t,Study 1b (registered held-out test),Study 1b H1b: t,-3.1442585332389155,t,study1b_results.json,1bd059f4eb78,OK
+s1b.h1b.doubling,Study 1b (registered held-out test),Study 1b H1b: effect of doubling mean order size,-1.8018411957952483,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.h1b.supported,Study 1b (registered held-out test),Study 1b H1b supported (registered rule),True,flag,study1b_results.json,1bd059f4eb78,OK
+s1b.h2b.diff,Study 1b (registered held-out test),Study 1b H2b: smallest minus largest tercile premium,6.44988204117028,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.h2b.diff_lo,Study 1b (registered held-out test),Study 1b H2b: smallest minus largest tercile premium (95% CI low),2.5199282799207645,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.h2b.diff_hi,Study 1b (registered held-out test),Study 1b H2b: smallest minus largest tercile premium (95% CI high),10.379835802419796,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.h2b.se,Study 1b (registered held-out test),Study 1b H2b: standard error,1.9997223924099172,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.h2b.p,Study 1b (registered held-out test),Study 1b H2b: one-sided bootstrap p,0.0006,p,study1b_results.json,1bd059f4eb78,OK
+s1b.h2b.supported,Study 1b (registered held-out test),Study 1b H2b supported (registered rule),True,flag,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.smallest,Study 1b (registered held-out test),"Study 1b: mean premium, smallest tercile",11.348685830292245,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.smallest_lo,Study 1b (registered held-out test),"Study 1b: mean premium, smallest tercile (95% CI low)",8.130167427995207,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.smallest_hi,Study 1b (registered held-out test),"Study 1b: mean premium, smallest tercile (95% CI high)",14.567204232589283,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.smallest.n,Study 1b (registered held-out test),"Study 1b: contracts, smallest tercile",1072,count,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.smallest.events,Study 1b (registered held-out test),"Study 1b: events, smallest tercile",327,count,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.middle,Study 1b (registered held-out test),"Study 1b: mean premium, middle tercile",6.716671722324222,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.middle_lo,Study 1b (registered held-out test),"Study 1b: mean premium, middle tercile (95% CI low)",3.9394492190008936,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.middle_hi,Study 1b (registered held-out test),"Study 1b: mean premium, middle tercile (95% CI high)",9.49389422564755,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.middle.n,Study 1b (registered held-out test),"Study 1b: contracts, middle tercile",1521,count,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.middle.events,Study 1b (registered held-out test),"Study 1b: events, middle tercile",369,count,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.largest,Study 1b (registered held-out test),"Study 1b: mean premium, largest tercile",4.898803789121962,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.largest_lo,Study 1b (registered held-out test),"Study 1b: mean premium, largest tercile (95% CI low)",2.4208220502604223,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.largest_hi,Study 1b (registered held-out test),"Study 1b: mean premium, largest tercile (95% CI high)",7.3767855279835,cents,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.largest.n,Study 1b (registered held-out test),"Study 1b: contracts, largest tercile",1888,count,study1b_results.json,1bd059f4eb78,OK
+s1b.tercile.largest.events,Study 1b (registered held-out test),"Study 1b: events, largest tercile",367,count,study1b_results.json,1bd059f4eb78,OK
+s1b.plan_doi,Study 1b (registered held-out test),Study 1b plan DOI,10.5281/zenodo.24410354,text,study1b_results.json,1bd059f4eb78,OK
+s1b.run_at,Study 1b (registered held-out test),Study 1b run time (UTC),2026-11-21 03:16:05.739787+00:00,text,study1b_results.json,1bd059f4eb78,OK
+s1.run_at,Study 1 (registered),Study 1 run time (UTC),2026-11-19 19:34:27.815170+00:00,text,confirmatory_results.json,781200b2ee89,OK
+s2b.run_at,Study 2B (registered),Study 2B run time (UTC),2026-11-20 13:34:16.579087+00:00,text,study2b_results.json,bbff2bd7ec3b,OK
+pool.pooled.mean,Pooled net return and equivalence (exploratory),Pooled: net return,0.11,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.pooled.mean_lo,Pooled net return and equivalence (exploratory),Pooled: net return (95% CI low),-1.9,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.pooled.mean_hi,Pooled net return and equivalence (exploratory),Pooled: net return (95% CI high),2.13,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.pooled.n,Pooled net return and equivalence (exploratory),Pooled: contracts,2632.0,count,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.pooled.events,Pooled net return and equivalence (exploratory),Pooled: events,570.0,count,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.pooled.ci90_lo,Pooled net return and equivalence (exploratory),Pooled: 90% CI low,-1.58,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.pooled.ci90_hi,Pooled net return and equivalence (exploratory),Pooled: 90% CI high,1.81,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.pooled.eq1,Pooled net return and equivalence (exploratory),"Pooled: equivalence p, bound +-1 cents (post hoc)",0.194,p,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.pooled.eq2,Pooled net return and equivalence (exploratory),"Pooled: equivalence p, bound +-2 cents (post hoc)",0.033,p,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.pooled.eq3,Pooled net return and equivalence (exploratory),"Pooled: equivalence p, bound +-3 cents (post hoc)",0.003,p,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.h2.mean,Pooled net return and equivalence (exploratory),"H2 (Study 1, taker-NO): net return",2.33,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.h2.mean_lo,Pooled net return and equivalence (exploratory),"H2 (Study 1, taker-NO): net return (95% CI low)",-1.74,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.h2.mean_hi,Pooled net return and equivalence (exploratory),"H2 (Study 1, taker-NO): net return (95% CI high)",6.4,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.h2.n,Pooled net return and equivalence (exploratory),"H2 (Study 1, taker-NO): contracts",617.0,count,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.h2.events,Pooled net return and equivalence (exploratory),"H2 (Study 1, taker-NO): events",146.0,count,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.h2.ci90_lo,Pooled net return and equivalence (exploratory),"H2 (Study 1, taker-NO): 90% CI low",-1.07,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.h2.ci90_hi,Pooled net return and equivalence (exploratory),"H2 (Study 1, taker-NO): 90% CI high",5.74,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.h2.eq1,Pooled net return and equivalence (exploratory),"H2 (Study 1, taker-NO): equivalence p, bound +-1 cents (post hoc)",0.741,p,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.h2.eq2,Pooled net return and equivalence (exploratory),"H2 (Study 1, taker-NO): equivalence p, bound +-2 cents (post hoc)",0.564,p,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.h2.eq3,Pooled net return and equivalence (exploratory),"H2 (Study 1, taker-NO): equivalence p, bound +-3 cents (post hoc)",0.374,p,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.p1b.mean,Pooled net return and equivalence (exploratory),P1B (Study 2B): net return,-0.57,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.p1b.mean_lo,Pooled net return and equivalence (exploratory),P1B (Study 2B): net return (95% CI low),-2.9,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.p1b.mean_hi,Pooled net return and equivalence (exploratory),P1B (Study 2B): net return (95% CI high),1.76,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.p1b.n,Pooled net return and equivalence (exploratory),P1B (Study 2B): contracts,2015.0,count,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.p1b.events,Pooled net return and equivalence (exploratory),P1B (Study 2B): events,424.0,count,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.p1b.ci90_lo,Pooled net return and equivalence (exploratory),P1B (Study 2B): 90% CI low,-2.52,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.p1b.ci90_hi,Pooled net return and equivalence (exploratory),P1B (Study 2B): 90% CI high,1.39,cents,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.p1b.eq1,Pooled net return and equivalence (exploratory),"P1B (Study 2B): equivalence p, bound +-1 cents (post hoc)",0.357,p,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.p1b.eq2,Pooled net return and equivalence (exploratory),"P1B (Study 2B): equivalence p, bound +-2 cents (post hoc)",0.114,p,pooled_and_equivalence.csv,44cdd089597f,OK
+pool.p1b.eq3,Pooled net return and equivalence (exploratory),"P1B (Study 2B): equivalence p, bound +-3 cents (post hoc)",0.02,p,pooled_and_equivalence.csv,44cdd089597f,OK
+h1.eq1,H1 equivalence (exploratory),"H1: equivalence p, bound +-1 cents per SD (post hoc)",0.287,p,h1_equivalence_bounds.csv,4a9ef8871268,OK
+h1.eq2,H1 equivalence (exploratory),"H1: equivalence p, bound +-2 cents per SD (post hoc)",0.056,p,h1_equivalence_bounds.csv,4a9ef8871268,OK
+h1.eq3,H1 equivalence (exploratory),"H1: equivalence p, bound +-3 cents per SD (post hoc)",0.005,p,h1_equivalence_bounds.csv,4a9ef8871268,OK
+logit.a,Shape of the premium (exploratory),"Log-odds shift a (Study 1, all analyzed)",-0.35,log-odds,logistic_recalibration.csv,049ff7c1161c,OK
+logit.a_se,Shape of the premium (exploratory),SE of a,0.074,log-odds,logistic_recalibration.csv,049ff7c1161c,OK
+logit.b,Shape of the premium (exploratory),Log-odds slope b,1.017,slope,logistic_recalibration.csv,049ff7c1161c,OK
+logit.b_se,Shape of the premium (exploratory),SE of b,0.053,slope,logistic_recalibration.csv,049ff7c1161c,OK
+logit.implied_30c,Shape of the premium (exploratory),Implied YES probability at price 30c,22.9,cents,logistic_recalibration.csv,049ff7c1161c,OK
+logit.implied_50c,Shape of the premium (exploratory),Implied YES probability at price 50c,41.3,cents,logistic_recalibration.csv,049ff7c1161c,OK
+logit.implied_70c,Shape of the premium (exploratory),Implied YES probability at price 70c,62.5,cents,logistic_recalibration.csv,049ff7c1161c,OK
+band.0.10-0.25,Shape of the premium (exploratory),Premium p - y in band 0.10-0.25 (Study 1),3.17,cents,price_band_split.csv,71b468dc660e,OK
+band.0.10-0.25_lo,Shape of the premium (exploratory),Premium p - y in band 0.10-0.25 (Study 1) (95% CI low),0.21,cents,price_band_split.csv,71b468dc660e,OK
+band.0.10-0.25_hi,Shape of the premium (exploratory),Premium p - y in band 0.10-0.25 (Study 1) (95% CI high),6.13,cents,price_band_split.csv,71b468dc660e,OK
+band.0.10-0.25.n,Shape of the premium (exploratory),Contracts in band 0.10-0.25,540.0,count,price_band_split.csv,71b468dc660e,OK
+band.0.25-0.40,Shape of the premium (exploratory),Premium p - y in band 0.25-0.40 (Study 1),7.8,cents,price_band_split.csv,71b468dc660e,OK
+band.0.25-0.40_lo,Shape of the premium (exploratory),Premium p - y in band 0.25-0.40 (Study 1) (95% CI low),3.58,cents,price_band_split.csv,71b468dc660e,OK
+band.0.25-0.40_hi,Shape of the premium (exploratory),Premium p - y in band 0.25-0.40 (Study 1) (95% CI high),12.02,cents,price_band_split.csv,71b468dc660e,OK
+band.0.25-0.40.n,Shape of the premium (exploratory),Contracts in band 0.25-0.40,436.0,count,price_band_split.csv,71b468dc660e,OK
+band.0.40-0.60,Shape of the premium (exploratory),Premium p - y in band 0.40-0.60 (Study 1),10.31,cents,price_band_split.csv,71b468dc660e,OK
+band.0.40-0.60_lo,Shape of the premium (exploratory),Premium p - y in band 0.40-0.60 (Study 1) (95% CI low),5.62,cents,price_band_split.csv,71b468dc660e,OK
+band.0.40-0.60_hi,Shape of the premium (exploratory),Premium p - y in band 0.40-0.60 (Study 1) (95% CI high),15.01,cents,price_band_split.csv,71b468dc660e,OK
+band.0.40-0.60.n,Shape of the premium (exploratory),Contracts in band 0.40-0.60,480.0,count,price_band_split.csv,71b468dc660e,OK
+band.0.60-0.75,Shape of the premium (exploratory),Premium p - y in band 0.60-0.75 (Study 1),8.05,cents,price_band_split.csv,71b468dc660e,OK
+band.0.60-0.75_lo,Shape of the premium (exploratory),Premium p - y in band 0.60-0.75 (Study 1) (95% CI low),2.31,cents,price_band_split.csv,71b468dc660e,OK
+band.0.60-0.75_hi,Shape of the premium (exploratory),Premium p - y in band 0.60-0.75 (Study 1) (95% CI high),13.79,cents,price_band_split.csv,71b468dc660e,OK
+band.0.60-0.75.n,Shape of the premium (exploratory),Contracts in band 0.60-0.75,387.0,count,price_band_split.csv,71b468dc660e,OK
+band.0.75-0.90,Shape of the premium (exploratory),Premium p - y in band 0.75-0.90 (Study 1),4.03,cents,price_band_split.csv,71b468dc660e,OK
+band.0.75-0.90_lo,Shape of the premium (exploratory),Premium p - y in band 0.75-0.90 (Study 1) (95% CI low),-1.18,cents,price_band_split.csv,71b468dc660e,OK
+band.0.75-0.90_hi,Shape of the premium (exploratory),Premium p - y in band 0.75-0.90 (Study 1) (95% CI high),9.24,cents,price_band_split.csv,71b468dc660e,OK
+band.0.75-0.90.n,Shape of the premium (exploratory),Contracts in band 0.75-0.90,362.0,count,price_band_split.csv,71b468dc660e,OK
+spread.share_yes,Spread and side of the last order (exploratory),share of last orders that were taker-YES,72.0,%,spread_side_decomposition.csv,c07091374a64,OK
+spread.gap_no,Spread and side of the last order (exploratory),premium when the last order was taker-NO,3.66,cents,spread_side_decomposition.csv,c07091374a64,OK
+spread.gap_yes,Spread and side of the last order (exploratory),premium when the last order was taker-YES,7.8,cents,spread_side_decomposition.csv,c07091374a64,OK
+spread.mid_premium,Spread and side of the last order (exploratory),implied midpoint premium,5.73,cents,spread_side_decomposition.csv,c07091374a64,OK
+spread.diff,Spread and side of the last order (exploratory),Spread-like difference (taker-YES minus taker-NO premium),4.14,cents,spread_side_decomposition.csv,c07091374a64,OK
+spread.diff_lo,Spread and side of the last order (exploratory),Spread-like difference (taker-YES minus taker-NO premium) (95% CI low),-0.07,cents,spread_side_decomposition.csv,c07091374a64,OK
+spread.diff_hi,Spread and side of the last order (exploratory),Spread-like difference (taker-YES minus taker-NO premium) (95% CI high),8.35,cents,spread_side_decomposition.csv,c07091374a64,OK
+weights.premium.contract,Weighting (exploratory),"Premium, contract weights (Study 1)",6.64,cents,weighting_robustness.csv,745ac9a5f29d,OK
+weights.premium.contract_lo,Weighting (exploratory),"Premium, contract weights (Study 1) (95% CI low)",3.9,cents,weighting_robustness.csv,745ac9a5f29d,OK
+weights.premium.contract_hi,Weighting (exploratory),"Premium, contract weights (Study 1) (95% CI high)",9.38,cents,weighting_robustness.csv,745ac9a5f29d,OK
+weights.premium.event,Weighting (exploratory),"Premium, event weights (Study 1)",6.8,cents,weighting_robustness.csv,745ac9a5f29d,OK
+weights.premium.event_lo,Weighting (exploratory),"Premium, event weights (Study 1) (95% CI low)",3.91,cents,weighting_robustness.csv,745ac9a5f29d,OK
+weights.premium.event_hi,Weighting (exploratory),"Premium, event weights (Study 1) (95% CI high)",9.68,cents,weighting_robustness.csv,745ac9a5f29d,OK
+weights.premium.series,Weighting (exploratory),"Premium, series weights (Study 1)",4.58,cents,weighting_robustness.csv,745ac9a5f29d,OK
+weights.premium.series_lo,Weighting (exploratory),"Premium, series weights (Study 1) (95% CI low)",-3.84,cents,weighting_robustness.csv,745ac9a5f29d,OK
+weights.premium.series_hi,Weighting (exploratory),"Premium, series weights (Study 1) (95% CI high)",13.0,cents,weighting_robustness.csv,745ac9a5f29d,OK
+fee.h2.one_contract,Fee rounding (exploratory),"H2 (Study 1, taker-NO): net return for one-contract orders",1.88,cents,fee_rounding_sensitivity.csv,671bf8c3e98a,OK
+fee.h2.one_contract_lo,Fee rounding (exploratory),"H2 (Study 1, taker-NO): net return for one-contract orders (95% CI low)",-2.19,cents,fee_rounding_sensitivity.csv,671bf8c3e98a,OK
+fee.h2.one_contract_hi,Fee rounding (exploratory),"H2 (Study 1, taker-NO): net return for one-contract orders (95% CI high)",5.94,cents,fee_rounding_sensitivity.csv,671bf8c3e98a,OK
+fee.p1b.one_contract,Fee rounding (exploratory),P1B (Study 2B): net return for one-contract orders,-1.0,cents,fee_rounding_sensitivity.csv,671bf8c3e98a,OK
+fee.p1b.one_contract_lo,Fee rounding (exploratory),P1B (Study 2B): net return for one-contract orders (95% CI low),-3.33,cents,fee_rounding_sensitivity.csv,671bf8c3e98a,OK
+fee.p1b.one_contract_hi,Fee rounding (exploratory),P1B (Study 2B): net return for one-contract orders (95% CI high),1.33,cents,fee_rounding_sensitivity.csv,671bf8c3e98a,OK
+winloss.price,Win rate of the sell-YES rule (exploratory),Pooled: mean price,52.1,cents,win_loss_decomposition.csv,f6683ea9a69f,OK
+winloss.no_rate,Win rate of the sell-YES rule (exploratory),Pooled: NO-resolution rate,49.4,%,win_loss_decomposition.csv,f6683ea9a69f,OK
+winloss.implied,Win rate of the sell-YES rule (exploratory),Pooled: NO rate implied by price,47.9,%,win_loss_decomposition.csv,f6683ea9a69f,OK
+winloss.excess,Win rate of the sell-YES rule (exploratory),Pooled: excess NO rate,1.46,pp,win_loss_decomposition.csv,f6683ea9a69f,OK
+sal.within.price,Does salience move price or outcome? (exploratory),Within-event salience coefficient on price p,-0.35,cents per SD,salience_validity.csv,70f99f5aca7b,OK
+sal.within.price_lo,Does salience move price or outcome? (exploratory),Within-event salience coefficient on price p (95% CI low),-1.12,cents per SD,salience_validity.csv,70f99f5aca7b,OK
+sal.within.price_hi,Does salience move price or outcome? (exploratory),Within-event salience coefficient on price p (95% CI high),0.42,cents per SD,salience_validity.csv,70f99f5aca7b,OK
+sal.within.outcome,Does salience move price or outcome? (exploratory),Within-event salience coefficient on outcome y,0.1,cents per SD,salience_validity.csv,70f99f5aca7b,OK
+sal.within.outcome_lo,Does salience move price or outcome? (exploratory),Within-event salience coefficient on outcome y (95% CI low),-1.97,cents per SD,salience_validity.csv,70f99f5aca7b,OK
+sal.within.outcome_hi,Does salience move price or outcome? (exploratory),Within-event salience coefficient on outcome y (95% CI high),2.16,cents per SD,salience_validity.csv,70f99f5aca7b,OK
+sal.within.diff,Does salience move price or outcome? (exploratory),Within-event salience coefficient on y - p (H1 quantity),0.44,cents per SD,salience_validity.csv,70f99f5aca7b,OK
+sal.within.diff_lo,Does salience move price or outcome? (exploratory),Within-event salience coefficient on y - p (H1 quantity) (95% CI low),-1.45,cents per SD,salience_validity.csv,70f99f5aca7b,OK
+sal.within.diff_hi,Does salience move price or outcome? (exploratory),Within-event salience coefficient on y - p (H1 quantity) (95% CI high),2.34,cents per SD,salience_validity.csv,70f99f5aca7b,OK
+evattn.unweighted,Event-level attention (exploratory),"Event-level salience coefficient, unweighted",3.14,cents per SD,event_level_attention.csv,46e048a6de4e,OK
+evattn.unweighted_lo,Event-level attention (exploratory),"Event-level salience coefficient, unweighted (95% CI low)",-0.57,cents per SD,event_level_attention.csv,46e048a6de4e,OK
+evattn.unweighted_hi,Event-level attention (exploratory),"Event-level salience coefficient, unweighted (95% CI high)",6.86,cents per SD,event_level_attention.csv,46e048a6de4e,OK
+evattn.weighted,Event-level attention (exploratory),"Event-level salience coefficient, weighted by contracts",2.06,cents per SD,event_level_attention.csv,46e048a6de4e,OK
+evattn.weighted_lo,Event-level attention (exploratory),"Event-level salience coefficient, weighted by contracts (95% CI low)",-1.52,cents per SD,event_level_attention.csv,46e048a6de4e,OK
+evattn.weighted_hi,Event-level attention (exploratory),"Event-level salience coefficient, weighted by contracts (95% CI high)",5.64,cents per SD,event_level_attention.csv,46e048a6de4e,OK
+evattn.series_fe,Event-level attention (exploratory),Event-level coefficient with series fixed effects,2.55,cents per SD,event_level_attention_controls.csv,6a8a37c799b0,OK
+evattn.series_fe_lo,Event-level attention (exploratory),Event-level coefficient with series fixed effects (95% CI low),-1.48,cents per SD,event_level_attention_controls.csv,6a8a37c799b0,OK
+evattn.series_fe_hi,Event-level attention (exploratory),Event-level coefficient with series fixed effects (95% CI high),6.57,cents per SD,event_level_attention_controls.csv,6a8a37c799b0,OK
+evattn.perm_p,Event-level attention (exploratory),Event-level coefficient: within-series permutation p (one-sided),0.076,p,event_level_attention_controls.csv,6a8a37c799b0,OK
+slope.pooled,Price slope of the sell-YES return (exploratory),Pooled change in net return per +0.10 in price,-1.2,cents,pooled_price_slope.csv,b33283963fe9,OK
+slope.pooled_lo,Price slope of the sell-YES return (exploratory),Pooled change in net return per +0.10 in price (95% CI low),-1.85,cents,pooled_price_slope.csv,b33283963fe9,OK
+slope.pooled_hi,Price slope of the sell-YES return (exploratory),Pooled change in net return per +0.10 in price (95% CI high),-0.55,cents,pooled_price_slope.csv,b33283963fe9,OK
+size.s1.all,"Order-size effect by side, Study 1 (exploratory)",Study 1 order-size coefficient: all contracts (side dummy as control),-2.82,cents per SD,size_effect_by_side.csv,53a2efc891e2,OK
+size.s1.all_lo,"Order-size effect by side, Study 1 (exploratory)",Study 1 order-size coefficient: all contracts (side dummy as control) (95% CI low),-4.81,cents per SD,size_effect_by_side.csv,53a2efc891e2,OK
+size.s1.all_hi,"Order-size effect by side, Study 1 (exploratory)",Study 1 order-size coefficient: all contracts (side dummy as control) (95% CI high),-0.82,cents per SD,size_effect_by_side.csv,53a2efc891e2,OK
+size.s1.yes,"Order-size effect by side, Study 1 (exploratory)",Study 1 order-size coefficient: last order taker-YES,-2.12,cents per SD,size_effect_by_side.csv,53a2efc891e2,OK
+size.s1.yes_lo,"Order-size effect by side, Study 1 (exploratory)",Study 1 order-size coefficient: last order taker-YES (95% CI low),-4.56,cents per SD,size_effect_by_side.csv,53a2efc891e2,OK
+size.s1.yes_hi,"Order-size effect by side, Study 1 (exploratory)",Study 1 order-size coefficient: last order taker-YES (95% CI high),0.31,cents per SD,size_effect_by_side.csv,53a2efc891e2,OK
+size.s1.no,"Order-size effect by side, Study 1 (exploratory)",Study 1 order-size coefficient: last order taker-NO,-3.8,cents per SD,size_effect_by_side.csv,53a2efc891e2,OK
+size.s1.no_lo,"Order-size effect by side, Study 1 (exploratory)",Study 1 order-size coefficient: last order taker-NO (95% CI low),-7.51,cents per SD,size_effect_by_side.csv,53a2efc891e2,OK
+size.s1.no_hi,"Order-size effect by side, Study 1 (exploratory)",Study 1 order-size coefficient: last order taker-NO (95% CI high),-0.09,cents per SD,size_effect_by_side.csv,53a2efc891e2,OK
+rob1b.registered,Study 1b descriptive robustness,"Study 1b coefficient: registered specification (z, price)",-2.48,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.registered_lo,Study 1b descriptive robustness,"Study 1b coefficient: registered specification (z, price) (95% CI low)",-4.03,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.registered_hi,Study 1b descriptive robustness,"Study 1b coefficient: registered specification (z, price) (95% CI high)",-0.93,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.series_fe,Study 1b descriptive robustness,Study 1b coefficient: + series fixed effects,-2.79,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.series_fe_lo,Study 1b descriptive robustness,Study 1b coefficient: + series fixed effects (95% CI low),-4.36,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.series_fe_hi,Study 1b descriptive robustness,Study 1b coefficient: + series fixed effects (95% CI high),-1.22,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.ln_orders,Study 1b descriptive robustness,Study 1b coefficient: + number of earlier orders (ln),-2.36,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.ln_orders_lo,Study 1b descriptive robustness,Study 1b coefficient: + number of earlier orders (ln) (95% CI low),-4.03,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.ln_orders_hi,Study 1b descriptive robustness,Study 1b coefficient: + number of earlier orders (ln) (95% CI high),-0.69,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.ln_volume,Study 1b descriptive robustness,Study 1b coefficient: + earlier volume (ln),-2.2,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.ln_volume_lo,Study 1b descriptive robustness,Study 1b coefficient: + earlier volume (ln) (95% CI low),-4.65,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.ln_volume_hi,Study 1b descriptive robustness,Study 1b coefficient: + earlier volume (ln) (95% CI high),0.26,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.within_event,Study 1b descriptive robustness,Study 1b coefficient: within-event (variables demeaned by event),-1.87,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.within_event_lo,Study 1b descriptive robustness,Study 1b coefficient: within-event (variables demeaned by event) (95% CI low),-3.54,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.within_event_hi,Study 1b descriptive robustness,Study 1b coefficient: within-event (variables demeaned by event) (95% CI high),-0.2,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.min3,Study 1b descriptive robustness,Study 1b coefficient: at least 3 earlier orders,-3.03,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.min3_lo,Study 1b descriptive robustness,Study 1b coefficient: at least 3 earlier orders (95% CI low),-5.09,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.min3_hi,Study 1b descriptive robustness,Study 1b coefficient: at least 3 earlier orders (95% CI high),-0.97,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.cv3,Study 1b descriptive robustness,"Study 1b coefficient: registered specification, jackknife (CV3) by event",-2.48,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.cv3_lo,Study 1b descriptive robustness,"Study 1b coefficient: registered specification, jackknife (CV3) by event (95% CI low)",-4.04,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.cv3_hi,Study 1b descriptive robustness,"Study 1b coefficient: registered specification, jackknife (CV3) by event (95% CI high)",-0.92,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.series_cr1,Study 1b descriptive robustness,"Study 1b coefficient: registered specification, clustered by SERIES (CR1)",-2.48,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.series_cr1_lo,Study 1b descriptive robustness,"Study 1b coefficient: registered specification, clustered by SERIES (CR1) (95% CI low)",-5.07,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.series_cr1_hi,Study 1b descriptive robustness,"Study 1b coefficient: registered specification, clustered by SERIES (CR1) (95% CI high)",0.11,cents per SD,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.series_exact_p,Study 1b descriptive robustness,Series-level wild bootstrap: exact one-sided p,0.0647,p,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.series_webb_p,Study 1b descriptive robustness,Series-level wild bootstrap: Webb one-sided p,0.0598,p,study1b_descriptive_robustness.csv,098b461b7d4c,OK
+rob1b.loso_min,Study 1b descriptive robustness,Leave-one-series-out: smallest coefficient,-2.94,cents per SD,study1b_leave_one_series_out.csv,e48efd3379b1,OK
+rob1b.loso_max,Study 1b descriptive robustness,Leave-one-series-out: largest coefficient,-1.33,cents per SD,study1b_leave_one_series_out.csv,e48efd3379b1,OK
+rob1b.loso_no_trump,Study 1b descriptive robustness,Leave out KXTRUMPMENTION,-1.33,cents per SD,study1b_leave_one_series_out.csv,e48efd3379b1,OK
+rob1b.loso_no_trump_lo,Study 1b descriptive robustness,Leave out KXTRUMPMENTION (95% CI low),-2.93,cents per SD,study1b_leave_one_series_out.csv,e48efd3379b1,OK
+rob1b.loso_no_trump_hi,Study 1b descriptive robustness,Leave out KXTRUMPMENTION (95% CI high),0.26,cents per SD,study1b_leave_one_series_out.csv,e48efd3379b1,OK
+rob1b.neg_series,Study 1b descriptive robustness,Series (at least 10 events) with a negative coefficient,9,count,study1b_by_series.csv,6a6850347906,OK
+rob1b.est_series,Study 1b descriptive robustness,Series with at least 10 events,11,count,study1b_by_series.csv,6a6850347906,OK
+het.heldout.trump,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Trump",-5.59,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.trump_lo,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Trump (95% CI low)",-8.39,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.trump_hi,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Trump (95% CI high)",-2.8,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.trump.n,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Trump, contracts",1822.0,count,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.trump.events,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Trump, events",130.0,count,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.other,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Other political and media",-1.38,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.other_lo,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Other political and media (95% CI low)",-3.49,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.other_hi,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Other political and media (95% CI high)",0.74,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.sports,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Sports",2.01,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.sports_lo,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Sports (95% CI low)",-0.55,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.sports_hi,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Sports (95% CI high)",4.58,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.nontrump,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: ALL EXCEPT the two Trump series",-0.57,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.nontrump_lo,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: ALL EXCEPT the two Trump series (95% CI low)",-2.28,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.nontrump_hi,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: ALL EXCEPT the two Trump series (95% CI high)",1.13,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.nontrump.n,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: ALL EXCEPT the two Trump series, contracts",2659.0,count,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.nontrump.events,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: ALL EXCEPT the two Trump series, events",340.0,count,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.diff,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Trump-minus-other difference in slope",-5.0,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.diff_lo,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Trump-minus-other difference in slope (95% CI low)",-8.27,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.heldout.diff_hi,Trump versus other series (descriptive),"Held-out (Study 1b), taker-YES: Trump-minus-other difference in slope (95% CI high)",-1.74,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.trump,Trump versus other series (descriptive),"Study 1, taker-YES: Trump",-3.58,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.trump_lo,Trump versus other series (descriptive),"Study 1, taker-YES: Trump (95% CI low)",-7.0,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.trump_hi,Trump versus other series (descriptive),"Study 1, taker-YES: Trump (95% CI high)",-0.16,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.trump.n,Trump versus other series (descriptive),"Study 1, taker-YES: Trump, contracts",819.0,count,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.trump.events,Trump versus other series (descriptive),"Study 1, taker-YES: Trump, events",67.0,count,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.other,Trump versus other series (descriptive),"Study 1, taker-YES: Other political and media",-1.51,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.other_lo,Trump versus other series (descriptive),"Study 1, taker-YES: Other political and media (95% CI low)",-5.22,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.other_hi,Trump versus other series (descriptive),"Study 1, taker-YES: Other political and media (95% CI high)",2.2,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.sports,Trump versus other series (descriptive),"Study 1, taker-YES: Sports",-2.43,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.sports_lo,Trump versus other series (descriptive),"Study 1, taker-YES: Sports (95% CI low)",-14.12,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.sports_hi,Trump versus other series (descriptive),"Study 1, taker-YES: Sports (95% CI high)",9.27,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.nontrump,Trump versus other series (descriptive),"Study 1, taker-YES: ALL EXCEPT the two Trump series",-1.21,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.nontrump_lo,Trump versus other series (descriptive),"Study 1, taker-YES: ALL EXCEPT the two Trump series (95% CI low)",-4.82,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.nontrump_hi,Trump versus other series (descriptive),"Study 1, taker-YES: ALL EXCEPT the two Trump series (95% CI high)",2.41,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.nontrump.n,Trump versus other series (descriptive),"Study 1, taker-YES: ALL EXCEPT the two Trump series, contracts",682.0,count,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.nontrump.events,Trump versus other series (descriptive),"Study 1, taker-YES: ALL EXCEPT the two Trump series, events",94.0,count,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.diff,Trump versus other series (descriptive),"Study 1, taker-YES: Trump-minus-other difference in slope",-1.99,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.diff_lo,Trump versus other series (descriptive),"Study 1, taker-YES: Trump-minus-other difference in slope (95% CI low)",-6.84,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+het.s1.diff_hi,Trump versus other series (descriptive),"Study 1, taker-YES: Trump-minus-other difference in slope (95% CI high)",2.85,cents per SD,study1b_trump_heterogeneity.csv,27c8a0daac10,OK
+period.before,Trump series by period (descriptive),Trump series: before the window,-3.96,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.before_lo,Trump series by period (descriptive),Trump series: before the window (95% CI low),-10.04,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.before_hi,Trump series by period (descriptive),Trump series: before the window (95% CI high),2.11,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.inside,Trump series by period (descriptive),Trump series: inside the window (Dec 2025-Feb 2026),-3.92,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.inside_lo,Trump series by period (descriptive),Trump series: inside the window (Dec 2025-Feb 2026) (95% CI low),-9.29,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.inside_hi,Trump series by period (descriptive),Trump series: inside the window (Dec 2025-Feb 2026) (95% CI high),1.45,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.after,Trump series by period (descriptive),Trump series: after the window,-7.42,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.after_lo,Trump series by period (descriptive),Trump series: after the window (95% CI low),-10.95,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.after_hi,Trump series by period (descriptive),Trump series: after the window (95% CI high),-3.89,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.excl,Trump series by period (descriptive),"Trump series, excluding the window",-6.66,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.excl_lo,Trump series by period (descriptive),"Trump series, excluding the window (95% CI low)",-9.74,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.excl_hi,Trump series by period (descriptive),"Trump series, excluding the window (95% CI high)",-3.59,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.all_excl,Trump series by period (descriptive),"ALL series, excluding the window",-2.57,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.all_excl_lo,Trump series by period (descriptive),"ALL series, excluding the window (95% CI low)",-4.27,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK
+period.all_excl_hi,Trump series by period (descriptive),"ALL series, excluding the window (95% CI high)",-0.86,cents per SD,study1b_trump_by_period.csv,3907c52be9e6,OK

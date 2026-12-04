@@ -1,0 +1,4 @@
+quantity,n,events,value at p=0.50 (cents),95% CI,change per +0.10 in price (cents),95% CI slope
+"Premium p - y, all analyzed (Study 1)",2205,172,6.69,"[+3.84, +9.55]",0.17,"[-0.59, +0.93]"
+"H2 net return, taker-NO (Study 1)",617,146,2.5,"[-1.50, +6.50]",-1.26,"[-2.60, +0.07]"
+P1B net return (Study 2B),2015,424,-0.29,"[-2.65, +2.07]",-1.17,"[-1.92, -0.42]"

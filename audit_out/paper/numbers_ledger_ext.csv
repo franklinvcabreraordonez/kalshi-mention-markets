@@ -1,0 +1,1062 @@
+number,found,count,context
+10.5281,True,33,"OSF; see Appendix A), the Study 2B plan (doi:10.5281/zenodo.24396719), the St"
+2205,True,8," does not predict the calibration gap in the 2,205 contracts that could be "
+0.46,True,10,uld be matched: the effect on the premium is -0.46 cents per standard devia
+2.36,True,7,"s -0.46 cents per standard deviation (95% CI -2.36 to +1.45), opposite to t"
+1.45,True,15,"ents per standard deviation (95% CI -2.36 to +1.45), opposite to the hypoth"
+6.6,True,7,"s. YES prices exceed realized frequencies by 6.6 cents (3.9 to 9.4), but "
+3.9,True,8,"es exceed realized frequencies by 6.6 cents (3.9 to 9.4), but selling YES"
+9.4,True,4,"ed realized frequencies by 6.6 cents (3.9 to 9.4), but selling YES at exe"
+0.11,True,13,lling YES at executed bid-side prices earned 0.11 cents net of fees (-1.90
+1.9,True,5,d-side prices earned 0.11 cents net of fees (-1.90 to +2.13) across two dis
+2.13,True,8,ices earned 0.11 cents net of fees (-1.90 to +2.13) across two disjoint sam
+2.48,True,12,"ze of earlier fills merged by timestamp), by 2.48 cents per standard devia"
+4.03,True,8,cents per standard deviation between events (-4.03 to -0.93). Within events
+0.93,True,8, standard deviation between events (-4.03 to -0.93). Within events the slop
+1.81,True,14," -0.93). Within events the slope is smaller (-1.81 in held-out contracts, -"
+2.12,True,10,"ope is smaller (-1.81 in held-out contracts, -2.12 pooling both taker sides"
+0.73,True,10,ear zero with at least three earlier orders (-0.73). The association is con
+0.07,True,16, series level in held-out contracts (p about 0.07). A signed-flow test doe
+202,True,11,"to mass-market products. Kagan and Baiocchi (2026b), at Kalshi Research, "
+3.5,True,9,""" has a specific meaning, set out in Section 3.5 and Appendix A: the plan"
+2.33,True,7,ing YES at the executed bid-side price earns 2.33 cents net of fees in the
+1.74,True,11,ents net of fees in the confirmation sample (-1.74 to +6.40) and -0.57 cent
+6.4,True,8,of fees in the confirmation sample (-1.74 to +6.40) and -0.57 cents in the 
+0.57,True,12,the confirmation sample (-1.74 to +6.40) and -0.57 cents in the disjoint sa
+2.9,True,8,.40) and -0.57 cents in the disjoint sample (-2.90 to +1.76). The pooled es
+1.76,True,7,-0.57 cents in the disjoint sample (-2.90 to +1.76). The pooled estimate is
+0.2,True,11," at risk, one contract per trade earns about 0.2 percent (approximate int"
+4.3,True,5,"ut 0.2 percent (approximate interval -3.9 to +4.3 percent), and an equal-c"
+5.5,True,8,".3 percent), and an equal-capital rule earns -5.5 percent per trade (-11.3"
+11.3,True,3,l-capital rule earns -5.5 percent per trade (-11.3 to +0.2). The data there
+3.2,True,11," group of fills merged by timestamp, Section 3.2) is present in 4,481 hel"
+4481,True,19,"ged by timestamp, Section 3.2) is present in 4,481 held-out contracts, in a"
+11.35,True,3,"an earlier order size (-4.03 to -0.93), from 11.35 cents in the smallest te"
+4.9,True,3, from 11.35 cents in the smallest tercile to 4.90 in the largest. Pooling 
+3.45,True,4," removing event-level variation gives -2.12 (-3.45 to -0.79), and -1.81 (-3"
+0.79,True,12," event-level variation gives -2.12 (-3.45 to -0.79), and -1.81 (-3.48 to -0"
+3.48,True,12,"ion gives -2.12 (-3.45 to -0.79), and -1.81 (-3.48 to -0.14) for the held-o"
+0.14,True,14," -2.12 (-3.45 to -0.79), and -1.81 (-3.48 to -0.14) for the held-out contra"
+2.91,True,5,"h at least three earlier orders it is -0.73 (-2.91 to +1.45), while the bet"
+2.93,True,6," to +1.45), while the between-event slope is -2.93 (-5.02 to -0.85) (Table "
+5.02,True,5,"45), while the between-event slope is -2.93 (-5.02 to -0.85) (Table A12). P"
+0.85,True,10,e the between-event slope is -2.93 (-5.02 to -0.85) (Table A12). Pooling bo
+3.75,True,4,"e with at least three earlier orders (-2.00, -3.75 to -0.26; Table A16). Fo"
+0.26,True,12," least three earlier orders (-2.00, -3.75 to -0.26; Table A16). Four featur"
+2.28,True,3,ries; outside them the coefficient is -0.57 (-2.28 to +1.13). It is borderl
+1.13,True,6,side them the coefficient is -0.57 (-2.28 to +1.13). It is borderline when 
+2.02,True,4,"e the unit of inference (random-effects mean -2.02, interval -4.27 to +0.24"
+4.27,True,6,"ference (random-effects mean -2.02, interval -4.27 to +0.24; sign-flip p = "
+0.24,True,6,"random-effects mean -2.02, interval -4.27 to +0.24; sign-flip p = 0.07, hel"
+7.1,True,2,"not steady across contract activity (Section 7.1), so the mechanism remai"
+2.1,True,1,2. Institutional Setting and Hypotheses  ### 2.1 Mention contracts and ma
+0.01,True,2,ned event and $0 otherwise. Prices run from $0.01 to $0.99 in one-cent ste
+0.99,True,5, and $0 otherwise. Prices run from $0.01 to $0.99 in one-cent steps and ca
+2.2,True,6,"ubach 2026a, 2026b; Qin and Yang 2026).  ### 2.2 Regulatory setting  Ment"
+9289,False,1,"ry attention since August 2026. CFTC Release 9289-26 (August 28, 2026) fin"
+65000,True,1,"of $107,539.02, a civil monetary penalty of $65,000 and a three-year trading"
+172000,False,1,"an; the release headline gives the total as $172,000, while the components sum"
+2.3,True,3,", and so predates all of these actions.  ### 2.3 Evidence and hypotheses "
+0.15,True,5," identifies a small group of skilled takers, 0.15 percent of accounts, who"
+0.53,True,2,"olitical markets (a calibration-slope gap of 0.53, 95% interval 0.29 to 0."
+0.29,True,1," calibration-slope gap of 0.53, 95% interval 0.29 to 0.75), which does not"
+0.75,True,4,"tion-slope gap of 0.53, 95% interval 0.29 to 0.75), which does not replica"
+3.1,True,9, rules.  ## 3. Data and Research Design  ### 3.1 Data and samples  Market
+845,True,3,ir markets: the development sample holds the 845 events opened before Jul
+16691,True,2,"s the 845 events opened before July 1, 2026 (16,691 contracts), and the conf"
+326,True,2,"acts), and the confirmation sample holds the 326 events opened on or afte"
+7402,True,2,"the 326 events opened on or after that date (7,402 contracts in 11 series)."
+5049,True,2," 16,691 (845 events) | | With a test price | 5,049 | 12,521 (772 events) | "
+12521,True,3,"(845 events) | | With a test price | 5,049 | 12,521 (772 events) | | Inside "
+772,True,2,"nts) | | With a test price | 5,049 | 12,521 (772 events) | | Inside the 0"
+0.1,True,14,"| 5,049 | 12,521 (772 events) | | Inside the 0.10-0.90 band | 2,795 | 6,83"
+0.9,True,17,"49 | 12,521 (772 events) | | Inside the 0.10-0.90 band | 2,795 | 6,830 (50"
+2795,True,2,"(772 events) | | Inside the 0.10-0.90 band | 2,795 | 6,830 (508 events) | |"
+6830,True,4,"nts) | | Inside the 0.10-0.90 band | 2,795 | 6,830 (508 events) | | Analyze"
+508,True,2,"| Inside the 0.10-0.90 band | 2,795 | 6,830 (508 events) | | Analyzed | 2"
+172,True,2,"5 | 6,830 (508 events) | | Analyzed | 2,205 (172 events) |  | | H1 sample"
+2193,True,9,"ents with at least two analyzed contracts) | 2,193 (160 events) |  | | Last"
+160,True,9,"th at least two analyzed contracts) | 2,193 (160 events) |  | | Last orde"
+617,True,6," (160 events) |  | | Last order a taker-NO | 617 (146 events; H2) | 2,015"
+146,True,5," events) |  | | Last order a taker-NO | 617 (146 events; H2) | 2,015 (424"
+424,True,5,"r a taker-NO | 617 (146 events; H2) | 2,015 (424 events; Study 2B) | | La"
+4815,True,1,"s; Study 2B) | | Last order a taker-YES |  | 4,815 | | With at least one ea"
+165,True,3,"| | With at least one earlier order | 2,067 (165 events; order-size const"
+6362,True,5,"| 2,067 (165 events; order-size constants) | 6,362 (488 events) | | … taker"
+488,True,5," (165 events; order-size constants) | 6,362 (488 events) | | … taker-YES "
+470,True,16," … taker-YES (Study 1b held-out) |  | 4,481 (470 events) | | … taker-NO ("
+1881,True,6,"| … taker-NO (with order-flow features) |  | 1,881 (399 events) |  *Notes: "
+399,True,5,"er-NO (with order-flow features) |  | 1,881 (399 events) |  *Notes: Analy"
+590,False,1,ntracts with a raw salience value. The other 590 in-band contracts lack o
+2353,True,1," 160 events. Contracts without a test price (2,353 in the confirmation samp"
+0.022,True,1," similar to analyzed ones: mean raw salience +0.022 against -0.013, and mean"
+0.013,True,3,"lyzed ones: mean raw salience +0.022 against -0.013, and mean baseline rate "
+0.452,True,1,"0.022 against -0.013, and mean baseline rate 0.452 against 0.441.*  The ana"
+0.441,True,1,"-0.013, and mean baseline rate 0.452 against 0.441.*  The analyzed sample i"
+2.5,True,8,ed for each reason. Analyzed shares run from 2.5 percent for KXMLBMENTION
+4.2,True,4,"hares run from 2.5 percent for KXMLBMENTION, 4.2 percent for KXBERNIEMENT"
+5.1,True,5,"MENTION, 4.2 percent for KXBERNIEMENTION and 5.1 percent for KXFOXNEWSMEN"
+61.4,True,2,TION and 5.1 percent for KXFOXNEWSMENTION to 61.4 percent for KXSECPRESSME
+1.1,True,3,"loss to missing salience is smaller, between 1.1 and 15.2 percent of a se"
+15.2,True,2,"missing salience is smaller, between 1.1 and 15.2 percent of a series' con"
+409001,True,1," rule. In the development sample none of the 409,001 batches in the five hour"
+4.04,True,3," rules gives identical results (slope -2.48, -4.04 to -0.93, in 4,477 contr"
+4477,True,1,"cal results (slope -2.48, -4.04 to -0.93, in 4,477 contracts; net return -0"
+2.79,True,2,"-0.93, in 4,477 contracts; net return -0.46, -2.79 to +1.88, in 2,011 contr"
+1.88,True,4," 4,477 contracts; net return -0.46, -2.79 to +1.88, in 2,011 contracts; the"
+100,True,11,"rwise. The premium, in cents, is  Premiumᵢ = 100 × (pᵢ - yᵢ)    (1)  A ta"
+0.45,True,4,"ge does, lowers net returns by at most about 0.45 cents (H2 +1.88, P1B -1."
+6.3,True,8,s close and not six hours before it (Section 6.3). The level of the premi
+307,True,1,al quotes are not usable here: in a check of 307 contracts in 15 developm
+3.3,True,4,d no candle had an in-band close price.  ### 3.3 Salience and order size 
+24093,True,1,"ly earlier events. The salience panel covers 24,093 contracts across both sa"
+17888,True,1,"covers 24,093 contracts across both samples: 17,888 contracts map to a singl"
+4822,True,1,"contracts map to a single Wikipedia article, 4,822 reach a disambiguation p"
+1383,True,1,"ticle, 4,822 reach a disambiguation page and 1,383 have no match, and 17,74"
+17744,True,1,"mbiguation page and 1,383 have no match, and 17,744 contracts (73.6 percent)"
+73.6,True,3,"d 1,383 have no match, and 17,744 contracts (73.6 percent) have a valid sa"
+86.3,False,1, mappings (95.0 percent; 95% Wilson interval 86.3 to 98.3; Cohen's kappa 0
+98.3,False,1,"s (95.0 percent; 95% Wilson interval 86.3 to 98.3; Cohen's kappa 0.88), an"
+0.88,True,14," Wilson interval 86.3 to 98.3; Cohen's kappa 0.88), and the second rater, "
+73.3,True,2,"eral. Of the 60 words, 44 are rated correct (73.3 percent; 95% interval 61"
+82.9,True,2," correct (73.3 percent; 95% interval 61.0 to 82.9), and 44 of the 50 words"
+76.2,True,2,s that reach a normal article (88.0 percent; 76.2 to 94.4). The other ten 
+94.4,True,2,"each a normal article (88.0 percent; 76.2 to 94.4). The other ten words, n"
+1.8,True,4,ian gap from that moment to the test time is 1.8 days in the confirmation
+3.344,True,1," contracts in 165 events), z\_i = (ln m\_i - 3.3440)/0.9539. The tercile cut"
+0.9539,True,1,"ts in 165 events), z\_i = (ln m\_i - 3.3440)/0.9539. The tercile cut-offs, 2"
+20.95,True,5,"m\_i - 3.3440)/0.9539. The tercile cut-offs, 20.95 and 42.46 contracts, com"
+42.46,True,5,"440)/0.9539. The tercile cut-offs, 20.95 and 42.46 contracts, come from the"
+6.1,True,7," measured in contracts, not dollars; Section 6.1 shows that dollar notion"
+3.4,True,6,ce controls leave the result unchanged.  ### 3.4 Tests and inference  Tab
+0.25,True,6," fixed effects, a price spline with knots at 0.25, 0.50 and 0.75, and the "
+0.5,True,11," effects, a price spline with knots at 0.25, 0.50 and 0.75, and the baseli"
+2.8,True,7,"llest detectable mean at about 3.4 cents, or 2.8 cents using Study 1's re"
+9999,True,4," bootstrap by event with Rademacher weights, 9,999 draws, the null imposed "
+0.64,True,3," are about twice the smaller one-sided tail: 0.64 for H1, 0.26 for H2, 0.6"
+0.65,True,7,"er one-sided tail: 0.64 for H1, 0.26 for H2, 0.65 for P1B, 0.0018 for H1b "
+0.0018,False,1,"ail: 0.64 for H1, 0.26 for H2, 0.65 for P1B, 0.0018 for H1b and 0.0012 for H"
+0.0012,False,1,".26 for H2, 0.65 for P1B, 0.0018 for H1b and 0.0012 for H2b.  The Study 1 pl"
+2.4,True,11, stated a minimum detectable effect of about 2.4 cents per standard devia
+4200,False,1,"per standard deviation of salience for about 4,200 analyzed contracts (one-"
+1.5,True,3,"dard deviation of 0.5 and a design effect of 1.5), rising to about 2.8 ce"
+5700,True,1,"test price, 2,795 were in band against about 5,700 projected, and 2,205 wer"
+0.97,True,8,ut 2.8 cents. The realized standard error of 0.97 cents is smaller than th
+0.05,True,3,"tracts in 146 events for H2 | One-sided, α = 0.05; restricted wild cluster"
+18.8,True,2,ts code were registered. Study 1b's run came 18.8 minutes after its plan a
+12.5,True,1,b's run came 18.8 minutes after its plan and 12.5 minutes after its code. 
+2.47,True,8,"r order size, and found a negative relation: -2.47 cents per standard devia"
+4.66,True,3,": -2.47 cents per standard deviation (95% CI -4.66 to -0.27), and -2.80 (-4"
+0.27,True,3,"ents per standard deviation (95% CI -4.66 to -0.27), and -2.80 (-4.69 to -0"
+4.69,True,8,"eviation (95% CI -4.66 to -0.27), and -2.80 (-4.69 to -0.90) in the pooled "
+5.3,True,6, not as a replication on fresh data. Section 5.3 combines both sides of t
+171,True,1,numerous: the saved result tables alone hold 171 rows of estimates (speci
+4.1,True,1,e tradability result in economic terms.  ### 4.1 The YES premium (explora
+10.3,True,1,"Figure 1): 3.2 cents in the 10-25 cent band, 10.3 cents in the 40-60 cent "
+0.35,True,6,"nt log-odds shift describes the shape (shift -0.350, SE 0.074; slope 1.017, "
+0.074,True,1," shift describes the shape (shift -0.350, SE 0.074; slope 1.017, SE 0.053),"
+1.017,True,1,"bes the shape (shift -0.350, SE 0.074; slope 1.017, SE 0.053), but the band"
+0.053,True,1,"ape (shift -0.350, SE 0.074; slope 1.017, SE 0.053), but the band intervals"
+1.02,True,2,"tted constant log-odds shift (a = -0.35, b = 1.02). Prices are executed pr"
+7.8,True,4,.*  Part of the premium is the spread. It is 7.80 cents when the last orde
+3.66,True,6,"ays the ask (72 percent of last orders), and 3.66 cents when it was a take"
+4.14,True,3," a taker-NO, which sells YES at the bid. The 4.14-cent difference (-0.07 t"
+8.35,True,1, the bid. The 4.14-cent difference (-0.07 to +8.35) mixes the spread with s
+6759,True,1,"cents up to but not including 90 cents, hold 6,759 contracts; the 71 contra"
+99.9,True,3,"rder, which matches the registered price for 99.9 percent of contracts, an"
+6825,True,2,"nd I attribute its five-contract difference (6,825) to that rebuild. Longsh"
+1.3,True,7,riced in relative terms: contracts priced at 1.3 cents resolve YES in 0.1
+7.2,True,4,"in 0.1 percent of cases, and those priced at 7.2 cents in 4.7 percent. Fa"
+4.7,True,8,"t of cases, and those priced at 7.2 cents in 4.7 percent. Favorites are s"
+98.7,True,2,re slightly underpriced: contracts priced at 98.7 cents resolve YES in 99.
+99.6,True,2,ontracts priced at 98.7 cents resolve YES in 99.6 percent of cases (premiu
+1.14,True,3, 99.6 percent of cases (premium -0.85 cents; -1.14 to -0.56). The classic f
+0.56,True,3,cent of cases (premium -0.85 cents; -1.14 to -0.56). The classic favorite-l
+4976,False,1," 40 percent of priced development contracts (4,976 of 12,520) lie within fi"
+12520,True,2,"nt of priced development contracts (4,976 of 12,520) lie within five cents o"
+95.4,True,1,acts priced below 10 cents the net return is -95.4 percent of capital inclu
+98.6,True,1," -95.4 percent of capital including the fee (-98.6 to -92.2; 2,682 contract"
+92.2,True,1,"rcent of capital including the fee (-98.6 to -92.2; 2,682 contracts), a lar"
+2682,True,1,"f capital including the fee (-98.6 to -92.2; 2,682 contracts), a larger los"
+2693,True,1," --- | --- | --- | --- | --- | --- | | 1-5 | 2,693 | 1.3 | 0.1% | +1.26 \[+"
+1.26,True,3,"- | --- | --- | | 1-5 | 2,693 | 1.3 | 0.1% | +1.26 \[+1.15, +1.37\] | -99.0"
+1.15,True,3,"| --- | | 1-5 | 2,693 | 1.3 | 0.1% | +1.26 \[+1.15, +1.37\] | -99.0 \[-101."
+1.37,True,2," | 1-5 | 2,693 | 1.3 | 0.1% | +1.26 \[+1.15, +1.37\] | -99.0 \[-101.0, -97."
+101,True,1,".3 | 0.1% | +1.26 \[+1.15, +1.37\] | -99.0 \[-101.0, -97.0\] (n = 2,354) | |"
+2354,True,1,"1.15, +1.37\] | -99.0 \[-101.0, -97.0\] (n = 2,354) | | 5-10 | 430 | 7.2 | "
+430,True,3,"9.0 \[-101.0, -97.0\] (n = 2,354) | | 5-10 | 430 | 7.2 | 4.7% | +2.56 \[+"
+2.56,True,4,"\] (n = 2,354) | | 5-10 | 430 | 7.2 | 4.7% | +2.56 \[+0.40, +4.71\] | -69.4"
+0.4,True,10,"2,354) | | 5-10 | 430 | 7.2 | 4.7% | +2.56 \[+0.40, +4.71\] | -69.4 \[-90.7"
+4.71,True,3,"| | 5-10 | 430 | 7.2 | 4.7% | +2.56 \[+0.40, +4.71\] | -69.4 \[-90.7, -48.0"
+69.4,True,1," 430 | 7.2 | 4.7% | +2.56 \[+0.40, +4.71\] | -69.4 \[-90.7, -48.0\] (n = 32"
+90.7,True,1,".2 | 4.7% | +2.56 \[+0.40, +4.71\] | -69.4 \[-90.7, -48.0\] (n = 328) | | 1"
+328,True,2,"+0.40, +4.71\] | -69.4 \[-90.7, -48.0\] (n = 328) | | 10-25 | 1,307 | 17."
+1307,True,1,"-69.4 \[-90.7, -48.0\] (n = 328) | | 10-25 | 1,307 | 17.4 | 11.5% | +5.89 \"
+17.4,True,1,"-90.7, -48.0\] (n = 328) | | 10-25 | 1,307 | 17.4 | 11.5% | +5.89 \[+3.88,"
+11.5,True,1,"-48.0\] (n = 328) | | 10-25 | 1,307 | 17.4 | 11.5% | +5.89 \[+3.88, +7.91\"
+5.89,True,1,"(n = 328) | | 10-25 | 1,307 | 17.4 | 11.5% | +5.89 \[+3.88, +7.91\] | -43.1"
+3.88,True,2,") | | 10-25 | 1,307 | 17.4 | 11.5% | +5.89 \[+3.88, +7.91\] | -43.1 \[-55.1"
+7.91,True,1,"0-25 | 1,307 | 17.4 | 11.5% | +5.89 \[+3.88, +7.91\] | -43.1 \[-55.1, -31.0"
+43.1,True,1,"07 | 17.4 | 11.5% | +5.89 \[+3.88, +7.91\] | -43.1 \[-55.1, -31.0\] (n = 97"
+55.1,True,1,"4 | 11.5% | +5.89 \[+3.88, +7.91\] | -43.1 \[-55.1, -31.0\] (n = 974) | | 2"
+974,True,1,"+3.88, +7.91\] | -43.1 \[-55.1, -31.0\] (n = 974) | | 25-40 | 1,423 | 32."
+1423,True,1,"-43.1 \[-55.1, -31.0\] (n = 974) | | 25-40 | 1,423 | 32.1 | 27.0% | +5.16 \"
+32.1,True,1,"-55.1, -31.0\] (n = 974) | | 25-40 | 1,423 | 32.1 | 27.0% | +5.16 \[+2.39,"
+5.16,True,3,"(n = 974) | | 25-40 | 1,423 | 32.1 | 27.0% | +5.16 \[+2.39, +7.94\] | -21.5"
+2.39,True,1,") | | 25-40 | 1,423 | 32.1 | 27.0% | +5.16 \[+2.39, +7.94\] | -21.5 \[-30.5"
+7.94,True,1,"5-40 | 1,423 | 32.1 | 27.0% | +5.16 \[+2.39, +7.94\] | -21.5 \[-30.5, -12.6"
+21.5,True,1,"23 | 32.1 | 27.0% | +5.16 \[+2.39, +7.94\] | -21.5 \[-30.5, -12.6\] (n = 1,"
+30.5,True,1,"1 | 27.0% | +5.16 \[+2.39, +7.94\] | -21.5 \[-30.5, -12.6\] (n = 1,066) | |"
+12.6,True,2,"0% | +5.16 \[+2.39, +7.94\] | -21.5 \[-30.5, -12.6\] (n = 1,066) | | 40-60 "
+1066,True,1,"+2.39, +7.94\] | -21.5 \[-30.5, -12.6\] (n = 1,066) | | 40-60 | 1,580 | 49."
+1580,True,1,"1.5 \[-30.5, -12.6\] (n = 1,066) | | 40-60 | 1,580 | 49.7 | 41.8% | +7.89 \"
+49.7,True,1,"0.5, -12.6\] (n = 1,066) | | 40-60 | 1,580 | 49.7 | 41.8% | +7.89 \[+4.99,"
+41.8,True,1,"2.6\] (n = 1,066) | | 40-60 | 1,580 | 49.7 | 41.8% | +7.89 \[+4.99, +10.79"
+7.89,True,1," = 1,066) | | 40-60 | 1,580 | 49.7 | 41.8% | +7.89 \[+4.99, +10.79\] | -22."
+4.99,True,1,") | | 40-60 | 1,580 | 49.7 | 41.8% | +7.89 \[+4.99, +10.79\] | -22.8 \[-29."
+10.79,True,1,"0-60 | 1,580 | 49.7 | 41.8% | +7.89 \[+4.99, +10.79\] | -22.8 \[-29.2, -16.3"
+22.8,True,2,"0 | 49.7 | 41.8% | +7.89 \[+4.99, +10.79\] | -22.8 \[-29.2, -16.3\] (n = 1,"
+29.2,True,1," | 41.8% | +7.89 \[+4.99, +10.79\] | -22.8 \[-29.2, -16.3\] (n = 1,127) | |"
+16.3,True,1,"% | +7.89 \[+4.99, +10.79\] | -22.8 \[-29.2, -16.3\] (n = 1,127) | | 60-75 "
+1127,True,1,"4.99, +10.79\] | -22.8 \[-29.2, -16.3\] (n = 1,127) | | 60-75 | 1,254 | 66."
+1254,True,1,"2.8 \[-29.2, -16.3\] (n = 1,127) | | 60-75 | 1,254 | 66.9 | 61.0% | +5.87 \"
+66.9,True,1,"9.2, -16.3\] (n = 1,127) | | 60-75 | 1,254 | 66.9 | 61.0% | +5.87 \[+2.47,"
+5.87,True,1," = 1,127) | | 60-75 | 1,254 | 66.9 | 61.0% | +5.87 \[+2.47, +9.27\] | -16.4"
+9.27,True,1,"0-75 | 1,254 | 66.9 | 61.0% | +5.87 \[+2.47, +9.27\] | -16.4 \[-22.1, -10.6"
+16.4,True,1,"54 | 66.9 | 61.0% | +5.87 \[+2.47, +9.27\] | -16.4 \[-22.1, -10.6\] (n = 83"
+22.1,True,1,"9 | 61.0% | +5.87 \[+2.47, +9.27\] | -16.4 \[-22.1, -10.6\] (n = 836) | | 7"
+10.6,True,1,"0% | +5.87 \[+2.47, +9.27\] | -16.4 \[-22.1, -10.6\] (n = 836) | | 75-90 | "
+836,True,1,"+2.47, +9.27\] | -16.4 \[-22.1, -10.6\] (n = 836) | | 75-90 | 1,195 | 82."
+1195,True,1,"-16.4 \[-22.1, -10.6\] (n = 836) | | 75-90 | 1,195 | 82.0 | 80.5% | +1.50 \"
+80.5,True,1,"-10.6\] (n = 836) | | 75-90 | 1,195 | 82.0 | 80.5% | +1.50 \[-1.21, +4.21\"
+1.21,True,5,") | | 75-90 | 1,195 | 82.0 | 80.5% | +1.50 \[-1.21, +4.21\] | -6.6 \[-10.7,"
+4.21,True,3,"5-90 | 1,195 | 82.0 | 80.5% | +1.50 \[-1.21, +4.21\] | -6.6 \[-10.7, -2.4\]"
+10.7,True,1,".0 | 80.5% | +1.50 \[-1.21, +4.21\] | -6.6 \[-10.7, -2.4\] (n = 774) | | 90"
+774,True,1,"\[-1.21, +4.21\] | -6.6 \[-10.7, -2.4\] (n = 774) | | 90-95 | 355 | 91.9 "
+355,True,2,"| -6.6 \[-10.7, -2.4\] (n = 774) | | 90-95 | 355 | 91.9 | 88.5% | +3.46 \"
+91.9,True,1," \[-10.7, -2.4\] (n = 774) | | 90-95 | 355 | 91.9 | 88.5% | +3.46 \[-0.45,"
+88.5,True,1,"7, -2.4\] (n = 774) | | 90-95 | 355 | 91.9 | 88.5% | +3.46 \[-0.45, +7.37\"
+3.46,True,2,"] (n = 774) | | 90-95 | 355 | 91.9 | 88.5% | +3.46 \[-0.45, +7.37\] | -6.5 "
+7.37,True,3," 90-95 | 355 | 91.9 | 88.5% | +3.46 \[-0.45, +7.37\] | -6.5 \[-11.8, -1.2\]"
+6.5,True,4,"55 | 91.9 | 88.5% | +3.46 \[-0.45, +7.37\] | -6.5 \[-11.8, -1.2\] (n = 208"
+11.8,True,1,".9 | 88.5% | +3.46 \[-0.45, +7.37\] | -6.5 \[-11.8, -1.2\] (n = 208) | | 95"
+1.2,True,5,".5% | +3.46 \[-0.45, +7.37\] | -6.5 \[-11.8, -1.2\] (n = 208) | | 95-99 | "
+208,True,1,"\[-0.45, +7.37\] | -6.5 \[-11.8, -1.2\] (n = 208) | | 95-99 | 2,283 | 98."
+2283,True,1,"| -6.5 \[-11.8, -1.2\] (n = 208) | | 95-99 | 2,283 | 98.7 | 99.6% | -0.85 \"
+1.7,True,2,"83 | 98.7 | 99.6% | -0.85 \[-1.14, -0.56\] | -1.7 \[-4.7, +1.3\] (n = 218)"
+218,True,1," \[-1.14, -0.56\] | -1.7 \[-4.7, +1.3\] (n = 218) |  *Notes: Bands are ha"
+0.68,True,7,"E 0.97; 95% CI -1.45 to +2.36; one-sided p = 0.68) on 2,193 contracts in 1"
+0.005,True,2, standard deviation in either direction (p = 0.005) but not effects of 2 ce
+0.056,True,1, (p = 0.005) but not effects of 2 cents (p = 0.056) or 1 cent (p = 0.287). 
+0.287,True,1,ffects of 2 cents (p = 0.056) or 1 cent (p = 0.287). The test is informativ
+1.39,True,4,Appendix A). Equal weighting by series gives +1.39 cents per standard devia
+2.94,True,5,es gives +1.39 cents per standard deviation (-2.94 to +5.71). Dropping each
+5.71,True,3,+1.39 cents per standard deviation (-2.94 to +5.71). Dropping each series i
+1.16,True,8,"series in turn gives estimates from -0.68 to +1.16, and the estimate is neg"
+0.3,True,2,NTION is dropped (-0.68; -3.10 to +1.74; p = 0.30). By test-time group it 
+1464,True,2," test-time group it is -0.15 at three hours (1,464 contracts in 105 events)"
+105,True,2," is -0.15 at three hours (1,464 contracts in 105 events) and +1.72 at six"
+1.72,True,3,"ee hours (1,464 contracts in 105 events) and +1.72 at six hours (703 in 52)"
+703,True,2,racts in 105 events) and +1.72 at six hours (703 in 52); the one-hour gro
+6.96,True,2,"ur group has 26 contracts in 3 events, gives +6.96 and carries no p-value. "
+0.48,True,6,"alue. Among political and media events it is +0.48 (-1.51 to +2.47), and sp"
+1.51,True,5,"mong political and media events it is +0.48 (-1.51 to +2.47), and sports br"
+7.33,True,2,"orts broadcasts, with 13 events, give -0.14 (-7.33 to +7.04) without a p-va"
+7.04,True,2,"dcasts, with 13 events, give -0.14 (-7.33 to +7.04) without a p-value. A co"
+0.036,True,2,without a p-value. A conditional logit gives +0.036 log-odds per standard de
+0.082,True,4,"ives +0.036 log-odds per standard deviation (-0.082 to +0.154), and an indic"
+0.154,True,2,"6 log-odds per standard deviation (-0.082 to +0.154), and an indicator for r"
+5.47,True,6, salience of at least 0.5 gives +3.40 cents (-5.47 to +12.28; p = 0.77). No
+12.28,True,2, of at least 0.5 gives +3.40 cents (-5.47 to +12.28; p = 0.77). No analysis 
+0.77,True,4, 0.5 gives +3.40 cents (-5.47 to +12.28; p = 0.77). No analysis supports H
+1.12,True,2, (-0.35 cents per standard deviation; 95% CI -1.12 to +0.42) or on outcomes
+0.42,True,5,ents per standard deviation; 95% CI -1.12 to +0.42) or on outcomes (+0.10; 
+1.97,True,4,"5% CI -1.12 to +0.42) or on outcomes (+0.10; -1.97 to +2.16), and their dif"
+2.16,True,4,"12 to +0.42) or on outcomes (+0.10; -1.97 to +2.16), and their difference, "
+0.44,True,4,"0.10; -1.97 to +2.16), and their difference, +0.44 (-1.45 to +2.34), is the"
+2.34,True,5,"2.16), and their difference, +0.44 (-1.45 to +2.34), is the H1 estimate by "
+155,True,2, (events with at least three analyzed words; 155 events) and the event me
+3.14,True,5,ds carry larger premiums. The coefficient is +3.14 cents per standard devia
+6.86,True,1,"+3.14 cents per standard deviation (-0.57 to +6.86), +2.06 when events are "
+2.06,True,1,"nts per standard deviation (-0.57 to +6.86), +2.06 when events are weighted"
+1.52,True,3,"+2.06 when events are weighted by contracts (-1.52 to +5.64), and +2.55 wit"
+5.64,True,4,"n events are weighted by contracts (-1.52 to +5.64), and +2.55 with series "
+2.55,True,3," weighted by contracts (-1.52 to +5.64), and +2.55 with series fixed effect"
+1.48,True,4,"+5.64), and +2.55 with series fixed effects (-1.48 to +6.57; within-series "
+6.57,True,1,nd +2.55 with series fixed effects (-1.48 to +6.57; within-series permutati
+0.076,True,3,1.48 to +6.57; within-series permutation p = 0.076). The top tercile exceed
+4.46,True,1,.076). The top tercile exceeds the bottom by +4.46 (-3.13 to +12.05; 104 ev
+3.13,True,3,The top tercile exceeds the bottom by +4.46 (-3.13 to +12.05; 104 events). 
+12.05,True,1,ercile exceeds the bottom by +4.46 (-3.13 to +12.05; 104 events). Adding con
+104,True,1,xceeds the bottom by +4.46 (-3.13 to +12.05; 104 events). Adding controls
+3.06,True,1,"o +12.05; 104 events). Adding controls gives +3.06 (-2.60 to +8.72), althou"
+2.6,True,4,"5; 104 events). Adding controls gives +3.06 (-2.60 to +8.72), although that"
+8.72,True,1,"ents). Adding controls gives +3.06 (-2.60 to +8.72), although that specific"
+1.32,True,3,is 3.66 cents per contract and the fee takes 1.32 of it (3.66 minus 1.32 i
+0.129,True,2, cents (95% CI -1.74 to +6.40; one-sided p = 0.129; 617 contracts in 146 ev
+1.36,True,4," disjoint events: gross 0.79 cents, mean fee 1.36 cents, net -0.57 cents ("
+0.676,True,1," cents, net -0.57 cents (-2.90 to +1.76; p = 0.676). The Study 2B plan had "
+0.6817,True,1,"e) | 2,193; 160 | +0.46 | \[-1.45, +2.36\] | 0.6817 | 0.64 | Not supported |"
+0.6761,True,1,"(gross +0.79, fee 1.36) | \[-2.90, +1.76\] | 0.6761 | 0.65 | Not supported |"
+1.4,True,5,"80 at the ask, and the fee then takes 1.3 to 1.4 cents. The gross return "
+2632,True,3,"return is 0.11 cents (95% CI -1.90 to +2.13; 2,632 contracts in 570 events)"
+570,True,2,"s (95% CI -1.90 to +2.13; 2,632 contracts in 570 events). The 90 percent "
+1.58,True,3,"cts in 570 events). The 90 percent interval, -1.58 to +1.81, lies inside ±2"
+0.033,True,1,"vel in two one-sided tests (Lakens 2017; p = 0.033 for ±2 cents, 0.003 for "
+0.003,True,3," tests (Lakens 2017; p = 0.033 for ±2 cents, 0.003 for ±3 and 0.194 for ±1)"
+0.194,True,2,"17; p = 0.033 for ±2 cents, 0.003 for ±3 and 0.194 for ±1). The margin was "
+49.4,True,1,ance (Lakens 2017). Realized outcomes agree: 49.4 percent of pooled contra
+47.9,True,1,rcent of pooled contracts resolve NO against 47.9 percent implied by price
+1.46,True,2,"47.9 percent implied by prices, an excess of 1.46 points.  &#91;image: Fig"
+4.4,True,3,a post hoc margin. Fees are unrounded.*  ### 4.4 Economic significance  C
+6.9,True,3,"al capital per trade, the Study 2B return is -6.9% (-13.3 to -0.6), so in "
+13.3,True,2,"tal per trade, the Study 2B return is -6.9% (-13.3 to -0.6), so in that sam"
+0.6,True,2,"rade, the Study 2B return is -6.9% (-13.3 to -0.6), so in that sample the "
+49.2,True,1,"t risk, (1 - p) + fee, cents | 50.0 | 49.0 | 49.2 | | Return on capital, o"
+12.8,True,1,"trade (approximate interval) | +4.7% \[-3.5, +12.8\] | -1.2% \[-5.9, +3.6\]"
+5.9,True,1," interval) | +4.7% \[-3.5, +12.8\] | -1.2% \[-5.9, +3.6\] | +0.2% \[-3.9, "
+3.6,True,3,"val) | +4.7% \[-3.5, +12.8\] | -1.2% \[-5.9, +3.6\] | +0.2% \[-3.9, +4.3\]"
+14.5,True,1,"n capital, equal capital per trade | -0.9% \[-14.5, +12.6\] | -6.9% \[-13.3"
+0.041,True,1,ee rate (× P(1 - P); actual 0.070) | 0.194 | 0.041 | 0.076 | | Per-event P&
+9.9,True,1,ne contract per contract: mean; SD (cents) | +9.9; 104.9 | -2.7; 116.0 | +
+104.9,True,1,tract per contract: mean; SD (cents) | +9.9; 104.9 | -2.7; 116.0 | +0.5; 11
+2.7,True,5,r contract: mean; SD (cents) | +9.9; 104.9 | -2.7; 116.0 | +0.5; 113.3 | |
+116,True,1,ract: mean; SD (cents) | +9.9; 104.9 | -2.7; 116.0 | +0.5; 113.3 | | Events
+113.3,True,1, (cents) | +9.9; 104.9 | -2.7; 116.0 | +0.5; 113.3 | | Events with positive
+0.094,True,1, Events with positive P\&L; mean ÷ SD | 58%; +0.094 | 52%; -0.023 | 53%; +0.
+0.023,True,1,ositive P\&L; mean ÷ SD | 58%; +0.094 | 52%; -0.023 | 53%; +0.005 | | Median
+674,True,1,traded in the earlier orders of the window | 674 | 756 | 744 |  *Notes: C
+756,True,1, in the earlier orders of the window | 674 | 756 | 744 |  *Notes: Capital
+744,True,1,e earlier orders of the window | 674 | 756 | 744 |  *Notes: Capital is (1
+4.5,True,5,sizing the pooled estimate is negative.  ### 4.5 Heterogeneity across ser
+8.87,True,2,": the White House press secretary series, at +8.87 cents per contract (95% "
+2.75,True,4," series, at +8.87 cents per contract (95% CI +2.75 to +14.99; 206 contracts"
+14.99,True,2,at +8.87 cents per contract (95% CI +2.75 to +14.99; 206 contracts in 35 eve
+206,True,3, cents per contract (95% CI +2.75 to +14.99; 206 contracts in 35 events; 
+0.002,True,3,9; 206 contracts in 35 events; one-sided p = 0.002; Holm-adjusted over the 
+0.029,True,1,"ed p = 0.002; Holm-adjusted over the 14 rows 0.029, a post hoc family). It "
+2.38,True,4,"ualifying contracts in 3 events exist there (-2.38; -41.94 to +37.18), and "
+41.94,True,1,"ng contracts in 3 events exist there (-2.38; -41.94 to +37.18), and pooling "
+37.18,True,1,"ts in 3 events exist there (-2.38; -41.94 to +37.18), and pooling the sample"
+8.11,True,1," -41.94 to +37.18), and pooling the samples (+8.11) adds almost nothing ind"
+221,True,1,"ependent, since Study 2B supplies 206 of the 221 pooled contracts. Series"
+4.54,True,1,"t least 30 Study 1 contracts, means run from -4.54 to +10.12 cents with eve"
+10.12,True,1,"0 Study 1 contracts, means run from -4.54 to +10.12 cents with every interva"
+2.82,True,2,he order-size coefficient on the premium was -2.82 cents per standard devia
+4.81,True,1,"ation of log mean earlier order size (95% CI -4.81 to -0.82; 2,067 contract"
+0.82,True,7,"log mean earlier order size (95% CI -4.81 to -0.82; 2,067 contracts in 165 "
+4.56,True,2,"ts in 165 events) over all contracts, -2.12 (-4.56 to +0.31) when the last "
+0.31,True,3," events) over all contracts, -2.12 (-4.56 to +0.31) when the last order was"
+3.8,True,5,.31) when the last order was a taker-YES and -3.80 when it was a taker-NO. 
+10.58,True,1,"NO. By tercile of order size the premium was 10.58, 4.61 and 3.52 cents. Th"
+4.61,True,2,"tercile of order size the premium was 10.58, 4.61 and 3.52 cents. The sign"
+3.52,True,4,"f order size the premium was 10.58, 4.61 and 3.52 cents. The sign reflects"
+5.2,True,1,ame relation in the taker-NO contracts.  ### 5.2 Results  The held-out sa
+6.72,True,2,rlier order size at most 20.95 contracts) to 6.72 in the middle and 4.90 i
+10.86,True,2,"se to those in the Study 1 taker-YES sample (10.86, 7.74 and 4.08 cents).  "
+7.74,True,4,"hose in the Study 1 taker-YES sample (10.86, 7.74 and 4.08 cents).  **Tabl"
+4.08,True,2,"he Study 1 taker-YES sample (10.86, 7.74 and 4.08 cents).  **Table 6. Stud"
+0.0009,True,1,"80 per doubling) | 0.79 | \[-4.03, -0.93\] | 0.0009 | Supported | | H2b: pre"
+2960,True,1," premium in smallest minus largest tercile | 2,960 contracts; 451 events | "
+451,True,3,"est minus largest tercile | 2,960 contracts; 451 events | +6.45 | 2.00 | "
+6.45,True,1,"gest tercile | 2,960 contracts; 451 events | +6.45 | 2.00 | \[+2.52, +10.38"
+2.52,True,2,"960 contracts; 451 events | +6.45 | 2.00 | \[+2.52, +10.38\] | 0.0006 | Sup"
+10.38,True,1,"tracts; 451 events | +6.45 | 2.00 | \[+2.52, +10.38\] | 0.0006 | Supported |"
+0.0006,True,1," events | +6.45 | 2.00 | \[+2.52, +10.38\] | 0.0006 | Supported |  *Notes: T"
+1072,True,1,"- | --- | --- | | Smallest | at most 20.95 | 1,072 | 327 | +11.35 | \[+8.13"
+327,True,1,"| --- | | Smallest | at most 20.95 | 1,072 | 327 | +11.35 | \[+8.13, +14."
+8.13,True,1,"t | at most 20.95 | 1,072 | 327 | +11.35 | \[+8.13, +14.57\] | +10.86 (n = "
+14.57,True,1,"most 20.95 | 1,072 | 327 | +11.35 | \[+8.13, +14.57\] | +10.86 (n = 504) | |"
+504,True,1,"7 | +11.35 | \[+8.13, +14.57\] | +10.86 (n = 504) | | Middle | 20.95 to 4"
+1521,True,1,"0.86 (n = 504) | | Middle | 20.95 to 42.46 | 1,521 | 369 | +6.72 | \[+3.94,"
+369,True,1,"= 504) | | Middle | 20.95 to 42.46 | 1,521 | 369 | +6.72 | \[+3.94, +9.49"
+3.94,True,2,"e | 20.95 to 42.46 | 1,521 | 369 | +6.72 | \[+3.94, +9.49\] | +7.74 (n = 50"
+9.49,True,1,"95 to 42.46 | 1,521 | 369 | +6.72 | \[+3.94, +9.49\] | +7.74 (n = 509) | | "
+509,True,1," 369 | +6.72 | \[+3.94, +9.49\] | +7.74 (n = 509) | | Largest | at least "
+1888,True,1,".74 (n = 509) | | Largest | at least 42.46 | 1,888 | 367 | +4.90 | \[+2.42,"
+367,True,2," 509) | | Largest | at least 42.46 | 1,888 | 367 | +4.90 | \[+2.42, +7.38"
+2.42,True,8,"t | at least 42.46 | 1,888 | 367 | +4.90 | \[+2.42, +7.38\] | +4.08 (n = 48"
+7.38,True,1,"least 42.46 | 1,888 | 367 | +4.90 | \[+2.42, +7.38\] | +4.08 (n = 488) |  *"
+1236,True,2," are the largest in the held-out sample (n = 1,236 and 586; coefficients -6"
+586,True,2,"argest in the held-out sample (n = 1,236 and 586; coefficients -6.53 and "
+6.53,True,2,"-out sample (n = 1,236 and 586; coefficients -6.53 and -4.70). Series-level"
+2.44,True,15, (1 - p). The two sides give the same slope: -2.44 for taker-YES contracts 
+0.04,True,4,"2.42 for taker-NO contracts, a difference of +0.04 (SE 1.29; p = 0.98). The"
+1.29,True,10,"aker-NO contracts, a difference of +0.04 (SE 1.29; p = 0.98). The pooled s"
+0.98,True,6,"ntracts, a difference of +0.04 (SE 1.29; p = 0.98). The pooled slope is -2"
+2.46,True,7,.04 (SE 1.29; p = 0.98). The pooled slope is -2.46 (-3.80 to -1.13) with pr
+3.78,True,4,": the pooled slope of -2.46 has intervals of -3.78 to -1.15 by day, -3.62 t"
+3.62,True,1,"2.46 has intervals of -3.78 to -1.15 by day, -3.62 to -1.31 by week and -3."
+1.31,True,3,"intervals of -3.78 to -1.15 by day, -3.62 to -1.31 by week and -3.54 to -1."
+3.54,True,4," to -1.15 by day, -3.62 to -1.31 by week and -3.54 to -1.38 by month, and t"
+1.38,True,2," by day, -3.62 to -1.31 by week and -3.54 to -1.38 by month, and the within"
+3.31,True,2,"nth, and the within-event slope of -2.12 has -3.31 to -0.94, -2.96 to -1.29"
+0.94,True,2,"the within-event slope of -2.12 has -3.31 to -0.94, -2.96 to -1.29 and -2.8"
+2.96,True,2,"hin-event slope of -2.12 has -3.31 to -0.94, -2.96 to -1.29 and -2.84 to -1"
+2.84,True,8,"-2.12 has -3.31 to -0.94, -2.96 to -1.29 and -2.84 to -1.41. Each event has"
+1.41,True,3," -3.31 to -0.94, -2.96 to -1.29 and -2.84 to -1.41. Each event has one clos"
+4.65,True,4,"ned before the plan) | 1,881 | 399 | -2.42 \[-4.65, -0.19\] | | Pooled, sid"
+0.19,True,4,"ore the plan) | 1,881 | 399 | -2.42 \[-4.65, -0.19\] | | Pooled, side dummy"
+0.977,True,1, minus taker-YES |  |  | +0.04 (SE 1.29; p = 0.977) |  *Notes: All rows use
+381,True,1,ed effects and intervals clustered by event; 381 events appear on both si
+5.4,True,4,nts appear on both sides. Exploratory.*  ### 5.4 What the test establishe
+6.2,True,4,en series are the unit of inference (Section 6.2). 5. Half of the develop
+2.61,True,3,"tional leaves the estimate between -2.42 and -2.61, and adding series fixed"
+0.09,True,8,d price are only weakly related (correlation -0.09). Within each of the fiv
+5.79,True,2,"ve price bands the slope is negative (-1.74, -5.79, -1.75, -2.22 and -0.70 "
+1.75,True,4,"e bands the slope is negative (-1.74, -5.79, -1.75, -2.22 and -0.70 from th"
+2.22,True,5," the slope is negative (-1.74, -5.79, -1.75, -2.22 and -0.70 from the lowes"
+0.7,True,3," is negative (-1.74, -5.79, -1.75, -2.22 and -0.70 from the lowest band to "
+3.98,True,2," spline (knots 0.25, 0.50, 0.75) | -2.42 | \[-3.98, -0.85\] | | Price-band "
+4.29,True,1,"ery earlier order), price spline | -2.61 | \[-4.29, -0.92\] | | Price-band "
+0.92,True,3,"lier order), price spline | -2.61 | \[-4.29, -0.92\] | | Price-band and ser"
+4.33,True,1,"ce-band and series fixed effects | -2.75 | \[-4.33, -1.18\] | | Registered,"
+1.18,True,1," and series fixed effects | -2.75 | \[-4.33, -1.18\] | | Registered, plus l"
+0.69,True,3," number of earlier orders | -2.36 | \[-4.03, -0.69\] | | Registered, plus l"
+3.03,True,1," | | Registered, at least 3 earlier orders | -3.03 | \[-5.09, -0.97\] | | R"
+5.09,True,5,"tered, at least 3 earlier orders | -3.03 | \[-5.09, -0.97\] | | Registered,"
+0.21,True,4,"d by series (13 clusters) | -2.44 | \[-5.09, +0.21\] |  *Notes: Intervals a"
+1.54,True,3," with imbalance and activity controls, gives -1.54 with an interval that re"
+3.58,True,1,"-3.48, -0.14\] | | Median size, ln | -2.16 \[-3.58, -0.75\] | -1.52 \[-2.93"
+1.83,True,2,"| | Share of orders of at most 5 contracts | +1.83 \[+0.44, +3.22\] | +1.57"
+3.22,True,3,"ders of at most 5 contracts | +1.83 \[+0.44, +3.22\] | +1.57 \[+0.15, +2.99"
+1.57,True,3," most 5 contracts | +1.83 \[+0.44, +3.22\] | +1.57 \[+0.15, +2.99\] | | Sha"
+2.99,True,4,"ts | +1.83 \[+0.44, +3.22\] | +1.57 \[+0.15, +2.99\] | | Share of volume in"
+1.66,True,2,"volume in orders of at least 100 contracts | -1.66 \[-3.18, -0.13\] | -0.58"
+3.18,True,1,"n orders of at least 100 contracts | -1.66 \[-3.18, -0.13\] | -0.58 \[-2.19"
+0.13,True,3,"s of at least 100 contracts | -1.66 \[-3.18, -0.13\] | -0.58 \[-2.19, +1.02"
+0.58,True,5,"ast 100 contracts | -1.66 \[-3.18, -0.13\] | -0.58 \[-2.19, +1.02\] | | Mea"
+2.19,True,1,"contracts | -1.66 \[-3.18, -0.13\] | -0.58 \[-2.19, +1.02\] | | Mean size, "
+2.32,True,1,"size, controlling for order-side imbalance | -2.32 \[-3.88, -0.76\] | -1.79"
+0.76,True,4,"ng for order-side imbalance | -2.32 \[-3.88, -0.76\] | -1.79 \[-3.46, -0.13"
+1.79,True,4,"er-side imbalance | -2.32 \[-3.88, -0.76\] | -1.79 \[-3.46, -0.13\] | | Mea"
+2.11,True,7,"ling for imbalance and ln number of orders | -2.11 \[-3.78, -0.44\] | -1.54"
+3.27,True,2,"of orders | -2.11 \[-3.78, -0.44\] | -1.54 \[-3.27, +0.20\] |  *Notes: Orde"
+3629,True,3,"ilable for 81 percent of held-out contracts (3,629 for the first three). In"
+3.15,True,4, three). In that subsample the size slope is -3.15 (-5.40 to -0.90) with pr
+2.41,True,5," effects. Adding the gap alone reduces it to -2.41 (-4.73 to -0.10), a 24 p"
+4.73,True,5,"s. Adding the gap alone reduces it to -2.41 (-4.73 to -0.10), a 24 percent "
+2.74,True,8,"enuation, and adding all three proxies gives -2.74 (-5.07 to -0.40), a 13 p"
+5.07,True,4,"n, and adding all three proxies gives -2.74 (-5.07 to -0.40), a 13 percent "
+3.68,True,7," Within event, the subsample slope is -1.26 (-3.68 to +1.16) before the con"
+1.61,True,4,".26 (-3.68 to +1.16) before the controls and -1.61 (-4.07 to +0.84) after, "
+4.07,True,5,".68 to +1.16) before the controls and -1.61 (-4.07 to +0.84) after, so it g"
+0.84,True,5,".16) before the controls and -1.61 (-4.07 to +0.84) after, so it gives no w"
+3.08,True,3,e slope is -3.15 for taker-YES contracts and -3.08 (-5.96 to -0.20) for tak
+5.96,True,5, is -3.15 for taker-YES contracts and -3.08 (-5.96 to -0.20) for taker-NO c
+0.17,True,2,".20) for taker-NO contracts, a difference of +0.17 (-3.22 to +3.56), and it"
+3.56,True,2,"O contracts, a difference of +0.17 (-3.22 to +3.56), and it stays the same "
+1.05,True,5,"ted signs, positive for taker-YES contracts (+1.05 per SD; -0.74 to +2.84) "
+0.74,True,4,itive for taker-YES contracts (+1.05 per SD; -0.74 to +2.84) and negative f
+3.17,True,2," and negative for taker-NO contracts (-0.65; -3.17 to +1.87), but neither i"
+1.87,True,2,"tive for taker-NO contracts (-0.65; -3.17 to +1.87), but neither is statist"
+2293,True,4,"exists for 51 percent of held-out contracts (2,293 of 4,481). It attenuates"
+7.15,True,3,"in that subsample by 32 percent, from -3.54 (-7.15 to +0.07) to -2.40 (-6.1"
+6.13,True,3,"rcent, from -3.54 (-7.15 to +0.07) to -2.40 (-6.13 to +1.33), with a coeffi"
+1.33,True,5,"om -3.54 (-7.15 to +0.07) to -2.40 (-6.13 to +1.33), with a coefficient of "
+5.01,True,2,"1.33), with a coefficient of +2.99 (+0.98 to +5.01) per standard deviation "
+2.66,True,6,"e subsample the within-event slope is +1.29 (-2.66 to +5.24), so the spread"
+5.24,True,5,"le the within-event slope is +1.29 (-2.66 to +5.24), so the spread control "
+964,True,3,"er, 399 events), an adjacent pair exists for 964 (51 percent). The spread"
+7.81,True,2," size slope there by 16 percent, from -2.84 (-7.81 to +2.13) to -2.40 (-7.3"
+2.58,True,3,"om -2.84 (-7.81 to +2.13) to -2.40 (-7.37 to +2.58), and its coefficient is"
+1.69,True,4,".37 to +2.58), and its coefficient is +1.74 (-1.69 to +5.16), positive like"
+3.79,True,4, is +1.29 (-2.66 to +5.24) for taker-YES and -3.79 (-10.26 to +2.69) for ta
+10.26,True,2,29 (-2.66 to +5.24) for taker-YES and -3.79 (-10.26 to +2.69) for taker-NO c
+2.69,True,3,"to +5.24) for taker-YES and -3.79 (-10.26 to +2.69) for taker-NO contracts,"
+6.11,True,3,".69) for taker-NO contracts, a difference of -6.11 (-10.43 to -1.79) (Table"
+10.43,True,2,"r taker-NO contracts, a difference of -6.11 (-10.43 to -1.79) (Table A14). T"
+1.96,True,5,"ceptions are the World Cup series (+4.73, SE 1.96, a significant positive)"
+1822,True,3,"r hold 41 percent of the held-out contracts (1,822 of 4,481), have the most"
+5.59,True,3,"h at least 100 contracts. Grouped, they give -5.59 (-8.39 to -2.80) and all"
+8.39,True,1,"ast 100 contracts. Grouped, they give -5.59 (-8.39 to -2.80) and all other "
+8.27,True,1,7 (-2.28 to +1.13); the difference is -5.00 (-8.27 to -1.74). In the Study 
+3.57,True,2,udy 1 taker-YES sample the Trump series give -3.57 (-6.97 to -0.16) and all
+6.97,True,1,aker-YES sample the Trump series give -3.57 (-6.97 to -0.16) and all other 
+0.16,True,2,sample the Trump series give -3.57 (-6.97 to -0.16) and all other series -1
+4.8,True,2,(-6.97 to -0.16) and all other series -1.20 (-4.80 to +2.40). The differenc
+7.26,True,1,0 (-4.80 to +2.40). The difference is -2.36 (-7.26 to +2.54) when the price
+2.54,True,1,to +2.40). The difference is -2.36 (-7.26 to +2.54) when the price relation
+1.99,True,3," relation is allowed to differ by group, and -1.99 (-6.81 to +2.84) with a "
+6.81,True,2,"on is allowed to differ by group, and -1.99 (-6.81 to +2.84) with a common "
+122,True,1,"NFLMENTION, which have fewer than 10 events (122 contracts in 13 events t"
+0.071,True,3, of the weighted mean gives a one-sided p of 0.071. A series-level wild boo
+0.065,True,1,071. A series-level wild bootstrap gives p = 0.065 (exact) and 0.060 (Webb 
+0.06,True,4,"l wild bootstrap gives p = 0.065 (exact) and 0.060 (Webb weights), and the "
+3.02,True,5,"ides, the between-event series-level mean is -3.02 (Hartung-Knapp -5.53 to "
+5.53,True,2,nt series-level mean is -3.02 (Hartung-Knapp -5.53 to -0.50; sign-flip p = 
+2.15,True,6,in 10 of 12 series; the within-event mean is -2.15 (-3.96 to -0.35; p = 0.0
+3.96,True,5,f 12 series; the within-event mean is -2.15 (-3.96 to -0.35; p = 0.002). Th
+1.47,True,5,out contracts alone the within-event mean is -1.47 (-3.68 to +0.73; p = 0.0
+1.43,True,5,"es the between-event mean is -0.79 (-3.02 to +1.43; p = 0.273), whereas the"
+0.273,True,2,"een-event mean is -0.79 (-3.02 to +1.43; p = 0.273), whereas the pooled sam"
+5.48,True,2,"273), whereas the pooled sample gives -2.38 (-5.48 to +0.72; p = 0.013) out"
+0.72,True,5,reas the pooled sample gives -2.38 (-5.48 to +0.72; p = 0.013) outside them
+4.47,True,1,"ts, where the pattern was found, give -1.81 (-4.47 to +0.85) and the held-o"
+2.21,True,2, and the held-out taker-YES contracts -0.50 (-2.21 to +1.21); the differenc
+4.22,True,1,".50 (-2.21 to +1.21); the difference, -1.29 (-4.22 to +1.63), cannot be dis"
+1.63,True,8,"1 to +1.21); the difference, -1.29 (-4.22 to +1.63), cannot be distinguishe"
+5.67,True,2,"ope (-2.58) is weaker than the held-out one (-5.67), a difference of +2.95 "
+2.95,True,4,"an the held-out one (-5.67), a difference of +2.95 (-1.71 to +7.62).  **Tab"
+1.71,True,1,"held-out one (-5.67), a difference of +2.95 (-1.71 to +7.62).  **Table 11. "
+7.62,True,1,"one (-5.67), a difference of +2.95 (-1.71 to +7.62).  **Table 11. The Study"
+7.53,True,1,| --- | --- | | KXFOXNEWSMENTION | 10 | 47 | -7.53 | 8.54 | | KXTRUMPMENTIO
+8.54,True,1,--- | | KXFOXNEWSMENTION | 10 | 47 | -7.53 | 8.54 | | KXTRUMPMENTION | 85 
+1.95,True,2,"54 | | KXTRUMPMENTION | 85 | 1,236 | -6.81 | 1.95 | | KXTRUMPMENTIONB | 45"
+2.01,True,1,.95 | | KXTRUMPMENTIONB | 45 | 586 | -4.65 | 2.01 | | KXMENTION | 29 | 185
+185,True,1,45 | 586 | -4.65 | 2.01 | | KXMENTION | 29 | 185 | -3.71 | 4.32 | | KXMAM
+3.71,True,2,86 | -4.65 | 2.01 | | KXMENTION | 29 | 185 | -3.71 | 4.32 | | KXMAMDANIMENT
+4.32,True,1,65 | 2.01 | | KXMENTION | 29 | 185 | -3.71 | 4.32 | | KXMAMDANIMENTION | 5
+358,True,1,5 | -3.71 | 4.32 | | KXMAMDANIMENTION | 57 | 358 | -2.56 | 1.69 | | KXMLB
+199,True,1,| 358 | -2.56 | 1.69 | | KXMLBMENTION | 51 | 199 | -2.16 | 1.76 | | KXVAN
+343,True,2,199 | -2.16 | 1.76 | | KXVANCEMENTION | 28 | 343 | -1.99 | 2.77 | | KXHEA
+2.77,True,3,1.76 | | KXVANCEMENTION | 28 | 343 | -1.99 | 2.77 | | KXHEARINGMENTION | 2
+159,True,2,3 | -1.99 | 2.77 | | KXHEARINGMENTION | 29 | 159 | -1.08 | 4.04 | | KXSEC
+1.08,True,1,.99 | 2.77 | | KXHEARINGMENTION | 29 | 159 | -1.08 | 4.04 | | KXSECPRESSMEN
+436,True,1, | -1.08 | 4.04 | | KXSECPRESSMENTION | 37 | 436 | -1.07 | 2.42 | | KXPOL
+1.07,True,8,08 | 4.04 | | KXSECPRESSMENTION | 37 | 436 | -1.07 | 2.42 | | KXPOLITICSMEN
+270,True,1, | -1.07 | 2.42 | | KXPOLITICSMENTION | 46 | 270 | +0.42 | 3.05 | | KXWCM
+3.05,True,1,2 | | KXPOLITICSMENTION | 46 | 270 | +0.42 | 3.05 | | KXWCMENTION | 40 | 5
+540,True,1, | 270 | +0.42 | 3.05 | | KXWCMENTION | 40 | 540 | +4.73 | 1.96 | | **Ran
+4.48,True,1,"s: -6.53 and -4.70 for the two Trump series, +4.48 (+0.49 to +8.47) for the"
+0.49,True,4,"3 and -4.70 for the two Trump series, +4.48 (+0.49 to +8.47) for the World "
+8.47,True,1,"70 for the two Trump series, +4.48 (+0.49 to +8.47) for the World Cup serie"
+0.36,True,4,+0.49 to +8.47) for the World Cup series and +0.36 for politics.*  ### 6.3 
+5.8,True,2,set. The in-band premium is between +5.3 and +5.8 cents at every offset wi
+1.06,True,5,e net return of selling YES stays near zero (-1.06 to -0.25) with intervals
+2.25,True,3,"t. It is -3.78 at one hour before the close, -2.25 at three hours and -0.51"
+0.51,True,2,"r before the close, -2.25 at three hours and -0.51 (-1.85 to +0.82) at six "
+1.85,True,9,"e the close, -2.25 at three hours and -0.51 (-1.85 to +0.82) at six hours. "
+167,True,1,"ers at all three offsets (1,983 contracts in 167 events). On those contra"
+5.28,True,1,ts). On those contracts the stacked slope is -5.28 (-8.60 to -1.97) at one 
+8.6,True,1," those contracts the stacked slope is -5.28 (-8.60 to -1.97) at one hour, -"
+5.72,True,1,"slope is -5.28 (-8.60 to -1.97) at one hour, -5.72 (-9.61 to -1.83) at thre"
+9.61,True,2,"s -5.28 (-8.60 to -1.97) at one hour, -5.72 (-9.61 to -1.83) at three hours"
+3.97,True,2,nd the one-hour minus six-hour difference is -3.97 (-6.74 to -1.20). Restri
+6.74,True,1,one-hour minus six-hour difference is -3.97 (-6.74 to -1.20). Restricted to
+5.34,True,1,"-YES contracts the matched slopes are -5.09, -5.34 and -0.43. The dependenc"
+0.43,True,3,"acts the matched slopes are -5.09, -5.34 and -0.43. The dependence on time "
+5.37,True,1,series: at three hours the Trump series give -5.37 (-8.21 to -2.53) and all
+8.21,True,1, at three hours the Trump series give -5.37 (-8.21 to -2.53) and all other 
+2.53,True,2, hours the Trump series give -5.37 (-8.21 to -2.53) and all other series -0
+0.23,True,2," -5.37 (-8.21 to -2.53) and all other series -0.23 (-1.86 to +1.40), and at"
+1.86,True,2,"(-8.21 to -2.53) and all other series -0.23 (-1.86 to +1.40), and at one ho"
+6.09,True,1,"ries -0.23 (-1.86 to +1.40), and at one hour -6.09 (-10.15 to -2.03) agains"
+10.15,True,1,".23 (-1.86 to +1.40), and at one hour -6.09 (-10.15 to -2.03) against -1.99 "
+2.03,True,2," to +1.40), and at one hour -6.09 (-10.15 to -2.03) against -1.99 (-4.56 to"
+0.03,True,1,; at six hours both are near zero (-0.85 and -0.03). One reading is that si
+139,True,4,"ding in the five-hour window at these times (139, 93, 123 and 57 of 845 ev"
+123,True,2,"he five-hour window at these times (139, 93, 123 and 57 of 845 events), m"
+14.15,True,2,s does not depend on the close-based anchor: +14.15 (+10.44 to +17.86) at op
+10.44,True,2,ot depend on the close-based anchor: +14.15 (+10.44 to +17.86) at open plus 
+17.86,True,2,"on the close-based anchor: +14.15 (+10.44 to +17.86) at open plus 3 hours, +"
+10.64,True,2,".15 (+10.44 to +17.86) at open plus 3 hours, +10.64 at 6, +6.70 at 12 and +6"
+6.7,True,3,"o +17.86) at open plus 3 hours, +10.64 at 6, +6.70 at 12 and +6.71 at 24 ho"
+6.71,True,2,"n plus 3 hours, +10.64 at 6, +6.70 at 12 and +6.71 at 24 hours. It is large"
+0.87,True,3," Selling YES against taker-NO prints returns +0.87 (-5.45 to +7.19), +0.40 "
+5.45,True,3,"g YES against taker-NO prints returns +0.87 (-5.45 to +7.19), +0.40 (-5.47 "
+7.19,True,2,"inst taker-NO prints returns +0.87 (-5.45 to +7.19), +0.40 (-5.47 to +6.28)"
+6.28,True,2,"urns +0.87 (-5.45 to +7.19), +0.40 (-5.47 to +6.28), -6.02 (-11.21 to -0.84"
+6.02,True,2,"87 (-5.45 to +7.19), +0.40 (-5.47 to +6.28), -6.02 (-11.21 to -0.84) and +5"
+11.21,True,2,"45 to +7.19), +0.40 (-5.47 to +6.28), -6.02 (-11.21 to -0.84) and +5.06 (-1."
+5.06,True,2,"-5.47 to +6.28), -6.02 (-11.21 to -0.84) and +5.06 (-1.85 to +11.97), with "
+11.97,True,2," -6.02 (-11.21 to -0.84) and +5.06 (-1.85 to +11.97), with no consistent sig"
+0.86,True,4,"ze slope is negative in all eight estimates (-0.86 to -4.18), and three of "
+4.18,True,2,"is negative in all eight estimates (-0.86 to -4.18), and three of the eight"
+7.61,True,2,series alone the band-fixed-effects slope is -7.61 (-11.81 to -3.41) at ope
+11.81,True,2,alone the band-fixed-effects slope is -7.61 (-11.81 to -3.41) at open plus 3
+3.41,True,3,band-fixed-effects slope is -7.61 (-11.81 to -3.41) at open plus 3 hours (3
+5.19,True,3,"to -0.48) at 6 hours (39 events), and -0.97 (-5.19 to +3.24) at 12 hours (5"
+3.24,True,2," at 6 hours (39 events), and -0.97 (-5.19 to +3.24) at 12 hours (53 events)"
+106,True,2," The live API still returns markets for only 106 of the 1,171 frozen even"
+1171,True,1,"PI still returns markets for only 106 of the 1,171 frozen events. For those"
+315,False,1, expected\_expiration\_time lies a median of 315 to 404 hours (13 to 17 d
+404,True,2,ed\_expiration\_time lies a median of 315 to 404 hours (13 to 17 days) af
+271,True,2,eduled start S from public schedule sources (271 of 291 events matched to
+291,True,2,start S from public schedule sources (271 of 291 events matched to one ga
+4387,True,2,"nus 1 hour and S plus 1 hour (Table A15). In 4,387 development contracts in"
+205,True,2,"able A15). In 4,387 development contracts in 205 events (126 baseball, 76"
+126,True,2,"n 4,387 development contracts in 205 events (126 baseball, 76 World Cup a"
+7.72,True,4,"FL), the net return of selling YES is -2.34 (-7.72 to +3.04) cents at S min"
+3.04,True,4,net return of selling YES is -2.34 (-7.72 to +3.04) cents at S minus 3 hour
+7.11,True,2,"2 to +3.04) cents at S minus 3 hours, -2.20 (-7.11 to +2.71) at S minus 1 h"
+2.71,True,3,"4) cents at S minus 3 hours, -2.20 (-7.11 to +2.71) at S minus 1 hour and +"
+4.84,True,2,-7.11 to +2.71) at S minus 1 hour and +0.09 (-4.84 to +5.02) at S plus 1 ho
+4.97,True,2,"4 to +5.02) at S plus 1 hour, against -0.06 (-4.97 to +4.85) at the registe"
+4.85,True,3,"2) at S plus 1 hour, against -0.06 (-4.97 to +4.85) at the registered test "
+0.96,True,4,"d know. The premium is small in this subset (+0.96, -2.11 to +4.03 at S min"
+3.35,True,6,"rder-size slope is positive at every anchor (+3.35, +0.65 to +6.04 at S min"
+6.04,True,2,"is positive at every anchor (+3.35, +0.65 to +6.04 at S minus 1 hour with p"
+2.29,True,3," minus 1 hour with price-band fixed effects; +2.29, -1.64 to +6.22 within e"
+1.64,True,2,"1 hour with price-band fixed effects; +2.29, -1.64 to +6.22 within event), "
+6.22,True,2,"th price-band fixed effects; +2.29, -1.64 to +6.22 within event), the oppos"
+5.44,True,1," --- | --- | | Registered | 12,521 | 6,825 | +5.44 \[+3.79, +7.09\] | -0.46"
+7.09,True,1,"Registered | 12,521 | 6,825 | +5.44 \[+3.79, +7.09\] | -0.46 \[-2.79, +1.88"
+2.49,True,1,".09\] | -0.46 \[-2.79, +1.88\] (n = 2,011) | -2.49 \[-4.05, -0.93\] (4,480;"
+4.05,True,1,"-0.46 \[-2.79, +1.88\] (n = 2,011) | -2.49 \[-4.05, -0.93\] (4,480; 470) | "
+4480,True,1,"1.88\] (n = 2,011) | -2.49 \[-4.05, -0.93\] (4,480; 470) | | 1 hour | 7,050"
+7050,True,1,"9 \[-4.05, -0.93\] (4,480; 470) | | 1 hour | 7,050 | 3,623 | +5.69 \[+3.31,"
+3623,True,1,"5, -0.93\] (4,480; 470) | | 1 hour | 7,050 | 3,623 | +5.69 \[+3.31, +8.06\]"
+5.69,True,1,"\] (4,480; 470) | | 1 hour | 7,050 | 3,623 | +5.69 \[+3.31, +8.06\] | -1.06"
+8.06,True,1," | | 1 hour | 7,050 | 3,623 | +5.69 \[+3.31, +8.06\] | -1.06 \[-4.37, +2.25"
+4.37,True,1,"0 | 3,623 | +5.69 \[+3.31, +8.06\] | -1.06 \[-4.37, +2.25\] (n = 1,030) | -"
+1030,True,1,"+3.31, +8.06\] | -1.06 \[-4.37, +2.25\] (n = 1,030) | -3.78 \[-6.06, -1.49\"
+6.06,True,2,"-1.06 \[-4.37, +2.25\] (n = 1,030) | -3.78 \[-6.06, -1.49\] (2,435; 260) | "
+1.49,True,4,"[-4.37, +2.25\] (n = 1,030) | -3.78 \[-6.06, -1.49\] (2,435; 260) | | 3 hou"
+2435,True,1,"2.25\] (n = 1,030) | -3.78 \[-6.06, -1.49\] (2,435; 260) | | 3 hours | 11,0"
+260,True,1,"(n = 1,030) | -3.78 \[-6.06, -1.49\] (2,435; 260) | | 3 hours | 11,032 | "
+11032,True,1," \[-6.06, -1.49\] (2,435; 260) | | 3 hours | 11,032 | 6,751 | +5.81 \[+4.16,"
+6751,True,1," -1.49\] (2,435; 260) | | 3 hours | 11,032 | 6,751 | +5.81 \[+4.16, +7.47\]"
+5.81,True,1," (2,435; 260) | | 3 hours | 11,032 | 6,751 | +5.81 \[+4.16, +7.47\] | -0.90"
+4.16,True,1," 260) | | 3 hours | 11,032 | 6,751 | +5.81 \[+4.16, +7.47\] | -0.90 \[-3.29"
+7.47,True,3," | 3 hours | 11,032 | 6,751 | +5.81 \[+4.16, +7.47\] | -0.90 \[-3.29, +1.48"
+3.29,True,1,"2 | 6,751 | +5.81 \[+4.16, +7.47\] | -0.90 \[-3.29, +1.48\] (n = 1,943) | -"
+4430,True,1,"1.48\] (n = 1,943) | -2.25 \[-3.75, -0.74\] (4,430; 464) | | 6 hours | 9,94"
+464,True,1,"(n = 1,943) | -2.25 \[-3.75, -0.74\] (4,430; 464) | | 6 hours | 9,943 | 6"
+9943,True,1," \[-3.75, -0.74\] (4,430; 464) | | 6 hours | 9,943 | 6,527 | +5.30 \[+3.57,"
+6527,True,1,", -0.74\] (4,430; 464) | | 6 hours | 9,943 | 6,527 | +5.30 \[+3.57, +7.02\]"
+7.02,True,1,"| | 6 hours | 9,943 | 6,527 | +5.30 \[+3.57, +7.02\] | -0.25 \[-2.76, +2.26"
+2.76,True,1,"3 | 6,527 | +5.30 \[+3.57, +7.02\] | -0.25 \[-2.76, +2.26\] (n = 1,869) | -"
+2.26,True,1,"27 | +5.30 \[+3.57, +7.02\] | -0.25 \[-2.76, +2.26\] (n = 1,869) | -0.51 \["
+1869,True,1,"+3.57, +7.02\] | -0.25 \[-2.76, +2.26\] (n = 1,869) | -0.51 \[-1.85, +0.82\"
+4167,True,1,"2.26\] (n = 1,869) | -0.51 \[-1.85, +0.82\] (4,167; 429) |  *Notes: The reg"
+429,True,1,"(n = 1,869) | -0.51 \[-1.85, +0.82\] (4,167; 429) |  *Notes: The register"
+3.16,True,2," May 2026, May to June 2026), the slopes are -3.16 (-5.97 to -0.34), -3.63 "
+5.97,True,2,"26, May to June 2026), the slopes are -3.16 (-5.97 to -0.34), -3.63 (-6.49 "
+0.34,True,3,"o June 2026), the slopes are -3.16 (-5.97 to -0.34), -3.63 (-6.49 to -0.77)"
+3.63,True,1,"026), the slopes are -3.16 (-5.97 to -0.34), -3.63 (-6.49 to -0.77) and -1."
+6.49,True,1,"he slopes are -3.16 (-5.97 to -0.34), -3.63 (-6.49 to -0.77) and -1.84 (-4."
+1.84,True,1,"(-5.97 to -0.34), -3.63 (-6.49 to -0.77) and -1.84 (-4.17 to +0.49), and wi"
+4.17,True,2,"to -0.34), -3.63 (-6.49 to -0.77) and -1.84 (-4.17 to +0.49), and with mont"
+3.01,True,2,and with month fixed effects the estimate is -3.01 (-4.51 to -1.51). Nor do
+4.51,True,1,h month fixed effects the estimate is -3.01 (-4.51 to -1.51). Nor does the 
+7.42,True,3,"e Trump estimate is larger after the window (-7.42) than inside it (-3.92),"
+3.92,True,4,"ger after the window (-7.42) than inside it (-3.92), and excluding the wind"
+6.66,True,4,"e it (-3.92), and excluding the window gives -6.66 against -5.59 overall. B"
+7.79,True,1,"tes are -2.69 (2025 Q4), -4.21 (2026 Q1) and -7.79 (2026 Q2; -11.88 to -3.7"
+11.88,True,1,"025 Q4), -4.21 (2026 Q1) and -7.79 (2026 Q2; -11.88 to -3.70). The result is"
+3.7,True,5,4.21 (2026 Q1) and -7.79 (2026 Q2; -11.88 to -3.70). The result is not conc
+9.15,True,2,rch (Table A8). The Trump estimate is -4.71 (-9.15 to -0.26; 51 events) ins
+11.73,True,2,vents) inside the extended window and -7.72 (-11.73 to -3.70; 44 events) aft
+6.68,True,3,"2 (-11.73 to -3.70; 44 events) after it, and -6.68 excluding the window, so"
+10.04,True,4," Trump series, before the window | -3.96 | \[-10.04, +2.11\] | | Trump serie"
+9.29,True,2,"(December 2025 to February 2026) | -3.92 | \[-9.29, +1.45\] | | Trump serie"
+1022,True,3," +1.45\] | | Trump series, after the window (1,022 contracts, 61 events) | "
+10.95,True,2,"dow (1,022 contracts, 61 events) | -7.42 | \[-10.95, -3.89\] | | Trump serie"
+3.89,True,2,"22 contracts, 61 events) | -7.42 | \[-10.95, -3.89\] | | Trump series, excl"
+9.74,True,2,"ump series, excluding the window | -6.66 | \[-9.74, -3.59\] | | Other serie"
+3.59,True,5,"ies, excluding the window | -6.66 | \[-9.74, -3.59\] | | Other series, afte"
+265,True,3,"r series, after the window (2,002 contracts, 265 events) | -0.28 | \[-2.1"
+0.28,True,2,"r the window (2,002 contracts, 265 events) | -0.28 | \[-2.15, +1.58\] | | A"
+2.57,True,2,".58\] | | All series, excluding the window | -2.57 | \[-4.27, -0.86\] |  *N"
+349,True,3,"by event. Contracts and events: Trump before 349 and 35, inside 451 and 3"
+1371,True,2,"34, after 1,022 and 61, excluding the window 1,371 and 96; other series aft"
+3591,True,2,"002 and 265; all series excluding the window 3,591 and 389. Exploratory.*  "
+389,True,3,"5; all series excluding the window 3,591 and 389. Exploratory.*  ### 6.4 "
+0.89,True,3,"1 + age) leaves the slope at -2.44 (-3.98 to -0.89), with a coefficient on "
+0.61,True,6,".89), with a coefficient on age of +0.00 (SE 0.61). The rebuilt last order"
+9035,True,1,"hes the registered price for 99.9 percent of 9,035 contracts.  **Table 14. "
+5.92,True,1,"88\] (4,481) | | 60 minutes | +1.69 \[-2.53, +5.92\] (546) | -0.57 \[-3.01,"
+546,True,1,"81) | | 60 minutes | +1.69 \[-2.53, +5.92\] (546) | -0.57 \[-3.01, +1.86\"
+1842,True,1,".53, +5.92\] (546) | -0.57 \[-3.01, +1.86\] (1,842) | -0.06 \[-2.16, +2.05\"
+2.05,True,3,"57 \[-3.01, +1.86\] (1,842) | -0.06 \[-2.16, +2.05\] (2,388) | -2.48 \[-4.1"
+2388,True,1,"1, +1.86\] (1,842) | -0.06 \[-2.16, +2.05\] (2,388) | -2.48 \[-4.15, -0.82\"
+4.15,True,1,") | -0.06 \[-2.16, +2.05\] (2,388) | -2.48 \[-4.15, -0.82\] (4,268) | | 30 "
+4268,True,1,"6, +2.05\] (2,388) | -2.48 \[-4.15, -0.82\] (4,268) | | 30 minutes | +1.60 "
+1.6,True,2,"48 \[-4.15, -0.82\] (4,268) | | 30 minutes | +1.60 \[-2.78, +5.97\] (508) |"
+2.78,True,1,"15, -0.82\] (4,268) | | 30 minutes | +1.60 \[-2.78, +5.97\] (508) | -0.33 \"
+0.33,True,2," 30 minutes | +1.60 \[-2.78, +5.97\] (508) | -0.33 \[-2.87, +2.22\] (1,708)"
+2.87,True,3,"tes | +1.60 \[-2.78, +5.97\] (508) | -0.33 \[-2.87, +2.22\] (1,708) | +0.11"
+1708,True,1,".78, +5.97\] (508) | -0.33 \[-2.87, +2.22\] (1,708) | +0.11 \[-2.08, +2.31\"
+2.08,True,1,") | -0.33 \[-2.87, +2.22\] (1,708) | +0.11 \[-2.08, +2.31\] (2,216) | -2.88"
+2.31,True,4,"33 \[-2.87, +2.22\] (1,708) | +0.11 \[-2.08, +2.31\] (2,216) | -2.88 \[-4.6"
+2216,True,1,"7, +2.22\] (1,708) | +0.11 \[-2.08, +2.31\] (2,216) | -2.88 \[-4.60, -1.17\"
+2.88,True,2,"] (1,708) | +0.11 \[-2.08, +2.31\] (2,216) | -2.88 \[-4.60, -1.17\] (4,022)"
+4.6,True,1,") | +0.11 \[-2.08, +2.31\] (2,216) | -2.88 \[-4.60, -1.17\] (4,022) | | 15 "
+1.17,True,2,"11 \[-2.08, +2.31\] (2,216) | -2.88 \[-4.60, -1.17\] (4,022) | | 15 minutes"
+4022,True,1,"8, +2.31\] (2,216) | -2.88 \[-4.60, -1.17\] (4,022) | | 15 minutes | +0.99 "
+448,True,1,"22) | | 15 minutes | +0.99 \[-3.50, +5.47\] (448) | -1.00 \[-3.71, +1.72\"
+1500,True,1,".50, +5.47\] (448) | -1.00 \[-3.71, +1.72\] (1,500) | -0.54 \[-2.87, +1.78\"
+0.54,True,6,"7\] (448) | -1.00 \[-3.71, +1.72\] (1,500) | -0.54 \[-2.87, +1.78\] (1,948)"
+1.78,True,3,"00 \[-3.71, +1.72\] (1,500) | -0.54 \[-2.87, +1.78\] (1,948) | -2.96 \[-4.8"
+3614,True,1,"7, +1.78\] (1,948) | -2.96 \[-4.85, -1.07\] (3,614) |  *Notes: Contract cou"
+0.108,True,1,nt. Series-level wild bootstrap p-values are 0.108 for H2 and 0.621 for P1B
+0.621,True,1,"wild bootstrap p-values are 0.108 for H2 and 0.621 for P1B, with effective "
+7.4,True,1,"ective numbers of series clusters of 4.5 and 7.4, so they are rough.  Two"
+0.55,True,1," cents per 10-cent increase (95% CI -1.85 to -0.55), and the two samples ag"
+0.011,True,1,"a Holm correction: the smallest raw p-value, 0.011, is in the 75-90 cent ba"
+0.109,True,1,"d of Study 2B, with a Holm-adjusted value of 0.109. Second, in the pooled S"
+2447,True,1," 1 (H2) and Study 2B (P1B) taker-NO samples (2,447 contracts with order-flo"
+4.64,True,3,"eatures), the net return from selling YES is +4.64 cents (+1.35 to +7.93) i"
+1.35,True,1, net return from selling YES is +4.64 cents (+1.35 to +7.93) in the smalles
+7.93,True,1,rn from selling YES is +4.64 cents (+1.35 to +7.93) in the smallest tercile
+3.37,True,4,"ze, -2.48 (-5.96 to +1.00) in the middle and -3.37 (-6.61 to -0.13) in the "
+6.61,True,1,48 (-5.96 to +1.00) in the middle and -3.37 (-6.61 to -0.13) in the largest
+1.68,True,3,large orders; the point estimates are -0.31 (-1.68 to +1.07) for small orde
+1.11,True,2, -0.31 (-1.68 to +1.07) for small orders and +1.11 (-0.54 to +2.77) for lar
+3.86,True,5,rinking it. Within event the slope is -1.63 (-3.86 to +0.61) with the flow 
+0.8,True,6,"rs the within-event slope is -2.74 (-4.69 to -0.80) with 1 to 10, -1.00 (-5"
+5.35,True,3," -2.74 (-4.69 to -0.80) with 1 to 10, -1.00 (-5.35 to +3.35) with 11 to 37 "
+3.67,True,4,"10, -1.00 (-5.35 to +3.35) with 11 to 37 and +3.67 (-1.85 to +9.19) with 38"
+9.19,True,3," to +3.35) with 11 to 37 and +3.67 (-1.85 to +9.19) with 38 or more, but fi"
+0.37,True,4,ut finer bins do not show a steady gradient: -0.37 (-4.42 to +3.68) with 1 
+4.42,True,2,r bins do not show a steady gradient: -0.37 (-4.42 to +3.68) with 1 earlier
+6.95,True,2,"-4.42 to +3.68) with 1 earlier order, -0.82 (-6.95 to +5.31) with 2, +0.47 "
+5.31,True,2,"+3.68) with 1 earlier order, -0.82 (-6.95 to +5.31) with 2, +0.47 (-4.63 to"
+0.47,True,7,"arlier order, -0.82 (-6.95 to +5.31) with 2, +0.47 (-4.63 to +5.57) with 3 "
+4.63,True,2,"order, -0.82 (-6.95 to +5.31) with 2, +0.47 (-4.63 to +5.57) with 3 to 5, -"
+5.57,True,2,".82 (-6.95 to +5.31) with 2, +0.47 (-4.63 to +5.57) with 3 to 5, -4.34 (-9."
+4.34,True,2," with 2, +0.47 (-4.63 to +5.57) with 3 to 5, -4.34 (-9.20 to +0.52) with 6 "
+9.2,True,2,", +0.47 (-4.63 to +5.57) with 3 to 5, -4.34 (-9.20 to +0.52) with 6 to 10 a"
+0.52,True,2,"-4.63 to +5.57) with 3 to 5, -4.34 (-9.20 to +0.52) with 6 to 10 and +0.47 "
+2.92,True,3,.34 (-9.20 to +0.52) with 6 to 10 and +0.47 (-2.92 to +3.86) with 11 or mor
+1.09,True,6,"h the log of the number of earlier orders is +1.09 (+0.02 to +2.15), and wi"
+0.02,True,3,"og of the number of earlier orders is +1.09 (+0.02 to +2.15), and with at l"
+0.32,True,2,"number of earlier orders is not significant (-0.32, -1.40 to +0.76). Poolin"
+3.26,True,2,"ump series carry more of it than the others (-3.26, -5.64 to -0.88, against"
+3.21,True,5,"thers (-3.26, -5.64 to -0.88, against -1.61, -3.21 to +0.00) (Table A16). T"
+2.59,True,2,"1, -3.21 to +0.00) (Table A16). The slope is -2.59 (-4.52 to -0.67) among c"
+4.52,True,2,1 to +0.00) (Table A16). The slope is -2.59 (-4.52 to -0.67) among contract
+0.67,True,4,0) (Table A16). The slope is -2.59 (-4.52 to -0.67) among contracts with no
+6.89,True,2," those with one (interaction +3.21, -0.47 to +6.89). A thin-market artifact"
+5.95,True,2,tracts) has a coefficient of +3.40 (+0.85 to +5.95) on the premium (Table A
+3.49,True,4,"n the confirmation sample is -0.61 (-4.70 to +3.49), against -4.07 (-7.74 t"
+3.95,True,2,"rst open and last close, it is +0.40 against -3.95. The held-out developmen"
+3.19,True,2,"is significant (the confirmation sample's is +3.19, -2.31 to +8.69), so the"
+8.69,True,2,"the confirmation sample's is +3.19, -2.31 to +8.69), so the data are consis"
+520,True,3,doi:10.5281/zenodo.24446207). At the planned 520 events the primary test 
+0.59,True,2,e the two Trump series the held-out slope is -0.59 (standard error 1.16 in 
+317,True,1,"d-out slope is -0.59 (standard error 1.16 in 317 events), so at about 376"
+376,True,1,"ndard error 1.16 in 317 events), so at about 376 planned events the minim"
+7.3,True,1,depending on the assumed heterogeneity.  ### 7.3 Limitations  **Measureme
+2.64,True,2,"he H1 estimate from +0.46 to +0.72 (-1.21 to +2.64; 2,099 contracts in 160 "
+1000,True,2," supply quotes, but it collected none of its 1,000 target contracts in near"
+9000,True,2,"none of its 1,000 target contracts in nearly 9,000 cycles and was closed on"
+0.78,True,2," --- | | Series: KXBERNIEMENTION | 38 | 10 | +0.78 | \[-10.88, +12.43\] | n"
+10.88,True,1,"eries: KXBERNIEMENTION | 38 | 10 | +0.78 | \[-10.88, +12.43\] | not shown (u"
+12.43,True,1,"XBERNIEMENTION | 38 | 10 | +0.78 | \[-10.88, +12.43\] | not shown (under 20 "
+11.2,True,1,"ies: KXHEARINGMENTION | 106 | 29 | -0.49 | \[-11.20, +10.22\] | 0.525 | | Se"
+10.22,True,1,"EARINGMENTION | 106 | 29 | -0.49 | \[-11.20, +10.22\] | 0.525 | | Series: KX"
+0.525,True,1,"ON | 106 | 29 | -0.49 | \[-11.20, +10.22\] | 0.525 | | Series: KXMAMDANIMEN"
+136,True,1,".22\] | 0.525 | | Series: KXMAMDANIMENTION | 136 | 48 | +1.98 | \[-5.64, "
+1.98,True,2,"25 | | Series: KXMAMDANIMENTION | 136 | 48 | +1.98 | \[-5.64, +9.61\] | 0.3"
+0.308,True,1,"TION | 136 | 48 | +1.98 | \[-5.64, +9.61\] | 0.308 | | Series: KXMENTION | "
+11.75,True,1," | | Series: KXMENTION | 84 | 23 | -0.67 | \[-11.75, +10.42\] | 0.551 | | Se"
+10.42,True,1,"ies: KXMENTION | 84 | 23 | -0.67 | \[-11.75, +10.42\] | 0.551 | | Series: KX"
+0.551,True,1,"ION | 84 | 23 | -0.67 | \[-11.75, +10.42\] | 0.551 | | Series: KXMLBMENTION"
+11.52,True,1," Series: KXMLBMENTION | 139 | 40 | -3.92 | \[-11.52, +3.68\] | 0.844 | | Ser"
+0.844,True,1,"ION | 139 | 40 | -3.92 | \[-11.52, +3.68\] | 0.844 | | Series: KXPOLITICSME"
+107,True,1,"68\] | 0.844 | | Series: KXPOLITICSMENTION | 107 | 36 | -4.44 | \[-11.76,"
+4.44,True,2,"4 | | Series: KXPOLITICSMENTION | 107 | 36 | -4.44 | \[-11.76, +2.89\] | 0."
+11.76,True,1,"es: KXPOLITICSMENTION | 107 | 36 | -4.44 | \[-11.76, +2.89\] | 0.892 | | Ser"
+2.89,True,1,"LITICSMENTION | 107 | 36 | -4.44 | \[-11.76, +2.89\] | 0.892 | | Series: KX"
+0.892,True,1,"ION | 107 | 36 | -4.44 | \[-11.76, +2.89\] | 0.892 | | Series: KXSECPRESSME"
+0.0021,True,1,"ION | 206 | 35 | +8.87 | \[+2.75, +14.99\] | 0.0021 | | Series: KXTRUMPMENTI"
+555,True,1,"4.99\] | 0.0021 | | Series: KXTRUMPMENTION | 555 | 80 | -2.52 | \[-7.55, "
+7.55,True,1,"eries: KXTRUMPMENTION | 555 | 80 | -2.52 | \[-7.55, +2.51\] | 0.836 | | Ser"
+2.51,True,3,"KXTRUMPMENTION | 555 | 80 | -2.52 | \[-7.55, +2.51\] | 0.836 | | Series: KX"
+0.836,True,1,"TION | 555 | 80 | -2.52 | \[-7.55, +2.51\] | 0.836 | | Series: KXTRUMPMENTI"
+262,True,1,"2.51\] | 0.836 | | Series: KXTRUMPMENTIONB | 262 | 45 | -6.68 | \[-14.73,"
+14.73,True,1,"ries: KXTRUMPMENTIONB | 262 | 45 | -6.68 | \[-14.73, +1.36\] | 0.952 | | Ser"
+0.952,True,1,"ONB | 262 | 45 | -6.68 | \[-14.73, +1.36\] | 0.952 | | Series: KXVANCEMENTI"
+103,True,1,"+1.36\] | 0.952 | | Series: KXVANCEMENTION | 103 | 27 | +2.41 | \[-8.94, "
+8.94,True,1,"eries: KXVANCEMENTION | 103 | 27 | +2.41 | \[-8.94, +13.75\] | 0.330 | | Se"
+13.75,True,1,"KXVANCEMENTION | 103 | 27 | +2.41 | \[-8.94, +13.75\] | 0.330 | | Series: KX"
+227,True,1,", +13.75\] | 0.330 | | Series: KXWCMENTION | 227 | 39 | +1.82 | \[-4.50, "
+1.82,True,1,"| 0.330 | | Series: KXWCMENTION | 227 | 39 | +1.82 | \[-4.50, +8.15\] | 0.2"
+8.15,True,1,"s: KXWCMENTION | 227 | 39 | +1.82 | \[-4.50, +8.15\] | 0.288 | | Horizon 1 "
+0.288,True,1,"TION | 227 | 39 | +1.82 | \[-4.50, +8.15\] | 0.288 | | Horizon 1 hour | 67 "
+4.19,True,1,".15\] | 0.288 | | Horizon 1 hour | 67 | 18 | +4.19 | \[-3.99, +12.37\] | no"
+3.99,True,1,"288 | | Horizon 1 hour | 67 | 18 | +4.19 | \[-3.99, +12.37\] | not shown (u"
+12.37,True,1," Horizon 1 hour | 67 | 18 | +4.19 | \[-3.99, +12.37\] | not shown (under 20 "
+985,True,1,"hown (under 20 events) | | Horizon 3 hours | 985 | 214 | -1.43 | \[-4.83,"
+214,True,1,"under 20 events) | | Horizon 3 hours | 985 | 214 | -1.43 | \[-4.83, +1.97"
+4.83,True,1," | | Horizon 3 hours | 985 | 214 | -1.43 | \[-4.83, +1.97\] | 0.797 | | Hor"
+0.797,True,1,"urs | 985 | 214 | -1.43 | \[-4.83, +1.97\] | 0.797 | | Horizon 6 hours | 96"
+963,True,1,"-4.83, +1.97\] | 0.797 | | Horizon 6 hours | 963 | 192 | -0.01 | \[-3.41,"
+192,True,1," +1.97\] | 0.797 | | Horizon 6 hours | 963 | 192 | -0.01 | \[-3.41, +3.39"
+3.39,True,1,"rizon 6 hours | 963 | 192 | -0.01 | \[-3.41, +3.39\] | 0.502 | | Incentive "
+0.502,True,1,"urs | 963 | 192 | -0.01 | \[-3.41, +3.39\] | 0.502 | | Incentive program ac"
+131,True,2,".39\] | 0.502 | | Incentive program active | 131 | 22 | +1.70 | \[-8.31, "
+8.31,True,1,"entive program active | 131 | 22 | +1.70 | \[-8.31, +11.72\] | 0.362 | | No"
+11.72,True,1,"program active | 131 | 22 | +1.70 | \[-8.31, +11.72\] | 0.362 | | No program"
+0.362,True,1,"ive | 131 | 22 | +1.70 | \[-8.31, +11.72\] | 0.362 | | No program | 1,884 |"
+1884,True,1,"| \[-8.31, +11.72\] | 0.362 | | No program | 1,884 | 404 | -0.72 | \[-3.13,"
+0.725,True,1,"m | 1,884 | 404 | -0.72 | \[-3.13, +1.68\] | 0.725 |  *Notes: The plan pre-"
+426,True,1,rs holds the other six series. Events add to 426 in the incentive split b
+256,True,2,"enodo.24410400, registered 03:03:34 UTC; SHA-256 1b8ddafa910b6a6ffe7c2b2a"
+109,False,1, | Project backups and replication package | 109 files: 3280cfccd8d4fcaf9
+111,True,2,0cd1ab9854b847869031cedcd2220c3e8059e513d65; 111 files: 821db7cd8c0d79197
+127,True,1,"d58354ffb73c397069; replication package zip (127 files, 4.2 MB, built 202"
+373719,False,1,on 8; all versions 10.5281/zenodo.24427720): 3737190bfba5430618b7b006e985c63
+0.661,True,1,"s | 2,193 | 160 | +1.39 | \[-2.94, +5.71\] | 0.661 | | (b) Leave out KXBERN"
+2175,True,1," | 0.661 | | (b) Leave out KXBERNIEMENTION | 2,175 | 158 | +0.48 | \[-1.44,"
+158,True,1," | | (b) Leave out KXBERNIEMENTION | 2,175 | 158 | +0.48 | \[-1.44, +2.41"
+1.44,True,2,"ut KXBERNIEMENTION | 2,175 | 158 | +0.48 | \[-1.44, +2.41\] | 0.684 | | (b)"
+0.684,True,1,"N | 2,175 | 158 | +0.48 | \[-1.44, +2.41\] | 0.684 | | (b) Leave out KXFOXN"
+2185,True,1,"| 0.684 | | (b) Leave out KXFOXNEWSMENTION | 2,185 | 159 | +0.38 | \[-1.52,"
+0.38,True,3,") Leave out KXFOXNEWSMENTION | 2,185 | 159 | +0.38 | \[-1.52, +2.29\] | 0.6"
+0.655,True,1,"N | 2,185 | 159 | +0.38 | \[-1.52, +2.29\] | 0.655 | | (b) Leave out KXHEAR"
+144,True,1,"| | (b) Leave out KXHEARINGMENTION | 2,033 | 144 | 0.00 | \[-2.05, +2.04\"
+2.04,True,2,"ARINGMENTION | 2,033 | 144 | 0.00 | \[-2.05, +2.04\] | 0.497 | | (b) Leave "
+0.497,True,1,"ON | 2,033 | 144 | 0.00 | \[-2.05, +2.04\] | 0.497 | | (b) Leave out KXMAMD"
+132,True,1,"| | (b) Leave out KXMAMDANIMENTION | 1,989 | 132 | +0.97 | \[-1.04, +2.98"
+1.04,True,2,"t KXMAMDANIMENTION | 1,989 | 132 | +0.97 | \[-1.04, +2.98\] | 0.828 | | (b)"
+2.98,True,2,"DANIMENTION | 1,989 | 132 | +0.97 | \[-1.04, +2.98\] | 0.828 | | (b) Leave "
+0.828,True,1,"N | 1,989 | 132 | +0.97 | \[-1.04, +2.98\] | 0.828 | | (b) Leave out KXMLBM"
+2176,True,1,"8\] | 0.828 | | (b) Leave out KXMLBMENTION | 2,176 | 155 | +0.44 | \[-1.47,"
+2.35,True,2,"XMLBMENTION | 2,176 | 155 | +0.44 | \[-1.47, +2.35\] | 0.681 | | (b) Leave "
+0.681,True,1,"N | 2,176 | 155 | +0.44 | \[-1.47, +2.35\] | 0.681 | | (b) Leave out KXPOLI"
+2129,True,1," 0.681 | | (b) Leave out KXPOLITICSMENTION | 2,129 | 151 | +0.54 | \[-1.38,"
+151,True,2," | (b) Leave out KXPOLITICSMENTION | 2,129 | 151 | +0.54 | \[-1.38, +2.46"
+0.71,True,1,"N | 2,129 | 151 | +0.54 | \[-1.38, +2.46\] | 0.710 | | (b) Leave out KXSECP"
+2139,True,1," 0.710 | | (b) Leave out KXSECPRESSMENTION | 2,139 | 157 | +0.57 | \[-1.36,"
+157,True,1," | (b) Leave out KXSECPRESSMENTION | 2,139 | 157 | +0.57 | \[-1.36, +2.50"
+1358,True,1,"] | 0.720 | | (b) Leave out KXTRUMPMENTION | 1,358 | 115 | -0.68 | \[-3.10,"
+115,True,1,"0 | | (b) Leave out KXTRUMPMENTION | 1,358 | 115 | -0.68 | \[-3.10, +1.74"
+0.298,True,1,"N | 1,358 | 115 | -0.68 | \[-3.10, +1.74\] | 0.298 | | (b) Leave out KXTRUM"
+1837,True,1," | 0.298 | | (b) Leave out KXTRUMPMENTIONB | 1,837 | 140 | +0.36 | \[-1.73,"
+140,True,1," | | (b) Leave out KXTRUMPMENTIONB | 1,837 | 140 | +0.36 | \[-1.73, +2.45"
+1.73,True,2,"ut KXTRUMPMENTIONB | 1,837 | 140 | +0.36 | \[-1.73, +2.45\] | 0.631 | | (b)"
+2.45,True,2,"UMPMENTIONB | 1,837 | 140 | +0.36 | \[-1.73, +2.45\] | 0.631 | | (b) Leave "
+0.631,True,1,"B | 1,837 | 140 | +0.36 | \[-1.73, +2.45\] | 0.631 | | (b) Leave out KXVANC"
+1832,True,1,"] | 0.631 | | (b) Leave out KXVANCEMENTION | 1,832 | 137 | +1.16 | \[-0.84,"
+137,True,1,"1 | | (b) Leave out KXVANCEMENTION | 1,832 | 137 | +1.16 | \[-0.84, +3.16"
+0.868,True,1,"N | 1,832 | 137 | +1.16 | \[-0.84, +3.16\] | 0.868 | | (b) Leave out KXWCME"
+152,True,1,".868 | | (b) Leave out KXWCMENTION | 2,077 | 152 | +0.49 | \[-1.49, +2.48"
+28.44,True,1,"r before the last close | 26 | 3 | +6.96 | \[-28.44, +42.36\] | not shown (u"
+42.36,True,1," the last close | 26 | 3 | +6.96 | \[-28.44, +42.36\] | not shown (under 20 "
+2.63,True,3," Test time 3 hours | 1,464 | 105 | -0.15 | \[-2.63, +2.34\] | 0.463 | | (c)"
+0.463,True,1,"s | 1,464 | 105 | -0.15 | \[-2.63, +2.34\] | 0.463 | | (c) Test time 6 hour"
+1.25,True,1,"(c) Test time 6 hours | 703 | 52 | +1.72 | \[-1.25, +4.69\] | 0.877 | | (c)"
+0.877,True,1,"ours | 703 | 52 | +1.72 | \[-1.25, +4.69\] | 0.877 | | (c) Sports broadcast"
+133,True,1," +4.69\] | 0.877 | | (c) Sports broadcasts | 133 | 13 | -0.14 | \[-7.33, "
+147,True,1,"| | (c) Political and media events | 2,060 | 147 | +0.48 | \[-1.51, +2.47"
+0.691,True,1,"s | 2,060 | 147 | +0.48 | \[-1.51, +2.47\] | 0.691 | | (d) Conditional logi"
+143,True,1,"Conditional logit, log-odds per SD | 2,060 | 143 | +0.036 | \[-0.082, +0."
+35.3,True,1, --- | --- | | KXBERNIEMENTION | 4.2 | 1.1 | 35.3 | 59.4 | | KXFOXNEWSMENT
+59.4,True,1,--- | | KXBERNIEMENTION | 4.2 | 1.1 | 35.3 | 59.4 | | KXFOXNEWSMENTION | 5
+13.5,True,1,.3 | 59.4 | | KXFOXNEWSMENTION | 5.1 | 1.3 | 13.5 | 80.1 | | KXHEARINGMENT
+80.1,True,1,.4 | | KXFOXNEWSMENTION | 5.1 | 1.3 | 13.5 | 80.1 | | KXHEARINGMENTION | 5
+58.6,True,1,1 | 1.3 | 13.5 | 80.1 | | KXHEARINGMENTION | 58.6 | 5.5 | 15.4 | 20.5 | | 
+15.4,True,1,5 | 80.1 | | KXHEARINGMENTION | 58.6 | 5.5 | 15.4 | 20.5 | | KXMAMDANIMENT
+20.5,True,1,1 | | KXHEARINGMENTION | 58.6 | 5.5 | 15.4 | 20.5 | | KXMAMDANIMENTION | 4
+41.6,True,1,6 | 5.5 | 15.4 | 20.5 | | KXMAMDANIMENTION | 41.6 | 6.7 | 38.3 | 13.4 | | 
+38.3,True,1,4 | 20.5 | | KXMAMDANIMENTION | 41.6 | 6.7 | 38.3 | 13.4 | | KXMLBMENTION 
+13.4,True,1,5 | | KXMAMDANIMENTION | 41.6 | 6.7 | 38.3 | 13.4 | | KXMLBMENTION | 2.5 |
+65.2,True,1,| 38.3 | 13.4 | | KXMLBMENTION | 2.5 | 3.1 | 65.2 | 29.1 | | KXPOLITICSMEN
+29.1,True,1,| 13.4 | | KXMLBMENTION | 2.5 | 3.1 | 65.2 | 29.1 | | KXPOLITICSMENTION | 
+29.8,True,1, | 3.1 | 65.2 | 29.1 | | KXPOLITICSMENTION | 29.8 | 6.9 | 41.7 | 21.6 | | 
+41.7,True,1, | 29.1 | | KXPOLITICSMENTION | 29.8 | 6.9 | 41.7 | 21.6 | | KXSECPRESSMEN
+21.6,True,2, | | KXPOLITICSMENTION | 29.8 | 6.9 | 41.7 | 21.6 | | KXSECPRESSMENTION | 
+13.6,True,2,| 41.7 | 21.6 | | KXSECPRESSMENTION | 61.4 | 13.6 | 18.2 | 6.8 | | KXTRUMP
+18.2,True,1,| 21.6 | | KXSECPRESSMENTION | 61.4 | 13.6 | 18.2 | 6.8 | | KXTRUMPMENTION
+6.8,True,2,| | KXSECPRESSMENTION | 61.4 | 13.6 | 18.2 | 6.8 | | KXTRUMPMENTION | 33.
+33.2,True,1,1.4 | 13.6 | 18.2 | 6.8 | | KXTRUMPMENTION | 33.2 | 8.9 | 21.6 | 36.3 | | 
+8.9,True,1,3.6 | 18.2 | 6.8 | | KXTRUMPMENTION | 33.2 | 8.9 | 21.6 | 36.3 | | KXTRUM
+36.3,True,2,6.8 | | KXTRUMPMENTION | 33.2 | 8.9 | 21.6 | 36.3 | | KXTRUMPMENTIONB | 36
+36.9,True,1,.2 | 8.9 | 21.6 | 36.3 | | KXTRUMPMENTIONB | 36.9 | 8.7 | 35.6 | 18.8 | | 
+8.7,True,1,9 | 21.6 | 36.3 | | KXTRUMPMENTIONB | 36.9 | 8.7 | 35.6 | 18.8 | | KXVANC
+35.6,True,1,.6 | 36.3 | | KXTRUMPMENTIONB | 36.9 | 8.7 | 35.6 | 18.8 | | KXVANCEMENTIO
+47.5,True,1,6.9 | 8.7 | 35.6 | 18.8 | | KXVANCEMENTION | 47.5 | 12.0 | 17.8 | 22.8 | |
+17.8,True,1,.6 | 18.8 | | KXVANCEMENTION | 47.5 | 12.0 | 17.8 | 22.8 | | KXWCMENTION |
+22.3,True,1, 47.5 | 12.0 | 17.8 | 22.8 | | KXWCMENTION | 22.3 | 15.2 | 36.3 | 26.3 |  
+26.3,True,1, 22.8 | | KXWCMENTION | 22.3 | 15.2 | 36.3 | 26.3 |  *Notes: The four cate
+3.82,True,1,"| | + gap | -2.41 \[-4.73, -0.10\] | -1.37 \[-3.82, +1.07\] | | + range | -"
+5.29,True,1,"-1.37 \[-3.82, +1.07\] | | + range | -3.04 \[-5.29, -0.79\] | -1.29 \[-3.70"
+5.76,True,1,"1.29 \[-3.70, +1.12\] | | + levels | -3.48 \[-5.76, -1.19\] | -1.54 \[-3.97"
+1.19,True,1,"-3.70, +1.12\] | | + levels | -3.48 \[-5.76, -1.19\] | -1.54 \[-3.97, +0.89"
+3465,True,1,"7, +0.84\] | | Sample with all four proxies (3,465 contracts, 411 events) |"
+411,True,1,"mple with all four proxies (3,465 contracts, 411 events) |  |  | | Size o"
+3.61,True,1,"contracts, 411 events) |  |  | | Size only | -3.61 \[-6.12, -1.09\] | -1.15"
+6.12,True,1,"s, 411 events) |  |  | | Size only | -3.61 \[-6.12, -1.09\] | -1.15 \[-3.77"
+3.77,True,4,"Size only | -3.61 \[-6.12, -1.09\] | -1.15 \[-3.77, +1.47\] | | + roll | -3"
+3.43,True,1,"1.09\] | -1.15 \[-3.77, +1.47\] | | + roll | -3.43 \[-5.96, -0.90\] | -1.14"
+4.12,True,1," all four | -3.13 \[-5.71, -0.54\] | -1.48 \[-4.12, +1.17\] |  *Notes: Prox"
+4.91,True,2,"+1.05 \[-0.74, +2.84\], range +2.63 \[+0.35, +4.91\], levels +0.14 \[-1.75,"
+1596,True,1,"5 \[-0.74, +2.84\] | | Taker-NO (Study 2B) | 1,596; 367 | -3.08 \[-5.96, -0"
+3.51,True,2," 2B) | 1,596; 367 | -3.08 \[-5.96, -0.20\] | -3.51 \[-6.59, -0.43\] | -0.65"
+6.59,True,1,",596; 367 | -3.08 \[-5.96, -0.20\] | -3.51 \[-6.59, -0.43\] | -0.65 \[-3.17"
+5225,True,1,"] | | Difference, taker-NO minus taker-YES | 5,225; 447 | +0.17 \[-3.22, +3"
+447,True,1,"ifference, taker-NO minus taker-YES | 5,225; 447 | +0.17 \[-3.22, +3.56\]"
+1490,True,1," --- | --- | --- | --- | | Open + 3 h | 139; 1,490 | 3.9; 35% | +14.15 \[+1"
+1129,True,1," | 3.9; 35% | +14.15 \[+10.44, +17.86\] (n = 1,129) | +0.87 \[-5.45, +7.19\"
+361,True,1,"\] (n = 1,129) | +0.87 \[-5.45, +7.19\] (n = 361) | -2.23 \[-4.80, +0.34\"
+2.23,True,3," 1,129) | +0.87 \[-5.45, +7.19\] (n = 361) | -2.23 \[-4.80, +0.34\] | -3.37"
+6.55,True,1,"(n = 361) | -2.23 \[-4.80, +0.34\] | -3.37 \[-6.55, -0.19\] | | Open + 6 h "
+1218,True,1," -3.37 \[-6.55, -0.19\] | | Open + 6 h | 93; 1,218 | 3.8; 38% | +10.64 \[+6"
+15.15,True,1,"6 h | 93; 1,218 | 3.8; 38% | +10.64 \[+6.13, +15.15\] (n = 877) | +0.40 \[-5"
+877,True,1,"8 | 3.8; 38% | +10.64 \[+6.13, +15.15\] (n = 877) | +0.40 \[-5.47, +6.28\"
+341,True,1,"15\] (n = 877) | +0.40 \[-5.47, +6.28\] (n = 341) | -3.47 \[-6.56, -0.39\"
+3.47,True,1," = 877) | +0.40 \[-5.47, +6.28\] (n = 341) | -3.47 \[-6.56, -0.39\] | -3.10"
+6.56,True,1,"| +0.40 \[-5.47, +6.28\] (n = 341) | -3.47 \[-6.56, -0.39\] | -3.10 \[-6.46"
+0.39,True,3," \[-5.47, +6.28\] (n = 341) | -3.47 \[-6.56, -0.39\] | -3.10 \[-6.46, +0.26"
+6.46,True,2,"(n = 341) | -3.47 \[-6.56, -0.39\] | -3.10 \[-6.46, +0.26\] | | Open + 12 h"
+1671,True,1,"3.10 \[-6.46, +0.26\] | | Open + 12 h | 123; 1,671 | 5.1; 18% | +6.70 \[+3."
+1190,True,1,"71 | 5.1; 18% | +6.70 \[+3.37, +10.04\] (n = 1,190) | -6.02 \[-11.21, -0.84"
+481,True,1,"] (n = 1,190) | -6.02 \[-11.21, -0.84\] (n = 481) | -1.66 \[-4.61, +1.28\"
+1.28,True,1,"\[-11.21, -0.84\] (n = 481) | -1.66 \[-4.61, +1.28\] | -0.86 \[-4.43, +2.71"
+4.43,True,1,"(n = 481) | -1.66 \[-4.61, +1.28\] | -0.86 \[-4.43, +2.71\] | | Open + 24 h"
+686,True,1,"-0.86 \[-4.43, +2.71\] | | Open + 24 h | 57; 686 | 3.6; 36% | +6.71 \[+0."
+13.33,True,1,"+ 24 h | 57; 686 | 3.6; 36% | +6.71 \[+0.09, +13.33\] (n = 490) | +5.06 \[-1"
+490,True,1,"86 | 3.6; 36% | +6.71 \[+0.09, +13.33\] (n = 490) | +5.06 \[-1.85, +11.97"
+196,True,1,"3\] (n = 490) | +5.06 \[-1.85, +11.97\] (n = 196) | -1.22 \[-5.27, +2.84\"
+1.22,True,1,"= 490) | +5.06 \[-1.85, +11.97\] (n = 196) | -1.22 \[-5.27, +2.84\] | -4.18"
+5.27,True,1," +5.06 \[-1.85, +11.97\] (n = 196) | -1.22 \[-5.27, +2.84\] | -4.18 \[-8.23"
+8.23,True,1,"(n = 196) | -1.22 \[-5.27, +2.84\] | -4.18 \[-8.23, -0.12\] |  *Notes: Test"
+0.12,True,2,"6) | -1.22 \[-5.27, +2.84\] | -4.18 \[-8.23, -0.12\] |  *Notes: Test price "
+972,True,1,"der-size slopes are for taker-YES contracts (972, 747, 1,038 and 416 contr"
+747,True,1,"ize slopes are for taker-YES contracts (972, 747, 1,038 and 416 contracts)"
+1038,True,1,"lopes are for taker-YES contracts (972, 747, 1,038 and 416 contracts). Trum"
+416,True,1,"for taker-YES contracts (972, 747, 1,038 and 416 contracts). Trump series"
+743,True,1," +1.45\] (451; 34) | -4.71 \[-9.15, -0.26\] (743; 51) | | Trump series, a"
+730,True,1,".89\] (1,022; 61) | -7.72 \[-11.73, -3.70\] (730; 44) | | Trump series, e"
+10.1,True,2,"-6.66 \[-9.74, -3.59\] (1,371; 96) | -6.68 \[-10.10, -3.27\] (1,079; 79) | |"
+1079,True,1,".59\] (1,371; 96) | -6.68 \[-10.10, -3.27\] (1,079; 79) | | Other series, a"
+2.14,True,1,"0.28 \[-2.15, +1.58\] (2,002; 265) | -0.14 \[-2.14, +1.85\] (1,610; 204) | "
+1610,True,1,".58\] (2,002; 265) | -0.14 \[-2.14, +1.85\] (1,610; 204) | | All series, ex"
+204,True,1,"2,002; 265) | -0.14 \[-2.14, +1.85\] (1,610; 204) | | All series, excludi"
+2.24,True,1,"ndow | -2.57 \[-4.27, -0.86\] (3,591; 389) | -2.24 \[-4.09, -0.39\] (2,907;"
+4.09,True,1,"2.57 \[-4.27, -0.86\] (3,591; 389) | -2.24 \[-4.09, -0.39\] (2,907; 311) | "
+2907,True,1,".86\] (3,591; 389) | -2.24 \[-4.09, -0.39\] (2,907; 311) |  *Notes: Contrac"
+311,True,1,"3,591; 389) | -2.24 \[-4.09, -0.39\] (2,907; 311) |  *Notes: Contracts an"
+0.95,True,2," | | Flow only |  | -0.31 \[-1.68, +1.07\] | +0.95 \[-0.56, +2.46\] | +1.11"
+5.26,True,1,"\[-0.54, +2.77\] | | Size and flow | -2.94 \[-5.26, -0.61\] | -0.38 \[-1.76"
+1.01,True,1,"ow | -2.94 \[-5.26, -0.61\] | -0.38 \[-1.76, +1.01\] | +0.87 \[-0.63, +2.38"
+0.63,True,1,", -0.61\] | -0.38 \[-1.76, +1.01\] | +0.87 \[-0.63, +2.38\] | +0.97 \[-0.68"
+2.62,True,4,"\] | +0.87 \[-0.63, +2.38\] | +0.97 \[-0.68, +2.62\] | | Size, flow and log"
+5.23,True,1,"62\] | | Size, flow and log volume | -2.41 \[-5.23, +0.41\] | -0.34 \[-1.73"
+0.41,True,1,"| Size, flow and log volume | -2.41 \[-5.23, +0.41\] | -0.34 \[-1.73, +1.05"
+0.62,True,1,", +0.41\] | -0.34 \[-1.73, +1.05\] | +0.89 \[-0.62, +2.40\] | +0.97 \[-0.67"
+0.66,True,1,"nt | -1.63 \[-3.86, +0.61\] | -0.79 \[-2.23, +0.66\] | +0.37 \[-1.24, +1.98"
+1.24,True,1,", +0.61\] | -0.79 \[-2.23, +0.66\] | +0.37 \[-1.24, +1.98\] | +0.57 \[-1.09"
+0.08,True,6," \[-3.37, +1.47\] | +3.40 \[+0.85, +5.95\] | +0.08 \[-2.47, +2.63\] | | Siz"
+1.23,True,2,"7, +2.63\] | | Size and flow, other series | -1.23 \[-3.85, +1.39\] | -0.39"
+3.85,True,2,"\] | | Size and flow, other series | -1.23 \[-3.85, +1.39\] | -0.39 \[-2.09"
+2.09,True,2,"er series | -1.23 \[-3.85, +1.39\] | -0.39 \[-2.09, +1.31\] | -0.37 \[-2.22"
+3.44,True,1,"\] | -0.37 \[-2.22, +1.48\] | +1.23 \[-0.98, +3.44\] | | Registered tercile"
+5.17,True,1,"4\] | | Registered tercile cutoffs | -2.93 \[-5.17, -0.68\] | +0.48 \[-0.96"
+1.92,True,1,"fs | -2.93 \[-5.17, -0.68\] | +0.48 \[-0.96, +1.92\] | +1.04 \[-0.58, +2.66"
+2.27,True,1,"\] | +1.04 \[-0.58, +2.66\] | +0.68 \[-0.90, +2.27\] |  *Notes: Flow is the"
+4.57,True,1, shown. The log volume coefficient is -1.07 (-4.57 to +2.42). Exploratory; 
+348,True,3,"- | --- | --- | --- | | Pair sample | 2,293; 348 | -3.54 \[-7.15, +0.07\]"
+2.65,True,1,",293; 348 | -2.40 \[-6.13, +1.33\] | +1.33 \[-2.65, +5.30\] | | No-pair sam"
+2188,True,1," +1.33 \[-2.65, +5.30\] | | No-pair sample | 2,188; 389 | -2.11 \[-3.76, -0"
+3.76,True,1,"\] | | No-pair sample | 2,188; 389 | -2.11 \[-3.76, -0.46\] | -2.59 \[-4.52"
+1543,True,2," | | Low activity (1 to 10 earlier orders) | 1,543; 329 | -1.63 \[-3.36, +0"
+329,True,2,"w activity (1 to 10 earlier orders) | 1,543; 329 | -1.63 \[-3.36, +0.09\]"
+3.36,True,5,"to 10 earlier orders) | 1,543; 329 | -1.63 \[-3.36, +0.09\] | -2.74 \[-4.69"
+1472,True,2,"69, -0.80\] | | Middle activity (11 to 37) | 1,472; 303 | -3.77 \[-7.47, -0"
+303,True,2,"80\] | | Middle activity (11 to 37) | 1,472; 303 | -3.77 \[-7.47, -0.08\]"
+1466,True,2,"35, +3.35\] | | High activity (38 or more) | 1,466; 229 | -2.56 \[-8.08, +2"
+229,True,3,"35\] | | High activity (38 or more) | 1,466; 229 | -2.56 \[-8.08, +2.97\]"
+8.08,True,2,"activity (38 or more) | 1,466; 229 | -2.56 \[-8.08, +2.97\] | +3.67 \[-1.85"
+2.97,True,2,"y (38 or more) | 1,466; 229 | -2.56 \[-8.08, +2.97\] | +3.67 \[-1.85, +9.19"
+130,True,2,"7 \[-1.85, +9.19\] | | Trump series | 1,822; 130 |  | -3.52 \[-6.62, -0.4"
+6.62,True,2,"] | | Trump series | 1,822; 130 |  | -3.52 \[-6.62, -0.42\] | | Other serie"
+2659,True,2," | -3.52 \[-6.62, -0.42\] | | Other series | 2,659; 340 |  | -0.98 \[-2.95,"
+340,True,2,"2 \[-6.62, -0.42\] | | Other series | 2,659; 340 |  | -0.98 \[-2.95, +0.9"
+5.41,True,1,"eraction, size × pair | 4,481; 470 | -1.60 \[-5.41, +2.20\] | +3.21 \[-0.47"
+6.37,True,1,.52) within event; adding drift gives -2.62 (-6.37 to +1.13) between events
+2390,True,1,"contracts, a median of 51 earlier orders and 2,390 contracts of earlier vol"
+201,True,1," no-pair sample has 29 percent, 7 orders and 201 contracts. Activity grou"
+725,True,1,"| --- | | Confirmation, any program record | 725; 71 | -0.61 \[-4.70, +3."
+776,True,1," record | 725; 71 | -0.61 \[-4.70, +3.49\] | 776; 90 | -4.07 \[-7.74, -0."
+534,True,1,"m active between first open and last close | 534; 50 | +0.40 \[-4.98, +5."
+4.98,True,1,"irst open and last close | 534; 50 | +0.40 \[-4.98, +5.79\] | 967; 111 | -3"
+967,True,1,"t close | 534; 50 | +0.40 \[-4.98, +5.79\] | 967; 111 | -3.95 \[-7.16, -0"
+7.16,True,1," +0.40 \[-4.98, +5.79\] | 967; 111 | -3.95 \[-7.16, -0.73\] | +4.17 \[-2.00"
+10.35,True,1,"11 | -3.95 \[-7.16, -0.73\] | +4.17 \[-2.00, +10.35\] | | Held-out developme"
+408,True,1,"| Held-out development, any program record | 408; 28 | -1.41 \[-8.92, +6."
+8.92,True,1,"ment, any program record | 408; 28 | -1.41 \[-8.92, +6.10\] | 4,073; 442 | "
+4073,True,1," record | 408; 28 | -1.41 \[-8.92, +6.10\] | 4,073; 442 | -1.96 \[-3.67, -0"
+442,True,3," | 408; 28 | -1.41 \[-8.92, +6.10\] | 4,073; 442 | -1.96 \[-3.67, -0.25\]"
+5.65,True,1,",073; 442 | -1.96 \[-3.67, -0.25\] | +1.44 \[-5.65, +8.53\] | | Held-out de"
+8.53,True,1,"42 | -1.96 \[-3.67, -0.25\] | +1.44 \[-5.65, +8.53\] | | Held-out developme"
+390,True,1,"] | | Held-out development, program active | 390; 26 | -1.21 \[-9.23, +6."
+9.23,True,1,"elopment, program active | 390; 26 | -1.21 \[-9.23, +6.80\] | 4,091; 444 | "
+4091,True,1," active | 390; 26 | -1.21 \[-9.23, +6.80\] | 4,091; 444 | -1.95 \[-3.65, -0"
+444,True,1," | 390; 26 | -1.21 \[-9.23, +6.80\] | 4,091; 444 | -1.95 \[-3.65, -0.25\]"
+3.65,True,1,"1.21 \[-9.23, +6.80\] | 4,091; 444 | -1.95 \[-3.65, -0.25\] | +1.40 \[-6.06"
+8.86,True,1,"44 | -1.95 \[-3.65, -0.25\] | +1.40 \[-6.06, +8.86\] |  *Notes: Coverage co"
+45.7,True,1,"csv). With any program record for the event, 45.7 percent of confirmation "
+33.7,True,1,"tween the event's first open and last close, 33.7 percent and 6.2 percent."
+1501,True,1,"and 6.2 percent. The confirmation sample has 1,501 contracts in 161 events "
+161,True,1,"e confirmation sample has 1,501 contracts in 161 events and the held-out "
+5.68,True,1,slopes in the confirmation sample are -1.80 (-5.68 to +2.09) and -3.11 (-6.
+3.11,True,1,mation sample are -1.80 (-5.68 to +2.09) and -3.11 (-6.67 to +0.45) under t
+6.67,True,1,sample are -1.80 (-5.68 to +2.09) and -3.11 (-6.67 to +0.45) under the firs
+266,True,1,"thin event | | --- | --- | --- | --- | | 1 | 266; 151 | +0.07 \[-2.90, +3"
+203,True,1,"90, +3.04\] | -0.37 \[-4.42, +3.68\] | | 2 | 203; 139 | -1.43 \[-6.21, +3"
+6.21,True,1," \[-4.42, +3.68\] | | 2 | 203; 139 | -1.43 \[-6.21, +3.35\] | -0.82 \[-6.95"
+498,True,1,"3.35\] | -0.82 \[-6.95, +5.31\] | | 3 to 5 | 498; 216 | -1.57 \[-5.36, +2"
+216,True,1,"] | -0.82 \[-6.95, +5.31\] | | 3 to 5 | 498; 216 | -1.57 \[-5.36, +2.22\]"
+5.36,True,1,".95, +5.31\] | | 3 to 5 | 498; 216 | -1.57 \[-5.36, +2.22\] | +0.47 \[-4.63"
+576,True,1,".22\] | +0.47 \[-4.63, +5.57\] | | 6 to 10 | 576; 229 | -3.14 \[-6.93, +0"
+6.93,True,1,"63, +5.57\] | | 6 to 10 | 576; 229 | -3.14 \[-6.93, +0.65\] | -4.34 \[-9.20"
+2938,True,1,"\] | -4.34 \[-9.20, +0.52\] | | 11 or more | 2,938; 355 | -3.59 \[-6.82, -0"
+6.82,True,2,"0.52\] | | 11 or more | 2,938; 355 | -3.59 \[-6.82, -0.36\] | +0.47 \[-2.92"
+4012,True,2,"\] | +0.47 \[-2.92, +3.86\] | | At least 3 | 4,012; 442 | -2.93 \[-5.02, -0"
+5.18,True,1,": slope at the median | 4,481; 470 | -2.70 \[-5.18, -0.23\] | +0.00 \[-2.43"
+2.43,True,1,",481; 470 | -2.70 \[-5.18, -0.23\] | +0.00 \[-2.43, +2.44\] | | Interaction"
+3.83,True,1,"en events | -2.44 \[-4.00, -0.88\] | -2.28 \[-3.83, -0.73\] | 6% | -1.46 \["
+3.42,True,2,"hin event | -1.81 \[-3.48, -0.14\] | -1.75 \[-3.42, -0.08\] | 3% | -1.30 \["
+0.22,True,2,"ts | -1.63 \[-3.36, +0.09\] | -1.50 \[-3.21, +0.22\] | 8% | -2.07 \[-4.21, "
+2.07,True,1,".36, +0.09\] | -1.50 \[-3.21, +0.22\] | 8% | -2.07 \[-4.21, +0.08\] | | 1 t"
+1.91,True,1,".69, -0.80\] | -2.70 \[-4.64, -0.77\] | 1% | -1.91 \[-4.11, +0.30\] | | 11 "
+4.11,True,1,"80\] | -2.70 \[-4.64, -0.77\] | 1% | -1.91 \[-4.11, +0.30\] | | 11 or more "
+0.83,True,1,"2, +3.86\] | +0.53 \[-2.88, +3.94\] | -13% | -0.83 \[-2.45, +0.78\] |  *Not"
+4.55,True,2,",881; 399 | -2.42 \[-4.65, -0.19\] | -1.79 \[-4.55, +0.96\] | | Taker-NO, p"
+273,True,2,"55, +0.96\] | | Taker-NO, pair sample | 964; 273 | -2.84 \[-7.81, +2.13\]"
+9.93,True,1," 964; 273 | -2.40 \[-7.37, +2.58\] | -3.49 \[-9.93, +2.95\] | | Taker-YES, "
+3257,True,3,"| Both sides, pair sample: taker-YES slope | 3,257; 370 | -3.70 \[-7.29, -0"
+370,True,3,"sides, pair sample: taker-YES slope | 3,257; 370 | -3.70 \[-7.29, -0.11\]"
+7.29,True,2,"mple: taker-YES slope | 3,257; 370 | -3.70 \[-7.29, -0.11\] | +1.97 \[-1.51"
+5.6,True,1," controls: difference | 3,257; 370 | +0.43 \[-5.60, +6.47\] | -6.46 \[-10.8"
+6.47,True,1,"ls: difference | 3,257; 370 | +0.43 \[-5.60, +6.47\] | -6.46 \[-10.89, -2.0"
+10.89,True,1,",257; 370 | +0.43 \[-5.60, +6.47\] | -6.46 \[-10.89, -2.03\] |  *Notes: The "
+1.65,True,1,"odel it is +3.02 (+1.05 to +5.00) and +0.93 (-1.65 to +3.50) for taker-YES,"
+5.38,True,1,ference is -1.39 (-4.91 to +2.13) and -1.88 (-5.38 to +1.63). A bid-side sp
+738,True,1," --- | --- | --- | --- | | S minus 3 hours | 738; 63 | +2.05 \[-1.09, +5."
+299,True,1,"3 hours | 738; 63 | +2.05 \[-1.09, +5.19\] | 299; 61 | -2.34 \[-7.72, +3."
+2.67,True,1,"+5.19\] | 299; 61 | -2.34 \[-7.72, +3.04\] | +2.67 \[-0.12, +5.47\] | +3.36"
+6.87,True,1,"\] | +2.67 \[-0.12, +5.47\] | +3.36 \[-0.16, +6.87\] | | S minus 1 hour | 7"
+749,True,1," +3.36 \[-0.16, +6.87\] | | S minus 1 hour | 749; 65 | +0.96 \[-2.11, +4."
+352,True,1," 1 hour | 749; 65 | +0.96 \[-2.11, +4.03\] | 352; 64 | -2.20 \[-7.11, +2."
+750,True,1,"| +2.29 \[-1.64, +6.22\] | | S plus 1 hour | 750; 73 | +2.74 \[-0.08, +5."
+5.55,True,1,"| | S plus 1 hour | 750; 73 | +2.74 \[-0.08, +5.55\] | 343; 72 | +0.09 \[-4"
+780,True,1," \[-2.31, +4.44\] | | Registered test time | 780; 100 | +2.87 \[-0.11, +5"
+5.85,True,1,"stered test time | 780; 100 | +2.87 \[-0.11, +5.85\] | 366; 80 | -0.06 \[-4"
+366,True,1,"t time | 780; 100 | +2.87 \[-0.11, +5.85\] | 366; 80 | -0.06 \[-4.97, +4."
+1.94,True,2,"+5.85\] | 366; 80 | -0.06 \[-4.97, +4.85\] | +1.94 \[-0.64, +4.53\] | +2.22"
+4.53,True,1,"80 | -0.06 \[-4.97, +4.85\] | +1.94 \[-0.64, +4.53\] | +2.22 \[-1.67, +6.11"
+1.67,True,1,", +4.85\] | +1.94 \[-0.64, +4.53\] | +2.22 \[-1.67, +6.11\] |  *Notes: The "
+688,True,1,"taker-YES last orders with an earlier order (688, 702, 684 and 736 contrac"
+702,True,1,"-YES last orders with an earlier order (688, 702, 684 and 736 contracts in"
+684,True,1,"last orders with an earlier order (688, 702, 684 and 736 contracts in 62,"
+736,True,1,"ers with an earlier order (688, 702, 684 and 736 contracts in 62, 65, 70 "
+15.8,True,1,"ian gap from S to the realized last close is 15.8 hours for baseball, 13.6"
+8.51,True,1,"er-YES | Trump series | 1,822; 130 | -5.67 \[-8.51, -2.83\] | -3.52 \[-6.62"
+2.83,True,1,"| Trump series | 1,822; 130 | -5.67 \[-8.51, -2.83\] | -3.52 \[-6.62, -0.42"
+2.17,True,2,"acts | 6,362; 488 | -2.51 \[-3.85, -1.16\] | -2.17 \[-3.51, -0.82\] | | Poo"
+5688,True,1,"ed, both sides | At least 3 earlier orders | 5,688; 458 | -3.36 \[-5.09, -1"
+458,True,1,"h sides | At least 3 earlier orders | 5,688; 458 | -3.36 \[-5.09, -1.63\]"
+2202,True,1,"ooled, both sides | 1 to 10 earlier orders | 2,202; 354 | -1.78 \[-3.33, -0"
+354,True,1,"both sides | 1 to 10 earlier orders | 2,202; 354 | -1.78 \[-3.33, -0.22\]"
+3.33,True,1," to 10 earlier orders | 2,202; 354 | -1.78 \[-3.33, -0.22\] | -2.50 \[-4.07"
+2114,True,1,"oled, both sides | 11 to 37 earlier orders | 2,114; 323 | -2.98 \[-6.33, +0"
+323,True,1,"oth sides | 11 to 37 earlier orders | 2,114; 323 | -2.98 \[-6.33, +0.38\]"
+6.33,True,1," to 37 earlier orders | 2,114; 323 | -2.98 \[-6.33, +0.38\] | -1.07 \[-4.78"
+4.78,True,1,",114; 323 | -2.98 \[-6.33, +0.38\] | -1.07 \[-4.78, +2.64\] | | Pooled, bot"
+248,True,1,"h sides | 38 or more earlier orders | 2,046; 248 | -3.79 \[-8.12, +0.54\]"
+8.12,True,1,"r more earlier orders | 2,046; 248 | -3.79 \[-8.12, +0.54\] | -0.24 \[-5.03"
+5.03,True,1,",046; 248 | -3.79 \[-8.12, +0.54\] | -0.24 \[-5.03, +4.55\] | | Pooled, bot"
+2601,True,1,"55\] | | Pooled, both sides | Trump series | 2,601; 131 | -4.86 \[-7.29, -2"
+4.86,True,1,"ed, both sides | Trump series | 2,601; 131 | -4.86 \[-7.29, -2.44\] | -3.26"
+3761,True,1,"88\] | | Pooled, both sides | Other series | 3,761; 357 | -0.94 \[-2.47, +0"
+357,True,1,"| Pooled, both sides | Other series | 3,761; 357 | -0.94 \[-2.47, +0.59\]"
+0.252,True,1,"ump series | 9 | -0.76 (-3.48 to +1.96) |  | 0.252 |  | | Pooled, both side"
+4.25,True,1,", without the two Trump series | 10 | -1.78 (-4.25 to +0.69) |  | 0.008 |  "
+0.008,True,1,mp series | 10 | -1.78 (-4.25 to +0.69) |  | 0.008 |  |  *Notes: Each serie
+1.34,True,1,"ave-one-series-out means range from -3.08 to -1.34 (held-out, between event"
+275,False,1,"mary tables, result files, a numbers ledger (275 numbers read from saved "

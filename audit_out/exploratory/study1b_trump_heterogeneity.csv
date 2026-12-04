@@ -1,0 +1,13 @@
+sample,group,n,events,coef (cents per SD),SE,95% CI
+"Held-out (Study 1b), taker-YES",Trump,1822,130,-5.59,1.41,"[-8.39, -2.80]"
+"Held-out (Study 1b), taker-YES",Other political and media,1869,245,-1.38,1.07,"[-3.49, +0.74]"
+"Held-out (Study 1b), taker-YES",Sports,790,95,2.01,1.29,"[-0.55, +4.58]"
+"Held-out (Study 1b), taker-YES",ALL EXCEPT the two Trump series,2659,340,-0.57,0.86,"[-2.28, +1.13]"
+"Held-out (Study 1b), taker-YES",Trump-minus-other difference in slope,4481,470,-5.0,1.66,"[-8.27, -1.74]"
+"Held-out (Study 1b), taker-YES",slope in the Trump series (interaction model),4481,470,-5.59,1.42,"[-8.37, -2.80]"
+"Study 1, taker-YES",Trump,819,67,-3.58,1.71,"[-7.00, -0.16]"
+"Study 1, taker-YES",Other political and media,591,80,-1.51,1.86,"[-5.22, +2.20]"
+"Study 1, taker-YES",Sports,91,14,-2.43,5.41,"[-14.12, +9.27]"
+"Study 1, taker-YES",ALL EXCEPT the two Trump series,682,94,-1.21,1.82,"[-4.82, +2.41]"
+"Study 1, taker-YES",Trump-minus-other difference in slope,1501,161,-1.99,2.45,"[-6.84, +2.85]"
+"Study 1, taker-YES",slope in the Trump series (interaction model),1501,161,-3.37,1.68,"[-6.69, -0.04]"
