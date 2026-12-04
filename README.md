@@ -2,7 +2,7 @@
 
 
 
-Code, specifications and saved results for the working paper "Salience, Calibration, and Taker Returns in Kalshi's Mention Markets" (SSRN 7746178, https://papers.ssrn.com/sol3/papers.cfm?abstract\_id=7746178). Independent work; not peer reviewed; not affiliated with Kalshi, the Wharton School or the University of Pennsylvania.
+Code, specifications and saved results for the working paper "Salience, Calibration, and Taker Returns in Kalshi's Mention Markets" (SSRN 7746178, https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746178). Independent work; not peer reviewed; not affiliated with Kalshi, the Wharton School or the University of Pennsylvania.
 
 
 
@@ -16,25 +16,25 @@ Whether word-level salience (Wikipedia page views) predicts the gap between exec
 
 \- `code/`: the analysis notebook and the Study 1b and Study 2B scripts
 
-\- `audit\_out/`: saved result tables, figures, printouts and paper-support files
+\- `audit_out/`: saved result tables, figures, printouts and paper-support files
 
-\- `RUN\_ORDER.csv`: the order in which cells were run
+\- `RUN_ORDER.csv`: the order in which cells were run
 
 \- `MANIFEST.csv`: SHA-256 hashes of the files in Zenodo package v9
 
-\- `OMITTED\_FILES.csv`: hashes of the row-level Kalshi files that are not shared
+\- `OMITTED_FILES.csv`: hashes of the row-level Kalshi files that are not shared
 
-\- `REGISTERED\_IDENTIFIERS.txt`: registration and deposit identifiers
+\- `REGISTERED_IDENTIFIERS.txt`: registration and deposit identifiers
 
 \- `ENVIRONMENT.txt`: software versions
 
-\- `README\_package.md`: the original package README
+\- `README_package.md`: the original package README
 
 \- `logger/`: quote logger v3.2 for the prospective study
 
 
 
-This repository is Zenodo package v9 plus the logger and this README. It omits `audit\_out/paper/manuscript.md` (the paper's text, licensed CC BY-NC-ND on SSRN), so `MANIFEST.csv` lists that one file that is not here.
+This repository is Zenodo package v9 plus the logger and this README. It omits `audit_out/paper/manuscript.md` (the paper's text, licensed CC BY-NC-ND on SSRN), so `MANIFEST.csv` lists that one file that is not here.
 
 
 
